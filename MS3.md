@@ -20,6 +20,6 @@
 
 **Persona 1: Public Transport User who Works in Bogotá and Lives in Chía**
 
-<img width="1521" height="1636" alt="Persona" src="https://github.com/user-attachments/assets/e7e154f8-620d-45b1-af34-8b8b720817ef" />
+<img width="760" height="818" alt="Persona" src="https://github.com/user-attachments/assets/e7e154f8-620d-45b1-af34-8b8b720817ef" />
 
 ## Description of the Solution
