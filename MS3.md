@@ -11,3 +11,9 @@
 **User: Owner that works from home and only uses his car few times a month**
 
 <img width="533" height="726" alt="Empathy Map 3" src="https://github.com/user-attachments/assets/169d9ae5-7a38-4d3d-9221-02279abb51f6" />
+
+## Personas
+
+**Persona 1: Public Transport User who Works in Bogotá and Lives in Chía**
+
+<img width="363" height="297" alt="image" src="https://github.com/user-attachments/assets/5de724ce-d3d7-46a1-bb85-7bd1b92f8de8" />
