@@ -16,4 +16,4 @@
 
 **Persona 1: Public Transport User who Works in Bogotá and Lives in Chía**
 
-<img width="363" height="297" alt="image" src="https://github.com/user-attachments/assets/5de724ce-d3d7-46a1-bb85-7bd1b92f8de8" />
+<img width="1521" height="1636" alt="Persona" src="https://github.com/user-attachments/assets/e7e154f8-620d-45b1-af34-8b8b720817ef" />
