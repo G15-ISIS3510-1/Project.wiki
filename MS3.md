@@ -12,7 +12,7 @@
 
 <img width="533" height="726" alt="Empathy Map 3" src="https://github.com/user-attachments/assets/169d9ae5-7a38-4d3d-9221-02279abb51f6" />
 
-<img width="760" height="818" alt="Empathy map Template_2025-08-20_22-46-01" src="https://github.com/user-attachments/assets/8f57799a-5392-4e81-997a-ec5900ee1560" />
+<img width="745" height="818" alt="Empathy map Template_2025-08-20_22-46-01" src="https://github.com/user-attachments/assets/8f57799a-5392-4e81-997a-ec5900ee1560" />
 
 
 ## Personas
