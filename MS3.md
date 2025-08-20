@@ -8,3 +8,7 @@
 
 <img width="533" height="726" alt="image" src="https://github.com/user-attachments/assets/d918374a-a90e-445f-9c3c-47922f0192ca" />
 
+**User: Owner that works from home and only uses his car few times a month
+
+
+
