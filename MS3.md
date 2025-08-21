@@ -26,4 +26,9 @@
 
 <img width="1070" height="1077" alt="UX Persona for Occasional Car Owner with Financial Concerns drawio" src="https://github.com/user-attachments/assets/9378d34d-2c85-45d4-bb77-6e9aa2a93559" />
 
+**Persona 3: An occasional renter that travels on the weekends**
+
+![personafinal](https://github.com/user-attachments/assets/3a4a0af7-b236-4bfc-b013-ff9624cc3ae3)
+
+
 ## Description of the Solution
