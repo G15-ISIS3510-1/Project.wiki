@@ -32,3 +32,4 @@
 
 
 ## Description of the Solution
+The proposed solution is a peer-to-peer car rental service that provides vehicle owners the possibility to rent their cars. Instead of leaving their cars unused, owners can generate a passive income while providing access to people that need a vehicle. Renters pay a fee based on the rental duration, insurance coverage and car type, gaining the freedom to travel conviniently, while owners make better use of their cars and earn money at the same time. 
