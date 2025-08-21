@@ -20,10 +20,10 @@
 
 **Persona 1: Public Transport User who Works in Bogotá and Lives in Chía**
 
-<img width="760" height="818" alt="Persona" src="https://github.com/user-attachments/assets/e7e154f8-620d-45b1-af34-8b8b720817ef" />
+<img width="1060" height="1077" alt="Persona" src="https://github.com/user-attachments/assets/e7e154f8-620d-45b1-af34-8b8b720817ef" />
 
 **Persona 2: A financially strained car owner who rarely drives her vehicle and is looking to offset its costs. (Underutilized Car Owner)**
 
-<img width="1055" height="1077" alt="UX Persona for Occasional Car Owner with Financial Concerns drawio" src="https://github.com/user-attachments/assets/9378d34d-2c85-45d4-bb77-6e9aa2a93559" />
+<img width="1060" height="1077" alt="UX Persona for Occasional Car Owner with Financial Concerns drawio" src="https://github.com/user-attachments/assets/9378d34d-2c85-45d4-bb77-6e9aa2a93559" />
 
 ## Description of the Solution
