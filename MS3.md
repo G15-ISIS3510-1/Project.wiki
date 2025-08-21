@@ -32,4 +32,10 @@
 
 
 ## Description of the Solution
-The proposed solution is a peer-to-peer car rental service that provides vehicle owners the possibility to rent their cars. Instead of leaving their cars unused, owners can generate a passive income while providing access to people that need a vehicle. Renters pay a fee based on the rental duration, insurance coverage and car type, gaining the freedom to travel conviniently, while owners make better use of their cars and earn money at the same time. 
+The solution addresses the underutilization of privately owned vehicles by creating a peer-to-peer car rental service that provides vehicle owners the possibility to rent their cars. Many owners face the problem of rarely using their vehicles but not being sure about selling them to their independence. Also, potential renters often need temporary access to cars without the compromise of owning one.
+
+Through the platform, owners can list their vehicles, uploading pgotos, setting availability, and determining prices supported by suggestions. To reduce the fear of risk, the system integrates transparent insurance policies, owner/renter verification, and review-based tools. Owners can approve or reject rental requests after reviewing the renter's profile.
+
+The rental process is secured though a pre and post rental photo documentation, digital check-in/check-out, and optional keyless entry, ensuring cleanliness, fuel, and damages. Moreover, GPS tracking and in-app chat give owners a more secure process during the rental period. After the car is returned, owners can verify the condition, and other transactions can be invoiced through the app.
+
+By targeting safety concerns, time-consuming listing processes, fear of damage, and payment delays, the solution directly resolves the barriers preventing car owners from making better use of their vehicles. Also, it provides renters with flexible, affordable, and secure access to rentals.
