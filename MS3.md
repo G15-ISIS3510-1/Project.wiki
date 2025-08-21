@@ -22,4 +22,6 @@
 
 <img width="760" height="818" alt="Persona" src="https://github.com/user-attachments/assets/e7e154f8-620d-45b1-af34-8b8b720817ef" />
 
+**Persona 2: A financially strained car owner who rarely drives her vehicle and is looking to offset its costs. (Underutilized Car Owner)**
+
 ## Description of the Solution
