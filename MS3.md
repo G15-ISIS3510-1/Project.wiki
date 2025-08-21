@@ -24,6 +24,6 @@
 
 **Persona 2: A financially strained car owner who rarely drives her vehicle and is looking to offset its costs. (Underutilized Car Owner)**
 
-<img width="1000" height="1077" alt="UX Persona for Occasional Car Owner with Financial Concerns drawio" src="https://github.com/user-attachments/assets/9378d34d-2c85-45d4-bb77-6e9aa2a93559" />
+<img width="1040" height="1077" alt="UX Persona for Occasional Car Owner with Financial Concerns drawio" src="https://github.com/user-attachments/assets/9378d34d-2c85-45d4-bb77-6e9aa2a93559" />
 
 ## Description of the Solution
