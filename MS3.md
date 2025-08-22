@@ -46,6 +46,10 @@ Subsequently, we filtered the proposals and classified them according to their h
 
 <img width="533" height="726" alt="Empathy Map 3" src="https://github.com/user-attachments/assets/169d9ae5-7a38-4d3d-9221-02279abb51f6" />
 
+**User that has various cars and only uses one a day. Also, travels a lot.**
+<img width="559" height="688" alt="image" src="https://github.com/user-attachments/assets/7261c3f7-24ae-4b13-8b32-ba8dca9516d5" />
+
+
 ## Personas
 
 **Persona 1: Public Transport User who Works in Bogotá and Lives in Chía**
