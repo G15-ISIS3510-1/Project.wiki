@@ -2,6 +2,11 @@
 
 ## Decision Process
 
+The final idea of ​​the semester, ShareCarCo, was selected using the divergence and convergence method. Initially, we brainstormed, with each group member suggesting alternatives, while the rest provided feedback using the Yes, and technique. This strategy maintains a collaborative and respectful environment when evaluating less viable ideas.
+
+Subsequently, we filtered the proposals and classified them according to their high or low impact and the high or low effort required. Finally, the top idea was selected by vote. ShareCarCo was chosen as the most appropriate alternative, addressing a real problem with a significant impact on people's lives.
+
+
 ## Empathy Maps
 
 **User: Owner that rarely uses the car as a method of transportation.**
