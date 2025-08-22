@@ -13,7 +13,7 @@ The way we did the brainstorming process was to gather around and start asking a
 - Dynamic pricing suggestions
 - Neighborhood micro-rentals and carpools
 
-<img width="1779" height="1380" alt="output" src="https://github.com/user-attachments/assets/95bb44b4-0860-420e-8426-15a76fbdfd16" />
+<img width="500" height="500" alt="output" src="https://github.com/user-attachments/assets/95bb44b4-0860-420e-8426-15a76fbdfd16" />
 
 themes:
 
