@@ -1,5 +1,28 @@
 ## Brainstorming Process
 
+The way we did the brainstorming process was to gather around and start asking about ideas, discussing if they were viable or not and why. After this, we made a list of the ideas that seemed most likely to work. We used a simple clustering method to organize them and compared their potential impact and feasibility. This gave us a clear starting point for the decision process that followed.
+
+**Ideas generated:**
+
+- Peer-to-peer car rental platform (ShareCarCo)
+- Keyless entry solutions for owners
+- AI photo checks for damages
+- Smart deposit and renter scoring system
+- Hose pricing view
+- Cleaning and refuel concierge services
+- Dynamic pricing suggestions
+- Neighborhood micro-rentals and carpools
+
+[text](url)
+
+themes:
+
+- Trust & Safety (red): Keyless entry, AI photo checks, smart deposits.
+- Convenience & Services (blue): Concierge cleaning/refueling, neighborhood micro-rentals.
+- Core Platform & Pricing (green): P2P rental platform, dynamic pricing, hose pricing view.
+
+
+
 ## Decision Process
 
 The final idea of ​​the semester, ShareCarCo, was selected using the divergence and convergence method. Initially, we brainstormed, with each group member suggesting alternatives, while the rest provided feedback using the Yes, and technique. This strategy maintains a collaborative and respectful environment when evaluating less viable ideas.
