@@ -49,6 +49,10 @@ Subsequently, we filtered the proposals and classified them according to their h
 **User that has various cars and only uses one a day. Also, travels a lot.**
 <img width="559" height="688" alt="image" src="https://github.com/user-attachments/assets/7261c3f7-24ae-4b13-8b32-ba8dca9516d5" />
 
+**Turist that doesnt want to rent a car cause he doesnt spend much time in the place he is traveling in**
+<img width="394" height="516" alt="image" src="https://github.com/user-attachments/assets/ebc540e0-2623-4ad7-8680-3e269b5c9427" />
+
+
 
 ## Personas
 
