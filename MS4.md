@@ -46,3 +46,9 @@ information that could be valuable for insurance companies and mobility partners
 ### **Type *:**
 - In which app sections do users spend the most time, and how can this be leveraged
 both to place strategic ads and to optimize the interface/navigation flow?
+
+6.) VD Map
+<img width="2069" height="1162" alt="Diagrama sin título drawio" src="https://github.com/user-attachments/assets/c73f9c4f-8840-48fa-a661-e008ed35573e" />
+
+
+
