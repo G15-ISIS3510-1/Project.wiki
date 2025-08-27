@@ -66,7 +66,9 @@ information that could be valuable for insurance companies and mobility partners
 - In which app sections do users spend the most time, and how can this guide interface improvements?
 
 ## VD Map
-<img width="2069" height="1162" alt="Diagrama sin título drawio" src="https://github.com/user-attachments/assets/c73f9c4f-8840-48fa-a661-e008ed35573e" />
+
+<img width="800" height="800" alt="MovilesDiagrama drawio" src="https://github.com/user-attachments/assets/b31acc81-739f-4469-9f9b-f0544cb701f1" />
+
 
 
 
