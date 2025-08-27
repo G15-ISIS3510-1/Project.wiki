@@ -67,8 +67,10 @@ information that could be valuable for insurance companies and mobility partners
 
 ## VD Map
 
+1150 800
 
-<img width="1150" height="800 alt="Moviles2 drawio" src="https://github.com/user-attachments/assets/ad69a44b-939d-4483-a406-b02ade575283" />
+<img width="2069" height="1162" alt="Moviles2 drawio" src="https://github.com/user-attachments/assets/2afb7d5b-0af6-4dde-a841-c21949896879" />
+
 
 
 
