@@ -1,6 +1,6 @@
+## Problem & Solution Description
 
-
-1) **Problem Description**
+**Problem Description**
 
 Traditional car rental services are expensive, filled with hidden fees, and limited to company-owned fleets. Many people also own cars that remain unused for long periods, representing wasted value. At the same time, travelers or temporary users need more flexible, affordable, and transparent options. This mismatch creates both financial inefficiency and unmet demand.
 
@@ -8,10 +8,21 @@ Traditional car rental services are expensive, filled with hidden fees, and limi
 
 A peer-to-peer car sharing platform allows private car owners to rent out their vehicles directly to other individuals. This model eliminates unnecessary intermediaries, reduces costs, and increases availability. With integrated insurance partnerships, both owners and renters are protected, while users can opt for stronger coverage if desired. The result is a more affordable, flexible, and trustworthy alternative to traditional car rentals.
 
-2) 
-3)
-4)
-5)
+## Extra Persona
+
+## Problems-Alternative-Solutions (PAS)
+
+| ID | Problem | Alternative | Solution |
+|-----------|-----------|-----------|-----------|
+| 1 | P | A | S |
+| 2 |  |  |  |
+| 3 |  |  |  |
+
+## Context Canvas
+
+
+## 10 Business Questions
+
 **Type 1:**
 - What is the average loading time of the chats page on Android and iOS, and does it meet the 3-second performance goal?
 - What is the average loading time of the vehicle search screen on Android and iOS,
@@ -46,7 +57,7 @@ information that could be valuable for insurance companies and mobility partners
 - In which app sections do users spend the most time, and how can this inform ad placement strategy?
 - In which app sections do users spend the most time, and how can this guide interface improvements?
 
-6.) VD Map
+## VD Map
 <img width="2069" height="1162" alt="Diagrama sin título drawio" src="https://github.com/user-attachments/assets/c73f9c4f-8840-48fa-a661-e008ed35573e" />
 
 
