@@ -26,7 +26,7 @@ zone in the past month?
 dates and location?
 - How much time remains before the user’s active booking starts, and should the
 system send a reminder notification?
-- What is the most eOicient route (considering distance and traOic) for the user to pick
+- What is the most efficient route (considering distance and traffic) for the user to pick
 up and return the reserved vehicle?
 
 ### **Type 3:**
