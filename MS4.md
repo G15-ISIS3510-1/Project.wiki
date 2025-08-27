@@ -14,9 +14,18 @@ A peer-to-peer car sharing platform allows private car owners to rent out their 
 
 | ID | Problem | Alternative | Solution |
 |-----------|-----------|-----------|-----------|
-| 1 | P | A | S |
-| 2 |  |  |  |
-| 3 |  |  |  |
+| 1 | Some users need a more personal transport method, they feel public transport is not safe. | Users are using bike, taxi or aplications such as Uber. | An app in which users can search for cars and rent one for transporting in Bogotá |
+| 2 | Some tourist think the prices for renting cars on companies are quite high | They are using public transport or taxi services | An app in which the tourist can lookup for cars with better tariffs |
+| 3 | Users are concerned about the car prices in the country, and are unable to buy one in many cases | They use public transport, bike or even walk. However they feel unsafe in these scenarios. | An app in which they can look for cars and rent one depending on their necessities and costs |
+| 4 | When using rent aplications many users find it uncomfortable to have to use external aplications for chatting with the owner of the good. | They just avoid chatting or in specific cases they call the owner. | An aplication in which the users can chat directly with the owners of goods. |
+| 5 | Many users of Uber and Taxi think there are so many cases in which the service is overpriced and dont want to pay that high amount of money. | They use public transport but in many cases they feel insecure and stressed. | An aplication in which the users can rent cars for a ride at more economic prices. |
+| 6 | Many owners of goods are always concerned about the people they are going to lend their goods to, sometimes they fear they might get them back damaged. | In this cases they either lend them with strict rules or not lend them at all. | For the aplication, the owner of the car would have a complete protection of the car, meaning that if something happens to it while being in the hands of an user, the user will pay the damages. |
+| 7 |  |  |  |
+| 8 |  |  |  |
+| 9 |  |  |  |
+| 10 |  |  |  |
+| 11 |  |  |  |
+| 12 |  |  |  |
 
 ## Context Canvas
 
