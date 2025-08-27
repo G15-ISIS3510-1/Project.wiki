@@ -1,6 +1,6 @@
 
 
-1) Problem Description
+## 1) **Problem Description**
 
 Traditional car rental services are expensive, filled with hidden fees, and limited to company-owned fleets. Many people also own cars that remain unused for long periods, representing wasted value. At the same time, travelers or temporary users need more flexible, affordable, and transparent options. This mismatch creates both financial inefficiency and unmet demand.
 
