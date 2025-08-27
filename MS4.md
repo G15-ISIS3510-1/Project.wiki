@@ -67,7 +67,7 @@ information that could be valuable for insurance companies and mobility partners
 
 ## VD Map
 
-<img width="1000" height="800" alt="MovilesDiagrama drawio" src="https://github.com/user-attachments/assets/b31acc81-739f-4469-9f9b-f0544cb701f1" />
+<img width="1150" height="800" alt="MovilesDiagrama drawio" src="https://github.com/user-attachments/assets/b31acc81-739f-4469-9f9b-f0544cb701f1" />
 
 
 
