@@ -28,6 +28,7 @@ A peer-to-peer car sharing platform allows private car owners to rent out their 
 | 12 |  |  |  |
 
 ## Context Canvas
+<img width="974" height="562" alt="image" src="https://github.com/user-attachments/assets/409bb741-5c9f-4d3c-ae9a-ebabb128552c" />
 
 
 ## 10 Business Questions
