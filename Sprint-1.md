@@ -10,9 +10,9 @@ A peer-to-peer car sharing platform allows private car owners to rent out their 
 
 **Revenue Model**
 
-We have agreed that our app would have Banner Ads as they dont disturb the user experience and they can continue using the app with an advice showing in the whole screen. Additionally, we have concluded that we are charging a commission for a service to the car owners, which represents a small percentage of the profits that the owners are making by registering their car on our app.
+We have agreed that our app would have Banner Ads as they dont disturb the user experience and they can continue using the app with an advice showing in the whole screen. Additionally, we have concluded that we are charging a commission for a service to the car owners, which represents a small percentage of the profits that the owners are making by registering their car on our app. Finally, we can monetize our Data by selling the information about cars models.
 
-Also we have talked about implementing a subscription so that the renters can have a discount on their next trip and the vehicle owners can have a bonus applied to one trip.
+Also we have talked about implementing a subscription so that the renters can have a discount on their next trip and the vehicle owners can have a bonus applied to one trip. However, the subscription would not be implemented as soon as the app is published, because we want to treat everyone by equal at the first mnoments of our app, later we can implement the app subscription.
 
 **Value Proposal**
 
