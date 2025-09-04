@@ -39,7 +39,7 @@ Generar
 
 ## Personas
 
-** Prospective Personas **
+**Prospective Personas**
 
 **Persona 1: Public Transport User who Works in Bogotá and Lives in Chía**
 
@@ -53,7 +53,7 @@ Generar
 
 ![personafinal](https://github.com/user-attachments/assets/3a4a0af7-b236-4bfc-b013-ff9624cc3ae3)
 
-** Analytics Personas **
+**Analytics Personas**
 
 ![personaAnalytics](https://github.com/user-attachments/assets/1d583a43-390f-4996-9d4b-3c6e843b0c77)
 
