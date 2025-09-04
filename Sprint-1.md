@@ -109,7 +109,7 @@ programs) have adoption rates above X% compared to their equivalents in our app?
 - In which geographical zones and time slots does vehicle rental demand peak,
 information that could be valuable for insurance companies and mobility partners?
 
-**Type*: **
+**Type*:**
 - In which app sections do users spend the most time, and how can this inform ad placement strategy?
 - In which app sections do users spend the most time, and how can this guide interface improvements?
 
