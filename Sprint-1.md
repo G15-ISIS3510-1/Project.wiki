@@ -119,24 +119,23 @@ information that could be valuable for insurance companies and mobility partners
 
 ![MovilesVD](https://github.com/user-attachments/assets/0e741dcb-d19c-4744-98b8-a618b8ebc3e7)
 
-## FS - Functional Scenarios
-
-Generar
+# Functional Scenarios – ShareCarCo
 
 | ID | Name | Objective | Actors | Preconditions | Need | Expected Outcome | Interaction |
 |----|------|-----------|--------|---------------|------|------------------|-------------|
-| 1  |      |           |        |               |      |                  |             |
-| 2  |      |           |        |               |      |                  |             |
-| 3  |      |           |        |               |      |                  |             |
-| 4  |      |           |        |               |      |                  |             |
-| 5  |      |           |        |               |      |                  |             |
-| 6  |      |           |        |               |      |                  |             |
-| 7  |      |           |        |               |      |                  |             |
-| 8  |      |           |        |               |      |                  |             |
-| 9  |      |           |        |               |      |                  |             |
-| 10 |      |           |        |               |      |                  |             |
-| 11 |      |           |        |               |      |                  |             |
-| 12 |      |           |        |               |      |                  |             |
+| 1 | Daily commute booking (Chris) | Reserve recurring ride Chía→Bogotá | Renter (Chris), Owner | Account, payment method, cars available | Needs punctual, safe daily transport | Books recurring trip, gets confirmation & keyless access | Search → filter recurring → pay → confirm → unlock car |
+| 2 | Monetize idle car (Laura) | List car to earn passive income | Owner (Laura), Renter | Car verified, insurance activated | Needs to cover monthly fixed costs | Car listed, rented, payout scheduled | Upload docs/photos → set availability → approve renter → payment secured |
+| 3 | Spontaneous weekend trip (Andrés) | Book last-minute car for weekend getaway | Renter (Andrés), Owner | Account created, payment method valid | Needs freedom + cost transparency | Finds car instantly, transparent fees | Filter “available now” → confirm → pay → keyless unlock |
+| 4 | Demand analysis dashboard (Daniela) | Monitor platform demand & utilization | Manager (Daniela) | Admin access, data pipeline running | Needs insights for decisions | Generates reports with peaks & benchmarks | Dashboard → heatmaps → KPIs → export report |
+| 5 | Trip lifecycle management | Ensure pre-trip & post-trip verification | Owner, Renter, Platform | GPS/camera/NFC active | Needs trust & dispute prevention | Inspection photos stored with contract | Upload photos before & after trip → close contract |
+| 6 | Dynamic pricing suggestion | Optimize rental prices based on demand | Owner, Platform | Car registered, availability set | Needs competitive but fair pricing | Receives price recommendation | System suggests demand-based price → owner accepts |
+| 7 | Payment & payout processing | Handle deposits, escrow & payouts | Owner, Renter, Payment service | Valid payment info (Stripe/local processor) | Needs secure transactions | Secure payment flow, timely payouts | Renter pays → escrow holds → payout triggered post-trip |
+| 8 | Notifications & reminders | Keep renters/owners informed | Owner, Renter, Platform | App notifications enabled | Needs real-time updates | Timely alerts avoid delays | System sends booking confirm, reminders, delays |
+| 9 | Calendar sync & double-booking prevention | Avoid schedule conflicts | Owner, Platform | Calendar linked, car availability set | Needs flexible access & reliability | No overlapping rentals | Syncs Google/Apple calendar → blocks booked times |
+| 10 | Renter verification (KYC) | Validate renter identity & trust score | Renter, Owner, Verification service | Government ID, driver license uploaded | Needs trust in unknown renters | Verified renter approved by system | Upload docs/selfie → API validates → trust score updated |
+| 11 | Handling cancellations & no-shows | Manage disruptions smoothly | Renter, Owner, Platform | Active booking exists | Needs fair compensation, reliability | Owner compensated, renter refunded (partial/full) | Cancel → platform applies policy → notify both sides |
+| 12 | Keyless access & tracking | Enable seamless entry/exit | Renter, Owner, Platform | Bluetooth/NFC locks installed | Needs hassle-free handoff | Unlock/lock without manual key swap | Renter approaches car → unlocks via app → trip tracked via GPS |
+
 
 ## QS - Quality Scenarios
 
