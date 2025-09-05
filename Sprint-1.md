@@ -144,15 +144,16 @@ Generar
 
 | ID | Name | Quality Attributes | App Status and Context | Changes in the Context | System Reaction |
 |----|------|--------------------|------------------------|------------------------|-----------------|
-| 1  |      |                    |                        |                        |                 |
-| 2  |      |                    |                        |                        |                 |
-| 3  |      |                    |                        |                        |                 |
-| 4  |      |                    |                        |                        |                 |
-| 5  |      |                    |                        |                        |                 |
-| 6  |      |                    |                        |                        |                 |
-| 7  |      |                    |                        |                        |                 |
-| 8  |      |                    |                        |                        |                 |
-| 9  |      |                    |                        |                        |                 |
-| 10 |      |                    |                        |                        |                 |
-| 11 |      |                    |                        |                        |                 |
-| 12 |      |                    |                        |                        |                 |
+| 1 | Photo upload over slow network | Performance, Resilience, GUI responsiveness | Owner listing a vehicle on mobile in rural LATAM with 3G | Uploads several high-res photos; brief disconnection occurs | Compress images, show progress, pause/resume on reconnect, prevent duplicates, keep UI responsive |
+| 2 | Offline booking request notification | Resilience, Reliability | Owner app in background and offline | Renter submits booking; owner later reconnects and opens app | Queue request safely; on reconnect push a notification; show pending request with timestamps |
+| 3 | Surge of concurrent requests | Performance, Scalability, Reliability | Owner listing during holiday peak | Multiple renters request the same car simultaneously | Handle load; first accepted request is booked; auto-decline the rest; no UI lag or crashes |
+| 4 | Smooth performance on low-end device | GUI responsiveness, Performance, Reliability | Owner dashboard on a 5-year-old Android with low RAM | Scrolls long lists; brief background switch due to SMS | Lazy-load content; small memory footprint; instant resume to same state without stutter |
+| 5 | Accessible listing creation | Accessibility, Usability | Owner with low vision using screen reader, large text, high contrast | Navigates listing form via voice guidance | All controls have a11y labels; layout adapts to large fonts; clear steps enable successful submission |
+| 6 | Secure account login from new device | Security, Reliability, Usability | Owner logs in from unrecognized device/location | New device login attempt is detected | Enforce MFA (SMS/OTP); hide sensitive data until verified; alert and block on failed verification |
+| 7 | Car search on spotty network | Performance, Resilience, GUI responsiveness | Renter searches while on a bus with flaky 3G/4G | Starts search; bandwidth fluctuates and drops briefly | Show text results first; lazy-load images; display retry hint on drop; auto-continue when signal returns |
+| 8 | Interrupted booking continuation | Resilience, Reliability, Usability | Renter is at payment step | App is backgrounded by a phone call/app switch | Persist in-progress booking; on return, restore payment screen; avoid duplicate submissions |
+| 9 | Graceful location permission denial | Usability, Resilience, Security | Renter taps "Near me" but previously denied GPS | Attempts nearby search without permission | Explain why location helps; offer enable or manual location entry; continue with fallback gracefully |
+| 10 | Secure payment and retry | Security, Reliability, Performance | Renter submits card payment | Slow gateway or 3-D Secure challenge triggers | Encrypt data; show status; support 3-D Secure; allow safe retry; keep booking pending until success |
+| 11 | Smooth image gallery browsing | GUI responsiveness, Performance | Renter opens listing with 20 photos and many reviews | Rapid swipes and scrolls through gallery and details | Preload/lazy-load optimized images; maintain smooth scrolling; immediate tap/zoom responses |
+| 12 | Offline trip info access | Resilience, Reliability, Usability | Renter returning car in underground garage with no signal | Needs drop-off instructions and owner contact offline | Cache trip details; show "offline mode"; allow viewing instructions and mark return once back online |
+
