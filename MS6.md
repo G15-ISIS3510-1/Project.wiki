@@ -1,16 +1,16 @@
 ## Colour Palette
 
-| Element                | Color       | HEX    | Image |
-|-------------------------|-------------|--------|-------|
-| Text & Icons            | Black       | 000000 | <span style="display:inline-block;width:14px;height:14px;background:#000000;border:1px solid #ccc;"></span> |
-| Logo & Buttons          | Dark Green  | 4D845E | <span style="display:inline-block;width:14px;height:14px;background:#4D845E;border:1px solid #ccc;"></span> |
-| Logo & Containers       | Light Green | B8D8C9 | <span style="display:inline-block;width:14px;height:14px;background:#B8D8C9;border:1px solid #ccc;"></span> |
-| Chats                   | White       | FFFFFF | <span style="display:inline-block;width:14px;height:14px;background:#FFFFFF;border:1px solid #ccc;"></span> |
-| Background              | Light Brown | EFEBD8 | <span style="display:inline-block;width:14px;height:14px;background:#EFEBD8;border:1px solid #ccc;"></span> |
-| Current Page Indicator  | Light Blue  | B3F0EB | <span style="display:inline-block;width:14px;height:14px;background:#B3F0EB;border:1px solid #ccc;"></span> |
-| Chat Background         | Dark Gray   | 5C5B5B | <span style="display:inline-block;width:14px;height:14px;background:#5C5B5B;border:1px solid #ccc;"></span> |
-| Chat Indicator          | Light Gray  | D7D7D7 | <span style="display:inline-block;width:14px;height:14px;background:#D7D7D7;border:1px solid #ccc;"></span> |
-| Chat Messages           | Light Gray  | EFEFEF | <span style="display:inline-block;width:14px;height:14px;background:#EFEFEF;border:1px solid #ccc;"></span> |
+| Element               | Color       | HEX    | Image |
+|------------------------|-------------|--------|-------|
+| Text & Icons           | Black       | 000000 | ![](https://placehold.co/15x15/000000/000000.png) |
+| Logo & Buttons         | Dark Green  | 4D845E | ![](https://placehold.co/15x15/4D845E/4D845E.png) |
+| Logo & Containers      | Light Green | B8D8C9 | ![](https://placehold.co/15x15/B8D8C9/B8D8C9.png) |
+| Chats                  | White       | FFFFFF | ![](https://placehold.co/15x15/FFFFFF/FFFFFF.png) |
+| Background             | Light Brown | EFEBD8 | ![](https://placehold.co/15x15/EFEBD8/EFEBD8.png) |
+| Current Page Indicator | Light Blue  | B3F0EB | ![](https://placehold.co/15x15/B3F0EB/B3F0EB.png) |
+| Chat Background        | Dark Gray   | 5C5B5B | ![](https://placehold.co/15x15/5C5B5B/5C5B5B.png) |
+| Chat Indicator         | Light Gray  | D7D7D7 | ![](https://placehold.co/15x15/D7D7D7/D7D7D7.png) |
+| Chat Messages          | Light Gray  | EFEFEF | ![](https://placehold.co/15x15/EFEFEF/EFEFEF.png) |
 
 ## Fonts
 
@@ -41,59 +41,59 @@ We are going to be using Free Images, Png for the Icons and our app Logo:
 ## Navigational Patterns
 
 **Login Page:**
-Login (Thick right arrow) Search Page
-Register (Thick right arrow) Register Page
+* Login ➔ Search Page
+* Register ➔ Register Page
 
 **Register Page:**
-Register (Thick right arrow) Login Page
+* Register ➔ Login Page
 
 **Search Page:**
-Trips (Thick right arrow) Trips Page
-Messages (Thick right arrow) Messages Page
-Host (Thick right arrow) Host Page
-More (Thick right arrow) Options Page
+* Trips ➔ Trips Page
+* Messages ➔ Messages Page
+* Host ➔ Host Page
+* More ➔ Options Page
 
 **Trips Page:**
-Search (Thick right arrow) Search Page
-Messages (Thick right arrow) Messages Page
-Host (Thick right arrow) Host Page
-More (Thick right arrow) Options Page
+* Search ➔ Search Page
+* Messages ➔ Messages Page
+* Host ➔ Host Page
+* More ➔ Options Page
 
 **Messages Page:**
-Search (Thick right arrow) Search Page
-Trips (Thick right arrow) Trips Page
-Host (Thick right arrow) Host Page
-More (Thick right arrow) Options Page
+* Search ➔ Search Page
+* Trips ➔ Trips Page
+* Host ➔ Host Page
+* More ➔ Options Page
 
 **Host Page:**
-Search (Thick right arrow) Search Page
-Trips (Thick right arrow) Trips Page
-Messages (Thick right arrow) Messages Page
-More (Thick right arrow) Options Page
-Enter (Thick right arrow) Host Data Page
+* Search ➔ Search Page
+* Trips ➔ Trips Page
+* Messages ➔ Messages Page
+* More ➔ Options Page
+* Enter ➔ Host Data Page
 
 **More Page:**
-Search (Thick right arrow) Search Page
-Trips (Thick right arrow) Trips Page
-Messages (Thick right arrow) Messages Page
-Host (Thick right arrow) Host Page
+* Search ➔ Search Page
+* Trips ➔ Trips Page
+* Messages ➔ Messages Page
+* Host ➔ Host Page
 
 **Host Data Page:**
-Vehicles (Thick right arrow) Host Vehicles Page
-Messages (Thick right arrow) Host Messages Page
-More (Thick right arrow) Host Options Page
+* Vehicles ➔ Host Vehicles Page
+* Messages ➔ Host Messages Page
+* More ➔ Host Options Page
 
 **Host Vehicles Page:**
-Host (Thick right arrow) Host Data Page
-Messages (Thick right arrow) Host Messages Page
-More (Thick right arrow) Host Options Page
+* Host ➔ Host Data Page
+* Messages ➔ Host Messages Page
+* More ➔ Host Options Page
 
 **Host Messages Page:**
-Host (Thick right arrow) Host Data Page
-Vehicles (Thick right arrow) Host Vehicles Page
-More (Thick right arrow) Host Options Page
+* Host ➔ Host Data Page
+* Vehicles ➔ Host Vehicles Page
+* More ➔ Host Options Page
 
 **Host More Page:**
-Host (Thick right arrow) Host Data Page
-Vehicles (Thick right arrow) Host Vehicles Page
-Messages (Thick right arrow) Host Messages Page
+* Host ➔ Host Data Page
+* Vehicles ➔ Host Vehicles Page
+* Messages ➔ Host Messages Page
