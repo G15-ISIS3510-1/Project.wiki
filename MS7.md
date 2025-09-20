@@ -19,11 +19,9 @@
 
 For the Whole App we are going to use the font type Poppins
 
-<link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
+<img width="1323" height="84" alt="image" src="https://github.com/user-attachments/assets/a060ab97-74e0-4d99-be8f-ca9789ac4e58" />
 
-<p style="font-family: 'Poppins', sans-serif; font-size: 20px;">
-This text is using the Poppins font, and it is the one that is going to be used for the app development.
-</p>
+The Font can be viewed easily at: [Poppins](https://fonts.google.com/specimen/Poppins)
 
 ### Icons
 
