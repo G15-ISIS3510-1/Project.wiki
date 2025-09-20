@@ -33,18 +33,12 @@ This are the most commonly used Icons inside the collection:
 
 | Name      | Icon |
 |-----------|------|
-| Store     | <img src="https://cdn.jsdelivr.net/gh/streamlinehq/streamlinehq/png/shopping-store-signage-3--street-sandwich-shops-shop-stores-board-sign-store--streamline-core.png" width="32"> |
-| Cart      | <img src="https://cdn.jsdelivr.net/gh/streamlinehq/streamlinehq/png/shopping-cart-1--ecommerce-shopping-cart-buy-sell-store--streamline-core.png" width="32"> |
-| User      | <img src="https://cdn.jsdelivr.net/gh/streamlinehq/streamlinehq/png/user-1--users-contacts-user-profile-avatar-person-single--streamline-core.png" width="32"> |
-| Package   | <img src="https://cdn.jsdelivr.net/gh/streamlinehq/streamlinehq/png/package-delivery--box-parcel-mail-cargo-shipment-packages--streamline-core.png" width="32"> |
-| Money     | <img src="https://cdn.jsdelivr.net/gh/streamlinehq/streamlinehq/png/money-cash-1--finance-money-payment-cash-bill-banknote--streamline-core.png" width="32"> |
-| Calendar  | <img src="https://cdn.jsdelivr.net/gh/streamlinehq/streamlinehq/png/calendar-1--time-date-calendar-schedule-day-planner--streamline-core.png" width="32"> |
-| Chat      | <img src="https://cdn.jsdelivr.net/gh/streamlinehq/streamlinehq/png/chat-1--chat-message-bubble-conversation-communication--streamline-core.png" width="32"> |
-| Mail      | <img src="https://cdn.jsdelivr.net/gh/streamlinehq/streamlinehq/png/mail-1--communication-email-letter-message-paper--streamline-core.png" width="32"> |
-| Settings  | <img src="https://cdn.jsdelivr.net/gh/streamlinehq/streamlinehq/png/settings-1--cog-gear-preferences-settings-control--streamline-core.png" width="32"> |
-| Search    | <img src="https://cdn.jsdelivr.net/gh/streamlinehq/streamlinehq/png/search-1--search-zoom-magnifier-find-magnifying-glass--streamline-core.png" width="32"> |
-
-
+| Store     | <img width="50" height="51" alt="image" src="https://github.com/user-attachments/assets/51c46750-5d0f-4bd0-941a-9f9ca9be33f7" /> |
+| Cart      | <img width="53" height="44" alt="image" src="https://github.com/user-attachments/assets/0d1db693-f3e8-4435-b0dd-08d6b5aef4a9" /> |
+| Wallet    | <img width="59" height="56" alt="image" src="https://github.com/user-attachments/assets/36ad6c5e-f504-4fcc-9927-f36cbe3d0b64" /> |
+| Dollar    | <img width="47" height="50" alt="image" src="https://github.com/user-attachments/assets/b953d55b-1198-4520-8fb2-15aaa4208537" /> |
+| Money     | <img width="47" height="44" alt="image" src="https://github.com/user-attachments/assets/8720e746-74c5-402e-bc21-2261ad9c3ff3" /> |
+| Credit Card | <img width="53" height="45" alt="image" src="https://github.com/user-attachments/assets/5560bb9c-67bd-4c0f-b25f-877b965c2c6c" /> |
 
 ### Images & Illustrations
 
