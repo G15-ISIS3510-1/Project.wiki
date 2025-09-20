@@ -42,7 +42,7 @@ We are going to be using Free Images, Png for the Icons and our app Logo:
 
 **Full APP Prototype**
 
-[APP](https://www.figma.com/proto/ZLC0NWDfGHuZlfXtYthZgD/Moviles?node-id=164-927&p=f&t=ZofgI4Rhr5zphuJk-0&scaling=scale-down&content-scaling=fixed&page-id=160%3A14&starting-point-node-id=160%3A1003)
+[APP](figma.com/proto/ZLC0NWDfGHuZlfXtYthZgD/Moviles?node-id=160-14&t=685VwI7bCPUc7QqN-0&scaling=scale-down&content-scaling=fixed&page-id=160%3A14&starting-point-node-id=160%3A1003)
 
 ### Navigational Patterns
 
