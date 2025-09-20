@@ -1,9 +1,16 @@
 ## Colour Palette
 
 | Element               | Color       | HEX    | Image |
-|-----------------------|-------------|--------|-------|
-| Logo & Login Buttons  | Black       | 0D0D0D | ![](https://placehold.co/15x15/0D0D0D/0D0D0D.png) |
-| Text                  | Gray        | 575757 | ![](https://placehold.co/15x15/575757/575757.png) |
+|------------------------|-------------|--------|-------|
+| Text & Icons           | Black       | 000000 | ![](https://placehold.co/15x15/000000/000000.png) |
+| Logo & Buttons         | Dark Green  | 4D845E | ![](https://placehold.co/15x15/4D845E/4D845E.png) |
+| Logo & Containers      | Light Green | B8D8C9 | ![](https://placehold.co/15x15/B8D8C9/B8D8C9.png) |
+| Chats                  | White       | FFFFFF | ![](https://placehold.co/15x15/FFFFFF/FFFFFF.png) |
+| Background             | Light Brown | EFEBD8 | ![](https://placehold.co/15x15/EFEBD8/EFEBD8.png) |
+| Current Page Indicator | Light Blue  | B3F0EB | ![](https://placehold.co/15x15/B3F0EB/B3F0EB.png) |
+| Chat Background        | Dark Gray   | 5C5B5B | ![](https://placehold.co/15x15/5C5B5B/5C5B5B.png) |
+| Chat Indicator         | Light Gray  | D7D7D7 | ![](https://placehold.co/15x15/D7D7D7/D7D7D7.png) |
+| Chat Messages          | Light Gray  | EFEFEF | ![](https://placehold.co/15x15/EFEFEF/EFEFEF.png) |
 
 ## Fonts
 
