@@ -20,6 +20,8 @@
 For the Whole App we are going to use the font type Poppins
 
 <img width="1323" height="84" alt="image" src="https://github.com/user-attachments/assets/a060ab97-74e0-4d99-be8f-ca9789ac4e58" />
+<img width="1186" height="84" alt="image" src="https://github.com/user-attachments/assets/e9faa5b5-2183-427e-a496-7147f972b0d3" />
+
 
 The Font can be viewed easily at: [Poppins](https://fonts.google.com/specimen/Poppins)
 
