@@ -37,7 +37,7 @@ This are the most commonly used Icons inside the collection:
 | Cart      | <img width="53" height="44" alt="image" src="https://github.com/user-attachments/assets/0d1db693-f3e8-4435-b0dd-08d6b5aef4a9" /> |
 | Wallet    | <img width="59" height="56" alt="image" src="https://github.com/user-attachments/assets/36ad6c5e-f504-4fcc-9927-f36cbe3d0b64" /> |
 | Dollar    | <img width="47" height="50" alt="image" src="https://github.com/user-attachments/assets/b953d55b-1198-4520-8fb2-15aaa4208537" /> |
-| Money     | <img width="47" height="44" alt="image" src="https://github.com/user-attachments/assets/8720e746-74c5-402e-bc21-2261ad9c3ff3" /> |
+| Money     | <img width="49" height="41" alt="image" src="https://github.com/user-attachments/assets/8eba4914-8a5e-4a19-a09e-f7816a14f438" /> |
 | Credit Card | <img width="53" height="45" alt="image" src="https://github.com/user-attachments/assets/5560bb9c-67bd-4c0f-b25f-877b965c2c6c" /> |
 
 ### Images & Illustrations
