@@ -5,16 +5,17 @@
 ### Colour Palette
 
 | Element               | Color       | HEX    | Image |
-|------------------------|-------------|--------|-------|
-| Text & Icons           | Black       | 000000 | ![](https://placehold.co/15x15/000000/000000.png) |
-| Logo & Buttons         | Dark Green  | 4D845E | ![](https://placehold.co/15x15/4D845E/4D845E.png) |
-| Logo & Containers      | Light Green | B8D8C9 | ![](https://placehold.co/15x15/B8D8C9/B8D8C9.png) |
-| Chats                  | White       | FFFFFF | ![](https://placehold.co/15x15/FFFFFF/FFFFFF.png) |
-| Background             | Light Brown | EFEBD8 | ![](https://placehold.co/15x15/EFEBD8/EFEBD8.png) |
-| Current Page Indicator | Light Blue  | B3F0EB | ![](https://placehold.co/15x15/B3F0EB/B3F0EB.png) |
-| Chat Background        | Dark Gray   | 5C5B5B | ![](https://placehold.co/15x15/5C5B5B/5C5B5B.png) |
-| Chat Indicator         | Light Gray  | D7D7D7 | ![](https://placehold.co/15x15/D7D7D7/D7D7D7.png) |
-| Chat Messages          | Light Gray  | EFEFEF | ![](https://placehold.co/15x15/EFEFEF/EFEFEF.png) |
+|-----------------------|-------------|--------|-------|
+| Logo & Buttons        | Black       | 0D0D0D | ![](https://placehold.co/15x15/0D0D0D/0D0D0D.png) |
+| Text                  | Gray        | 575757 | ![](https://placehold.co/15x15/575757/575757.png) |
+| Textbox               | White       | FFFFFF | ![](https://placehold.co/15x15/FFFFFF/FFFFFF.png) |
+| Signing, Login & Message Notifications | Light Blue       | 4DA2FF | ![](https://placehold.co/15x15/4DA2FF/4DA2FF.png) |
+| Search Boxes & Images Background       | Light Gray       | 999999 | ![](https://placehold.co/15x15/999999/999999.png) |
+| Active Tab            | Blue           | 0088FF | ![](https://placehold.co/15x15/0088FF/0088FF.png) |
+| Application Tabs      | Dark gray      | 333333 | ![](https://placehold.co/15x15/333333/333333.png) |
+| Sign Out Button       | Red            | cf9c99 | ![](https://placehold.co/15x15/cf9c99/cf9c99.png) |
+
+
 
 ### Fonts
 
@@ -33,6 +34,10 @@ We are going to be using Free Images, Png for the Icons and our app Logo:
 <img width="179" height="99" alt="image" src="https://github.com/user-attachments/assets/2f0b36f1-4f81-4f19-919e-b8de2e524fb7" />
 
 ### Images & Illustrations
+
+Our App Logo is going to be the following:
+
+<img width="129" height="83" alt="image" src="https://github.com/user-attachments/assets/d21c6e46-926d-4fa8-9d80-03d97c8585f8" />
 
 ### UI Prototype
 
