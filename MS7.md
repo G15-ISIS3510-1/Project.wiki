@@ -29,11 +29,11 @@ This text is using the Poppins font, and it is the one that is going to be used 
 
 For the Icons we will be using the Icons found on the collection Streamline UI.
 
-This collection contains the following Icons:
+This are the most commonly used Icons inside the collection:
 
 | Name          | Icon |
 |---------------|------|
-| Store         | ![store](https://cdn.jsdelivr.net/gh/streamlinehq/streamlinehq/img/shopping-store-signage-3--street-sandwich-shops-shop-stores-board-sign-store--streamline-core.png) |
+| Store         | <img src="https://cdn.jsdelivr.net/gh/streamlinehq/streamlinehq/svg/shopping-store-signage-3--street-sandwich-shops-shop-stores-board-sign-store--streamline-core.svg" width="32"> |
 | Cart          | ![cart](https://cdn.jsdelivr.net/gh/streamlinehq/streamlinehq/img/shopping-cart-1--ecommerce-shopping-cart-buy-sell-store--streamline-core.png) |
 | User          | ![user](https://cdn.jsdelivr.net/gh/streamlinehq/streamlinehq/img/user-1--users-contacts-user-profile-avatar-person-single--streamline-core.png) |
 | Package       | ![package](https://cdn.jsdelivr.net/gh/streamlinehq/streamlinehq/img/package-delivery--box-parcel-mail-cargo-shipment-packages--streamline-core.png) |
