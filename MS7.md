@@ -116,7 +116,7 @@ Our App Logo is going to be the following:
 * Vehicles ➔ Host Vehicles Page
 * Messages ➔ Host Messages Page
 
-### Native Protoype
+### Native Prototype
 
 **FLutter**
 
