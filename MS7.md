@@ -4,16 +4,16 @@
 
 ### Colour Palette
 
-| Element               | Color       | HEX    | Image |
-|-----------------------|-------------|--------|-------|
-| Logo & Buttons        | Black       | 0D0D0D | ![](https://placehold.co/15x15/0D0D0D/0D0D0D.png) |
-| Text                  | Gray        | 575757 | ![](https://placehold.co/15x15/575757/575757.png) |
-| Textbox               | White       | FFFFFF | ![](https://placehold.co/15x15/FFFFFF/FFFFFF.png) |
-| Signing, Login & Message Notifications | Light Blue       | 4DA2FF | ![](https://placehold.co/15x15/4DA2FF/4DA2FF.png) |
-| Search Boxes & Images Background       | Light Gray       | 999999 | ![](https://placehold.co/15x15/999999/999999.png) |
-| Active Tab            | Blue           | 0088FF | ![](https://placehold.co/15x15/0088FF/0088FF.png) |
-| Application Tabs      | Dark gray      | 333333 | ![](https://placehold.co/15x15/333333/333333.png) |
-| Sign Out Button       | Red            | B3261E | ![](https://placehold.co/15x15/B3261E/B3261E.png) |
+| Element                                  | Color       | HEX    | Image |
+|------------------------------------------|-------------|--------|-------|
+| Textbox                                  | White       | FFFFFF | ![](https://placehold.co/15x15/FFFFFF/FFFFFF.png) |
+| Signing, Login & Message Notifications   | Light Blue  | 4DA2FF | ![](https://placehold.co/15x15/4DA2FF/4DA2FF.png) |
+| Active Tab                               | Blue        | 0088FF | ![](https://placehold.co/15x15/0088FF/0088FF.png) |
+| Sign Out Button                          | Red         | B3261E | ![](https://placehold.co/15x15/B3261E/B3261E.png) |
+| Search Boxes & Images Background         | Light Gray  | 999999 | ![](https://placehold.co/15x15/999999/999999.png) |
+| Text                                     | Gray        | 575757 | ![](https://placehold.co/15x15/575757/575757.png) |
+| Application Tabs                         | Dark Gray   | 333333 | ![](https://placehold.co/15x15/333333/333333.png) |
+| Logo & Buttons                           | Black       | 0D0D0D | ![](https://placehold.co/15x15/0D0D0D/0D0D0D.png) |
 
 ### Fonts
 
