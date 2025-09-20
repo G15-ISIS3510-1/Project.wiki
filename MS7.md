@@ -38,7 +38,7 @@ We are going to be using Free Images, Png for the Icons and our app Logo:
 
 **All Screens**
 
-[Scenes](https://www.figma.com/design/ZLC0NWDfGHuZlfXtYthZgD/Moviles?node-id=3-144&t=mQbYUmQLexym34o2-0)
+[Scenes](https://www.figma.com/design/ZLC0NWDfGHuZlfXtYthZgD/Moviles?node-id=160-14&p=f&t=ZofgI4Rhr5zphuJk-0)
 
 **Full APP Prototype**
 
