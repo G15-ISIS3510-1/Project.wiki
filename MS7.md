@@ -13,25 +13,37 @@
 | Search Boxes & Images Background       | Light Gray       | 999999 | ![](https://placehold.co/15x15/999999/999999.png) |
 | Active Tab            | Blue           | 0088FF | ![](https://placehold.co/15x15/0088FF/0088FF.png) |
 | Application Tabs      | Dark gray      | 333333 | ![](https://placehold.co/15x15/333333/333333.png) |
-| Sign Out Button       | Red            | cf9c99 | ![](https://placehold.co/15x15/cf9c99/cf9c99.png) |
-
-
+| Sign Out Button       | Red            | B3261E | ![](https://placehold.co/15x15/B3261E/B3261E.png) |
 
 ### Fonts
 
-For the Whole App we are going to use the font type Kanit
+For the Whole App we are going to use the font type Poppins
 
-<link href="https://fonts.googleapis.com/css2?family=Kanit&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Poppins&display=swap" rel="stylesheet">
 
-<p style="font-family: 'Kanit', sans-serif; font-size: 20px;">
-This text is using the Kanit font.
+<p style="font-family: 'Poppins', sans-serif; font-size: 20px;">
+This text is using the Poppins font, and it is the one that is going to be used for the app development.
 </p>
 
 ### Icons
 
-We are going to be using Free Images, Png for the Icons and our app Logo:
+For the Icons we will be using the Icons found on the collection Streamline UI.
 
-<img width="179" height="99" alt="image" src="https://github.com/user-attachments/assets/2f0b36f1-4f81-4f19-919e-b8de2e524fb7" />
+This collection contains the following Icons:
+
+| Name          | Icon |
+|---------------|------|
+| Store         | ![store](https://cdn.jsdelivr.net/gh/streamlinehq/streamlinehq/img/shopping-store-signage-3--street-sandwich-shops-shop-stores-board-sign-store--streamline-core.png) |
+| Cart          | ![cart](https://cdn.jsdelivr.net/gh/streamlinehq/streamlinehq/img/shopping-cart-1--ecommerce-shopping-cart-buy-sell-store--streamline-core.png) |
+| User          | ![user](https://cdn.jsdelivr.net/gh/streamlinehq/streamlinehq/img/user-1--users-contacts-user-profile-avatar-person-single--streamline-core.png) |
+| Package       | ![package](https://cdn.jsdelivr.net/gh/streamlinehq/streamlinehq/img/package-delivery--box-parcel-mail-cargo-shipment-packages--streamline-core.png) |
+| Money         | ![money](https://cdn.jsdelivr.net/gh/streamlinehq/streamlinehq/img/money-cash-1--finance-money-payment-cash-bill-banknote--streamline-core.png) |
+| Calendar      | ![calendar](https://cdn.jsdelivr.net/gh/streamlinehq/streamlinehq/img/calendar-1--time-date-calendar-schedule-day-planner--streamline-core.png) |
+| Chat          | ![chat](https://cdn.jsdelivr.net/gh/streamlinehq/streamlinehq/img/chat-1--chat-message-bubble-conversation-communication--streamline-core.png) |
+| Mail          | ![mail](https://cdn.jsdelivr.net/gh/streamlinehq/streamlinehq/img/mail-1--communication-email-letter-message-paper--streamline-core.png) |
+| Settings      | ![settings](https://cdn.jsdelivr.net/gh/streamlinehq/streamlinehq/img/settings-1--cog-gear-preferences-settings-control--streamline-core.png) |
+| Search        | ![search](https://cdn.jsdelivr.net/gh/streamlinehq/streamlinehq/img/search-1--search-zoom-magnifier-find-magnifying-glass--streamline-core.png) |
+
 
 ### Images & Illustrations
 
