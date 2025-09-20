@@ -31,18 +31,19 @@ For the Icons we will be using the Icons found on the collection Streamline UI.
 
 This are the most commonly used Icons inside the collection:
 
-| Name          | Icon |
-|---------------|------|
-| Store         | <img src="https://cdn.jsdelivr.net/gh/streamlinehq/streamlinehq/svg/shopping-store-signage-3--street-sandwich-shops-shop-stores-board-sign-store--streamline-core.svg" width="32"> |
-| Cart          | ![cart](https://cdn.jsdelivr.net/gh/streamlinehq/streamlinehq/img/shopping-cart-1--ecommerce-shopping-cart-buy-sell-store--streamline-core.png) |
-| User          | ![user](https://cdn.jsdelivr.net/gh/streamlinehq/streamlinehq/img/user-1--users-contacts-user-profile-avatar-person-single--streamline-core.png) |
-| Package       | ![package](https://cdn.jsdelivr.net/gh/streamlinehq/streamlinehq/img/package-delivery--box-parcel-mail-cargo-shipment-packages--streamline-core.png) |
-| Money         | ![money](https://cdn.jsdelivr.net/gh/streamlinehq/streamlinehq/img/money-cash-1--finance-money-payment-cash-bill-banknote--streamline-core.png) |
-| Calendar      | ![calendar](https://cdn.jsdelivr.net/gh/streamlinehq/streamlinehq/img/calendar-1--time-date-calendar-schedule-day-planner--streamline-core.png) |
-| Chat          | ![chat](https://cdn.jsdelivr.net/gh/streamlinehq/streamlinehq/img/chat-1--chat-message-bubble-conversation-communication--streamline-core.png) |
-| Mail          | ![mail](https://cdn.jsdelivr.net/gh/streamlinehq/streamlinehq/img/mail-1--communication-email-letter-message-paper--streamline-core.png) |
-| Settings      | ![settings](https://cdn.jsdelivr.net/gh/streamlinehq/streamlinehq/img/settings-1--cog-gear-preferences-settings-control--streamline-core.png) |
-| Search        | ![search](https://cdn.jsdelivr.net/gh/streamlinehq/streamlinehq/img/search-1--search-zoom-magnifier-find-magnifying-glass--streamline-core.png) |
+| Name      | Icon |
+|-----------|------|
+| Store     | <img src="https://cdn.jsdelivr.net/gh/streamlinehq/streamlinehq/png/shopping-store-signage-3--street-sandwich-shops-shop-stores-board-sign-store--streamline-core.png" width="32"> |
+| Cart      | <img src="https://cdn.jsdelivr.net/gh/streamlinehq/streamlinehq/png/shopping-cart-1--ecommerce-shopping-cart-buy-sell-store--streamline-core.png" width="32"> |
+| User      | <img src="https://cdn.jsdelivr.net/gh/streamlinehq/streamlinehq/png/user-1--users-contacts-user-profile-avatar-person-single--streamline-core.png" width="32"> |
+| Package   | <img src="https://cdn.jsdelivr.net/gh/streamlinehq/streamlinehq/png/package-delivery--box-parcel-mail-cargo-shipment-packages--streamline-core.png" width="32"> |
+| Money     | <img src="https://cdn.jsdelivr.net/gh/streamlinehq/streamlinehq/png/money-cash-1--finance-money-payment-cash-bill-banknote--streamline-core.png" width="32"> |
+| Calendar  | <img src="https://cdn.jsdelivr.net/gh/streamlinehq/streamlinehq/png/calendar-1--time-date-calendar-schedule-day-planner--streamline-core.png" width="32"> |
+| Chat      | <img src="https://cdn.jsdelivr.net/gh/streamlinehq/streamlinehq/png/chat-1--chat-message-bubble-conversation-communication--streamline-core.png" width="32"> |
+| Mail      | <img src="https://cdn.jsdelivr.net/gh/streamlinehq/streamlinehq/png/mail-1--communication-email-letter-message-paper--streamline-core.png" width="32"> |
+| Settings  | <img src="https://cdn.jsdelivr.net/gh/streamlinehq/streamlinehq/png/settings-1--cog-gear-preferences-settings-control--streamline-core.png" width="32"> |
+| Search    | <img src="https://cdn.jsdelivr.net/gh/streamlinehq/streamlinehq/png/search-1--search-zoom-magnifier-find-magnifying-glass--streamline-core.png" width="32"> |
+
 
 
 ### Images & Illustrations
