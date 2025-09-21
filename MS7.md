@@ -118,23 +118,45 @@ Our App Logo is going to be the following:
 
 ### Native Prototype
 
-**FLutter**
+#### FLutter
 
-**Kotlin**
+**1. Launch Screen**
 
-Host screen
+**2. Log In Screen**
+
+**3. Register Screen**
+
+**4. Home Screen**
+
+**5. Trip Screen**
+
+**6. Messages Screen**
+
+**7. Host Screen**
+
+**8. Account Screen**
+
+**9. Settings Screen**
+
+**10. Currency Screen**
+
+**11. Legal Screen**
+
+#### Kotlin
+
+**Host screen**
 
 <img width="250" height="500" alt="image" src="https://github.com/user-attachments/assets/5ea49c74-be28-4a8b-ba63-4909286c0ec2" />
 
-Homepage screen
+**Homepage screen**
 
 <img width="250" height="500" alt="image" src="https://github.com/user-attachments/assets/cf2fc264-dfdd-4649-bc1f-f6302c6662e6" />
 
-Trips screen
+**Trips screen**
 
 <img width="250" height="500" alt="image" src="https://github.com/user-attachments/assets/c2545fa8-d374-406d-bdf0-81d8015f19ff" />
 
-Launch screen
+**Launch screen**
 
 <img width="250" height="500" alt="image" src="https://github.com/user-attachments/assets/effb4e4e-5fd5-4c27-8e8f-f324eeaeac7f" />
 
