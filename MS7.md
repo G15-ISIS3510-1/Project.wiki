@@ -122,6 +122,7 @@ Our App Logo is going to be the following:
 
 **1. Launch Screen**
 <img width="573" height="970" alt="image" src="https://github.com/user-attachments/assets/91b35d08-17e0-47dc-ab00-36152035a173" />
+
 **2. Log In Screen**
 <img width="520" height="974" alt="image" src="https://github.com/user-attachments/assets/c3c7bac7-304d-4b4d-a75f-b5bc01f18c26" />
 
