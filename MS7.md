@@ -126,7 +126,7 @@ Host screen
 
 <img width="250" height="500" alt="image" src="https://github.com/user-attachments/assets/5ea49c74-be28-4a8b-ba63-4909286c0ec2" />
 
-HomePage screen
+Homepage screen
 
 <img width="250" height="500" alt="image" src="https://github.com/user-attachments/assets/cf2fc264-dfdd-4649-bc1f-f6302c6662e6" />
 
