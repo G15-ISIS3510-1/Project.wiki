@@ -120,6 +120,8 @@ Our App Logo is going to be the following:
 
 **FLutter**
 
+**Kotlin**
+
 Host screen
 
 <img width="250" height="500" alt="image" src="https://github.com/user-attachments/assets/5ea49c74-be28-4a8b-ba63-4909286c0ec2" />
@@ -135,7 +137,4 @@ Trips screen
 Launch screen
 
 <img width="250" height="500" alt="image" src="https://github.com/user-attachments/assets/effb4e4e-5fd5-4c27-8e8f-f324eeaeac7f" />
-
-
-**Kotlin**
 
