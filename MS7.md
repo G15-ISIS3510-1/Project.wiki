@@ -138,9 +138,11 @@ Our App Logo is going to be the following:
 
 **9. Settings Screen**
 
-**10. Currency Screen**
+**10. Visited Places Screen**
 
-**11. Legal Screen**
+**11. Currency Screen**
+
+**12. Legal Screen**
 
 #### Kotlin
 
