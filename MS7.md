@@ -122,7 +122,7 @@ Our App Logo is going to be the following:
 
 Host screen
 
-<img width="500" height="1000" alt="image" src="https://github.com/user-attachments/assets/5ea49c74-be28-4a8b-ba63-4909286c0ec2" />
+<img width="250" height="500" alt="image" src="https://github.com/user-attachments/assets/5ea49c74-be28-4a8b-ba63-4909286c0ec2" />
 
 HomePage screen
 
