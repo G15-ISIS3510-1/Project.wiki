@@ -121,15 +121,19 @@ Our App Logo is going to be the following:
 **FLutter**
 
 Host screen
-<img width="718" height="1599" alt="image" src="https://github.com/user-attachments/assets/5ea49c74-be28-4a8b-ba63-4909286c0ec2" />
+
+<img width="500" height="1000" alt="image" src="https://github.com/user-attachments/assets/5ea49c74-be28-4a8b-ba63-4909286c0ec2" />
 
 HomePage screen
+
 <img width="718" height="1599" alt="image" src="https://github.com/user-attachments/assets/cf2fc264-dfdd-4649-bc1f-f6302c6662e6" />
 
 Trips screen
+
 <img width="718" height="1599" alt="image" src="https://github.com/user-attachments/assets/c2545fa8-d374-406d-bdf0-81d8015f19ff" />
 
 Launch screen
+
 <img width="718" height="1599" alt="image" src="https://github.com/user-attachments/assets/effb4e4e-5fd5-4c27-8e8f-f324eeaeac7f" />
 
 
