@@ -127,51 +127,51 @@ Our App Logo is going to be the following:
 
 **1. Launch Screen**
 
-<img width="573" height="970" alt="image" src="https://github.com/user-attachments/assets/91b35d08-17e0-47dc-ab00-36152035a173" />
+<img width="360" height="640" alt="image" src="https://github.com/user-attachments/assets/93e812b4-ff6f-4574-a376-a25f841d0342" />
 
 **2. Log In Screen**
 
-<img width="520" height="974" alt="image" src="https://github.com/user-attachments/assets/c3c7bac7-304d-4b4d-a75f-b5bc01f18c26" />
+<img width="360" height="640" alt="image" src="https://github.com/user-attachments/assets/0a90478d-b450-4baf-8dfe-35225dbe9507" />
 
 **3. Register Screen**
 
-<img width="532" height="955" alt="image" src="https://github.com/user-attachments/assets/0323bf69-ebba-4578-b044-93304f70cd66" />
+<img width="360" height="640" src="https://github.com/user-attachments/assets/edff91cb-fa3b-4015-ac85-ac297a0283f7" />
 
 **4. Home Screen**
 
-<img width="494" height="964" alt="image" src="https://github.com/user-attachments/assets/0fb764c8-fc61-4bac-a5e0-0c874ca46e1f" />
+<img width="360" height="640" alt="image" src="https://github.com/user-attachments/assets/edc74ff9-dbad-48b2-91f2-46ae9c2d3fe4" />
 
 **5. Trip Screen**
 
-<img width="492" height="964" alt="image" src="https://github.com/user-attachments/assets/4e4fba70-5125-4641-b7e8-9e6c07f7d973" />
+<img width="360" height="640" alt="image" src="https://github.com/user-attachments/assets/78b53995-c4d9-4c56-819f-2368a06b90e3" />
 
 **6. Messages Screen**
 
-<img width="477" height="968" alt="image" src="https://github.com/user-attachments/assets/de85936a-b2ee-4304-9df7-297e01b125f8" />
+<img width="360" height="640" alt="image" src="https://github.com/user-attachments/assets/b49d460f-6094-496a-bd3f-b4bc37554315" />
 
 **7. Host Screen**
 
-<img width="474" height="958" alt="image" src="https://github.com/user-attachments/assets/08f92a82-ae58-422a-a4e6-9b3cac17a8df" />
+<img width="360" height="640" alt="image" src="https://github.com/user-attachments/assets/61335a01-36b5-49e4-bf2a-e20b0694ac57" />
 
 **8. Account Screen**
 
-<img width="496" height="968" alt="image" src="https://github.com/user-attachments/assets/79c38662-44fb-4eaf-a9c7-50200001ef6a" />
+<img width="360" height="640" alt="image" src="https://github.com/user-attachments/assets/c86dbdbf-7c5a-4028-a7b9-701b72557053" />
 
 **9. Settings Screen**
 
-<img width="495" height="960" alt="image" src="https://github.com/user-attachments/assets/190cb57f-5bb9-4ba6-a74f-57c60e5beec2" />
+<img width="360" height="640" alt="image" src="https://github.com/user-attachments/assets/2c364ef8-06d0-4dba-b9f5-a90d996b410e" />
 
 **10. Visited Places Screen**
 
-<img width="482" height="959" alt="image" src="https://github.com/user-attachments/assets/6411bc05-0f49-40f4-9d8c-63aa9f8286b1" />
+<img width="360" height="640" alt="image" src="https://github.com/user-attachments/assets/de95b742-c331-407d-83e8-bda93a288f56" />
 
 **11. Currency Screen**
 
-<img width="469" height="966" alt="image" src="https://github.com/user-attachments/assets/db9e45c2-cc90-41b9-aac4-0e40a27cdc04" />
+<img width="360" height="640" alt="image" src="https://github.com/user-attachments/assets/1caa7625-9c18-4729-b5fb-0d04342f6f5e" />
 
 **12. Legal Screen**
 
-<img width="495" height="964" alt="image" src="https://github.com/user-attachments/assets/b1589c5a-5b2f-4aee-ae6e-a72aa3e8f495" />
+<img width="360" height="640" alt="image" src="https://github.com/user-attachments/assets/bdf4e78f-77a7-43d8-a6f0-aaccb0898c5d" />
 
 #### Kotlin
 
