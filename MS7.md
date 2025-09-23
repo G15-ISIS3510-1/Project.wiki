@@ -220,6 +220,7 @@ Our App Logo is going to be the following:
 
 **10. Visited Places Screen**
 
+<img width="219" height="446" alt="image" src="https://github.com/user-attachments/assets/18d6d5af-efc4-40e2-ad5b-69e4f83c69fa" />
 
 
 **11. Currency Screen**
