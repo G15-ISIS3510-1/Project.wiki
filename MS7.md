@@ -223,6 +223,7 @@ Our App Logo is going to be the following:
 
 
 **12. Legal Screen**
+
 <img width="250" height="500" alt="image" src="https://github.com/user-attachments/assets/f842dfd3-8265-4e34-9ad8-024caeb090fa" />
 
 
