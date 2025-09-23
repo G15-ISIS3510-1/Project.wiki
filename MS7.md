@@ -181,6 +181,7 @@ Our App Logo is going to be the following:
 
 **2. Log In Screen**
 
+![WhatsApp Image 2025-09-22 at 17 26 38](https://github.com/user-attachments/assets/b6e5dc57-7050-4f52-87f8-d588a31c7615)
 
 
 **3. Register Screen**
