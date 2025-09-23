@@ -186,6 +186,7 @@ Our App Logo is going to be the following:
 
 **3. Register Screen**
 
+<img width="250" height="500" alt="image" src="https://github.com/user-attachments/assets/12adebd3-8208-4c17-bb81-1e9ad81ebabd" />
 
 
 **4. Home Screen**
@@ -198,6 +199,7 @@ Our App Logo is going to be the following:
 
 **6. Messages Screen**
 
+<img width="250" height="500" alt="image" src="https://github.com/user-attachments/assets/d9040cc4-b998-4df1-9f32-5adcdef12d3a" />
 
 
 **7. Host Screen**
@@ -221,5 +223,7 @@ Our App Logo is going to be the following:
 
 
 **12. Legal Screen**
+<img width="250" height="500" alt="image" src="https://github.com/user-attachments/assets/f842dfd3-8265-4e34-9ad8-024caeb090fa" />
+
 
 
