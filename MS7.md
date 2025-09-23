@@ -225,6 +225,9 @@ Our App Logo is going to be the following:
 
 **11. Currency Screen**
 
+<img width="213" height="445" alt="image" src="https://github.com/user-attachments/assets/8bf14ab2-d85b-4b76-bf54-9ebf0355710e" />
+
+
 
 
 **12. Legal Screen**
