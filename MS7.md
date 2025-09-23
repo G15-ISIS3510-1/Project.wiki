@@ -207,10 +207,12 @@ Our App Logo is going to be the following:
 <img width="250" height="500" alt="image" src="https://github.com/user-attachments/assets/5ea49c74-be28-4a8b-ba63-4909286c0ec2" />
 
 **8. Account Screen**
+<img width="213" height="443" alt="image" src="https://github.com/user-attachments/assets/c8daa1f9-7d66-4b01-a75d-fadaf609f1b3" />
 
 
 
 **9. Settings Screen**
+<img width="213" height="446" alt="image" src="https://github.com/user-attachments/assets/64b95330-afdc-4e80-806f-6cf6f8d4daeb" />
 
 
 
