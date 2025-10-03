@@ -1,1 +1,8 @@
-#
+## Implemented Business Questions
+
+## Analytics Pipeline
+
+## Architectural Design
+
+## Implemented Functionalities
+
