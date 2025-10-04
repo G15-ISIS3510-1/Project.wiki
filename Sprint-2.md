@@ -29,8 +29,7 @@ BQ Jairo Fierro
 
 ### Features implemented:
 
-- Context-Aware Feature:  
-  Automatic Dark Theme activation based on the user’s local time (enables dark mode during late hours for better user experience).
+- Context-Aware Feature: Automatic Dark Theme activation based on the user’s local time (enables dark mode during late hours for better user experience).
 
 - Authentication:
   Secure JWT-based authentication to protect API endpoints and maintain user session integrity.
