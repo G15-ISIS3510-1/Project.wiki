@@ -6,3 +6,15 @@
 
 ## Implemented Functionalities
 
+## Documentation of Kotlin Team
+
+Patrones realizados: 
+Repository - Marcos España
+dede - Juan Felipe Puig 
+ddee - Jairo Fierro
+
+Bussines Question:
+Which are the top three highest-rated vehicles available for the user’s selected dates and location? Marcos España
+
+
+Photos of the App: 
