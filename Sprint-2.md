@@ -26,7 +26,7 @@ The Analytics Pipeline is centered on developing an answer to the BQ type 2: How
 
 The following diagram represents the pipeline procedure:
 
-<img width="1920" height="1080" alt="ANALYTICS PIPELINE" src="https://github.com/user-attachments/assets/b705bd31-d91d-46ad-8a2b-fed67a3c0076" />
+<img width="600" alt="ANALYTICS PIPELINE" src="https://github.com/user-attachments/assets/b705bd31-d91d-46ad-8a2b-fed67a3c0076" />
 
 ## Architectural Design
 
