@@ -1,30 +1,7 @@
 ## Implemented Business Questions
 
-## Analytics Pipeline
+### Kotlin
 
-## Architectural Design
-
-### Backend Design
-<img src="https://github.com/user-attachments/assets/0a521917-12a5-49ee-afa5-33c3fdbc08ff" alt="Backend Design" width="600"/>
-
-### Kotlin Design
-<img src="https://github.com/user-attachments/assets/ae04d3f3-e351-421c-839b-df838e463a7d" alt="Kotlin Design" width="600"/>
-
-## Implemented Functionalities
-
-## Documentation of Kotlin Team
-
-### Patterns:
- 
-- *Repository Pattern* – Implemented by: Marcos España  
-  Manages data operations and abstracts the data source layer to improve code organization and maintainability.
-
-- *Strategy Pattern* - Implemented by: Juan Felipe Puig 
-  Allows an object to dynamically choose and change its behavior at runtime from a family of interchangeable algorithms.
-
-Pendiente - Jairo Fierro
-
-###  Bussines Question:
 1. Which are the top three highest-rated vehicles available for the user’s selected dates and location?  
    Owner: Marcos España  
    Description: Retrieves and displays the top-rated vehicles filtered by the user’s selected date range and area.
@@ -35,6 +12,52 @@ Pendiente - Jairo Fierro
 
 BQ Jairo Fierro
 
+### Flutter
+
+1. How much time remains before the user’s active booking starts, and has it reached the threshold (of 1 hour) to trigger a reminder notification?
+
+Owner: Juan Esteban Diaz C
+Description: Focuses on determining how much time does a user has before his booking starts, when the time is below 1 hour it sends a notification.
+
+
+## Analytics Pipeline
+
+The Analytics Pipeline is centered on developing an answer to the BQ type 2: How much time remains before the user’s active booking starts, and has it reached the threshold (of 1 hour) to trigger a reminder notification? Thanks to the Pipeline we can get the confirmed bookings for an user, and it helps to sort them according to the time left for them to begin, and for the case when a booking has a time of 1 hour or less, it helps to implement a notification system. The data is taken out from the postgres data base, so basically it is a get for all the bookings, later in the back there is a calculation of the time a booking has left from beginning at the actual time. For example, if the booking is for 19:20 and the current system time is 18:00 the back will respond with 1h20 because it is the time left for the booking to start. Later this reponse is recieved at the front and the bookings are sorted according to the time it has before starting, giving the most importance to the ones that are more close to begin. So basically the pipeline takes the raw booking data and outputs the time left for everyone of them and if there is need for a notification or not.
+
+The following diagram represents the pipeline procedure:
+
+<img width="1920" height="1080" alt="ANALYTICS PIPELINE" src="https://github.com/user-attachments/assets/b705bd31-d91d-46ad-8a2b-fed67a3c0076" />
+
+## Architectural Design
+
+### Backend Design
+<img src="https://github.com/user-attachments/assets/0a521917-12a5-49ee-afa5-33c3fdbc08ff" alt="Backend Design" width="600"/>
+
+### Kotlin Design
+<img src="https://github.com/user-attachments/assets/ae04d3f3-e351-421c-839b-df838e463a7d" alt="Kotlin Design" width="600"/>
+
+### Flutter Design
+
+## Implemented Functionalities
+
+### Documentation of Kotlin Team
+
+#### Patterns:
+
+- *Factory* - Implemented by: Juan Esteban Diaz C
+The factory pattern is used on the frontend for creating data models from the JSON responses from the back. Inside the models for booking there is a presence of factory constructors for being able to map the response JSON obtained from the back (Analytic Pipeline Services). This makes it easy that on the frontend the JSON answer can be interpreted as an instance of bookings model.
+
+### Documentation of Kotlin Team
+
+#### Patterns:
+ 
+- *Repository Pattern* – Implemented by: Marcos España  
+  Manages data operations and abstracts the data source layer to improve code organization and maintainability.
+
+- *Strategy Pattern* - Implemented by: Juan Felipe Puig 
+  Allows an object to dynamically choose and change its behavior at runtime from a family of interchangeable algorithms.
+
+Pendiente - Jairo Fierro
 
 ### Features implemented:
 
