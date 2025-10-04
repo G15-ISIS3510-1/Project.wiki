@@ -4,6 +4,12 @@
 
 ## Architectural Design
 
+### Backend Design
+<img src="https://github.com/user-attachments/assets/0a521917-12a5-49ee-afa5-33c3fdbc08ff" alt="Backend Design" width="600"/>
+
+### Kotlin Design
+<img src="https://github.com/user-attachments/assets/ae04d3f3-e351-421c-839b-df838e463a7d" alt="Kotlin Design" width="600"/>
+
 ## Implemented Functionalities
 
 ## Documentation of Kotlin Team
@@ -36,5 +42,6 @@ BQ Jairo Fierro
 
 - Vehicle Ranking: 
   Functionality to retrieve and display the top three highest-rated vehicles for a given area and selected dates.
+
 
 
