@@ -16,10 +16,11 @@
 
 ### Patterns:
  
-- **Repository Pattern – Implemented by: Marcos España  
+- *Repository Pattern* – Implemented by: Marcos España  
   Manages data operations and abstracts the data source layer to improve code organization and maintainability.
 
-Pendinte - Juan Felipe Puig 
+- *Strategy Pattern* - Implemented by: Juan Felipe Puig 
+  Allows an object to dynamically choose and change its behavior at runtime from a family of interchangeable algorithms.
 
 Pendiente - Jairo Fierro
 
@@ -28,7 +29,9 @@ Pendiente - Jairo Fierro
    Owner: Marcos España  
    Description: Retrieves and displays the top-rated vehicles filtered by the user’s selected date range and area.
 
-BQ Juan Puig
+2. How much time remains before the user’s active booking starts, and has it reached the threshold (of 1 hour) to trigger a reminder notification?
+   Owner: Juan Felipe Puig
+   Description: Analyzes when the user accesses and authenticates to the application, and if they do not make a reservation, then triggers an alert after one hour.
 
 BQ Jairo Fierro
 
@@ -42,6 +45,15 @@ BQ Jairo Fierro
 
 - Vehicle Ranking: 
   Functionality to retrieve and display the top three highest-rated vehicles for a given area and selected dates.
+
+- Currency Suggestion:
+  Smart functionality that detects the location of the cell phone or device using different methods in case one does not work and suggests a currency to use.
+
+- Notification for booking:
+  Functionality that detects whether the user has successfully authenticated in the backend and, after one hour, sends a notification if they have not made a reservation in the application.
+
+<img width="402" height="894" alt="image" src="https://github.com/user-attachments/assets/a595c480-e7c2-4d22-8a03-147c87918ada" />
+
 
 
 
