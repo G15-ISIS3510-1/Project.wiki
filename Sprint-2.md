@@ -18,9 +18,9 @@ Pendinte - Juan Felipe Puig
 Pendiente - Jairo Fierro
 
 ###  Bussines Question:
-1. **Which are the top three highest-rated vehicles available for the user’s selected dates and location?**  
-   *Owner:* **Marcos España**  
-   *Description:* Retrieves and displays the top-rated vehicles filtered by the user’s selected date range and area.
+1. Which are the top three highest-rated vehicles available for the user’s selected dates and location?  
+   Owner: Marcos España  
+   Description: Retrieves and displays the top-rated vehicles filtered by the user’s selected date range and area.
 
 BQ Juan Puig
 
