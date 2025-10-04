@@ -49,6 +49,9 @@ BQ Jairo Fierro
 - Currency Suggestion:
   Smart functionality that detects the location of the cell phone or device using different methods in case one does not work and suggests a currency to use.
 
+<img width="199" height="445" alt="image" src="https://github.com/user-attachments/assets/78adf33a-569b-4817-ae4e-b8ea349ea711" />
+
+
 - Notification for booking:
   Functionality that detects whether the user has successfully authenticated in the backend and, after one hour, sends a notification if they have not made a reservation in the application.
 
