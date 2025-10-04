@@ -10,7 +10,7 @@
 
 ### Patterns:
  
-- **Repository Pattern** – *Implemented by:* **Marcos España**  
+- **Repository Pattern – Implemented by: Marcos España  
   Manages data operations and abstracts the data source layer to improve code organization and maintainability.
 
 Pendinte - Juan Felipe Puig 
@@ -33,7 +33,7 @@ BQ Jairo Fierro
   Automatic Dark Theme activation based on the user’s local time (enables dark mode during late hours for better user experience).
 
 - Authentication:
-  Secure JWT-based authentication** to protect API endpoints and maintain user session integrity.
+  Secure JWT-based authentication to protect API endpoints and maintain user session integrity.
 
 - Vehicle Ranking: 
   Functionality to retrieve and display the top three highest-rated vehicles for a given area and selected dates.
