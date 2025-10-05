@@ -183,3 +183,7 @@ The following diagram represents the pipeline procedure:
   With this functionality, two sensors are used: the camera and the phone’s GPS. When creating a new vehicle, the user can use the device's built-in camera to take a photo directly from the app. This image is uploaded and stored along with the vehicle's license plate, allowing for a more complete visual record of each vehicle in the system.  
   <img width="402" height="894" alt="image" src="https://github.com/user-attachments/assets/882006f2-3940-474c-a723-56da5f453a0a" />  
   <img width="402" height="894" alt="image" src="https://github.com/user-attachments/assets/3f9fc966-d732-4e75-9ec8-0d38c7eb750b" />
+
+## Ethics Video
+
+[Video](https://drive.google.com/file/d/1tdlhrjG494MR9jOB2V7SuL7Fpx6EnHdX/view?usp=sharing)
