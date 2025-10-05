@@ -37,15 +37,35 @@ The following diagram represents the pipeline procedure:
 <img src="https://github.com/user-attachments/assets/ae04d3f3-e351-421c-839b-df838e463a7d" alt="Kotlin Design" width="600"/>
 
 ### Flutter Design
+<img width="600" alt="FLUTTER APP ARCHITECTURE" src="https://github.com/user-attachments/assets/a8deac96-a57d-448d-8cd7-36bcda06cab1" />
 
 ## Implemented Functionalities
 
-### Documentation of Kotlin Team
+### Documentation of Flutter Team
 
 #### Patterns:
 
 - *Factory* - Implemented by: Juan Esteban Diaz C
 The factory pattern is used on the frontend for creating data models from the JSON responses from the back. Inside the models for booking there is a presence of factory constructors for being able to map the response JSON obtained from the back (Analytic Pipeline Services). This makes it easy that on the frontend the JSON answer can be interpreted as an instance of bookings model.
+
+#### Features implemented:
+
+- Camera for uploading pictures of vehicles: When creating a vehicle the user can use the android physical camera for taking a picture of it.
+
+- Google Map for Looking at Previous Destinations: When the user checks his previous destinations, google map will open for him to look at them.
+This is what the user sees in his visited places screen:
+<img width="341" height="711" alt="image" src="https://github.com/user-attachments/assets/0154570a-826c-4c82-8153-05dceb14b61b" />
+
+And when he clicks in one of the previous destinations:
+
+
+- Booking Notificator: When the user looks at his bookings he will see the information related to it.
+If the user does not have any booking this is the screen:
+<img width="353" height="709" alt="image" src="https://github.com/user-attachments/assets/749fba5a-39a8-4a1f-9307-7c336a695b93" />
+
+However if he has confirmed bookings:
+
+
 
 ### Documentation of Kotlin Team
 
@@ -59,7 +79,7 @@ The factory pattern is used on the frontend for creating data models from the JS
 
 Pendiente - Jairo Fierro
 
-### Features implemented:
+#### Features implemented:
 
 - Context-Aware Feature: Automatic Dark Theme activation based on the user’s local time (enables dark mode during late hours for better user experience).
 
