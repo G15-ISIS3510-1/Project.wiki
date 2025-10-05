@@ -103,6 +103,27 @@ However if he has confirmed bookings:
 - *Use Case / Interactor* - Implemented by: Jairo Fierro
    It encapsulates business logic into reusable, testable units that orchestrate data flow between the presentation layer and data sources, ensuring a clear separation of concerns and allowing the application to remain independent of the details of the framework.
 
+How the use case/interactor was implemented??
+
+The pattern was applied to the payment method analysis functionality (PaymentAnalytics), following the Clean Architecture with the following flow:
+UI → ViewModel → Use Case → Repository → API
+Main components:
+
+GetPaymentMethodAdoption (Use Case): Executes the business logic
+PaymentsRepository (Interface): Defines the data contract
+PaymentAnalyticsRepository (Implementation): Obtains data from the API
+PaymentAnalyticsViewModel: Coordinates execution and manages UI state
+
+Benefits achieved:
+
+Separation of Concerns: Each layer has a single responsibility
+Dependency Inversion: ViewModel depends on abstractions, not implementations
+Single Responsibility: Use Case executes only one business operation
+Testability: Decoupled layers allow unit testing with mocks
+Reusability: The same Use Case can be used in multiple contexts without duplicating code
+
+
+
 #### Features implemented:
 
 - Context-Aware Feature: Automatic Dark Theme activation based on the user’s local time (enables dark mode during late hours for better user experience).
