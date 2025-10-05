@@ -131,11 +131,24 @@ Benefits achieved:
 
 - Context-Aware Feature: Automatic Dark Theme activation based on the user’s local time (enables dark mode during late hours for better user experience).
 
+White theme:
+<img width="402" height="894" alt="Screenshot 2025-10-04 at 8 59 42 PM" src="https://github.com/user-attachments/assets/0dbc74fc-e13f-43e8-b0be-681b7e397c12" />
+
+Dark theme:
+
+<img width="402" height="894" alt="Screenshot 2025-10-04 at 9 04 02 PM" src="https://github.com/user-attachments/assets/97ca8b88-fccd-4cff-bf91-b4878163cb7a" />
+
+
 - Authentication:
   Secure JWT-based authentication to protect API endpoints and maintain user session integrity.
 
 - Vehicle Ranking: 
   Functionality to retrieve and display the top three highest-rated vehicles for a given area and selected dates.
+
+<img width="402" height="894" alt="Screenshot 2025-10-04 at 9 00 06 PM" src="https://github.com/user-attachments/assets/83717cdf-be7a-4681-baae-4892711ef9ef" />
+Filters:
+<img width="402" height="894" alt="Screenshot 2025-10-04 at 9 00 19 PM" src="https://github.com/user-attachments/assets/77fa07c0-907f-4dc2-9784-f7de9921ddaa" />
+
 
 - Currency Suggestion:
   Smart functionality that detects the location of the cell phone or device using different methods in case one does not work and suggests a currency to use.
