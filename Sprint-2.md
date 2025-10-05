@@ -132,6 +132,7 @@ Benefits achieved:
 - Context-Aware Feature: Automatic Dark Theme activation based on the user’s local time (enables dark mode during late hours for better user experience).
 
 White theme:
+
 <img width="199" height="445" alt="Screenshot 2025-10-04 at 8 59 42 PM" src="https://github.com/user-attachments/assets/0dbc74fc-e13f-43e8-b0be-681b7e397c12" />
 
 Dark theme:
