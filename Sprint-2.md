@@ -125,5 +125,17 @@ However if he has confirmed bookings:
 <img width="402" height="894" alt="image" src="https://github.com/user-attachments/assets/a595c480-e7c2-4d22-8a03-147c87918ada" />
 
 
+- Google Maps to view vehicle locations:
+The vehicle location feature uses a third-party service, the Google Maps API, to display active vehicles on an interactive map. This allows users to view nearby options based on their GPS location and make more informed rental decisions.
+
+<img width="402" height="894" alt="image" src="https://github.com/user-attachments/assets/60599e88-632f-4330-af60-b021d822d3ed" />
+
+- Camera to upload vehicle photos:
+With this functionality, two sensors are used: the camera and the phone’s GPS. When creating a new vehicle, the user can use the device's built-in camera to take a photo directly from the app. This image is uploaded and stored along with the vehicle's license plate, allowing for a more complete visual record of each vehicle in the system.
+
+<img width="402" height="894" alt="image" src="https://github.com/user-attachments/assets/882006f2-3940-474c-a723-56da5f453a0a" />
+
+<img width="402" height="894" alt="image" src="https://github.com/user-attachments/assets/3f9fc966-d732-4e75-9ec8-0d38c7eb750b" />
+
 
 
