@@ -94,8 +94,7 @@ zone in the past month?
 - Which are the top three highest-rated vehicles available for the user’s selected
 dates and location?
 - How much time remains before the user’s active booking starts, and has it reached the threshold (of 1 hour) to trigger a reminder notification?
-- What is the most efficient route (considering distance and traffic) for the user to pick
-up and return the reserved vehicle?
+- Has one hour elapsed since the user’s successful sign-in without initiating a booking, and should the app now send a one-time reminder that deep-links into the booking flow?
 
 **Type 3:**
 - Which app functionalities (e.g., search filters, chat with owner, damage report) are
