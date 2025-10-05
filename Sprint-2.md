@@ -100,7 +100,8 @@ However if he has confirmed bookings:
 - *Strategy Pattern* - Implemented by: Juan Felipe Puig 
   Allows an object to dynamically choose and change its behavior at runtime from a family of interchangeable algorithms.
 
-Pendiente - Jairo Fierro
+- *Use Case / Interactor* - Implemented by: Jairo Fierro
+   It encapsulates business logic into reusable, testable units that orchestrate data flow between the presentation layer and data sources, ensuring a clear separation of concerns and allowing the application to remain independent of the details of the framework.
 
 #### Features implemented:
 
