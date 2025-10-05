@@ -49,23 +49,37 @@ The following diagram represents the pipeline procedure:
 The factory pattern is used on the frontend for creating data models from the JSON responses from the back. Inside the models for booking there is a presence of factory constructors for being able to map the response JSON obtained from the back (Analytic Pipeline Services). This makes it easy that on the frontend the JSON answer can be interpreted as an instance of bookings model.
 
 #### Features implemented:
+- Context Aware:
+<img width="406" height="721" alt="image" src="https://github.com/user-attachments/assets/f1c85720-3424-4692-91f0-4706c0f40ed6" />
+
+- Registration:
+<img width="397" height="717" alt="image" src="https://github.com/user-attachments/assets/11aa2c5a-9c4d-4c42-8962-0ea96a459c54" />
+<img width="397" height="715" alt="image" src="https://github.com/user-attachments/assets/a3e2a93b-8a37-4c2e-a906-7317a2b84fb0" />
+
+- Login:
+<img width="406" height="716" alt="image" src="https://github.com/user-attachments/assets/8c1d03f8-ec3c-4996-8774-b6e1f9358c89" />
+<img width="396" height="717" alt="image" src="https://github.com/user-attachments/assets/38b9157b-0301-4cd3-8261-845d4ee553cc" />
+<img width="399" height="715" alt="image" src="https://github.com/user-attachments/assets/699c2735-18b1-483b-8be8-d187af65d4bc" />
+
 
 - Camera for uploading pictures of vehicles: When creating a vehicle the user can use the android physical camera for taking a picture of it.
+<img width="397" height="717" alt="image" src="https://github.com/user-attachments/assets/a7da479a-3d4f-4cfc-97e2-0ab731ea12c0" />
 
 - Google Map for Looking at Previous Destinations: When the user checks his previous destinations, google map will open for him to look at them.
 This is what the user sees in his visited places screen:
 <img width="341" height="711" alt="image" src="https://github.com/user-attachments/assets/0154570a-826c-4c82-8153-05dceb14b61b" />
 
 And when he clicks in one of the previous destinations:
+<img width="600" alt="previousDestination" src="https://github.com/user-attachments/assets/99abd759-376a-4c6d-ab22-445efa4e745c" />
 
+The app automatically opens Google Maps for looking at the previous destination.
 
 - Booking Notificator: When the user looks at his bookings he will see the information related to it.
 If the user does not have any booking this is the screen:
 <img width="353" height="709" alt="image" src="https://github.com/user-attachments/assets/749fba5a-39a8-4a1f-9307-7c336a695b93" />
 
 However if he has confirmed bookings:
-
-
+<img width="394" height="715" alt="image" src="https://github.com/user-attachments/assets/d249e190-2da1-41fb-9654-3ccfdd22961f" />
 
 ### Documentation of Kotlin Team
 
