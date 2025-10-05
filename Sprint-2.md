@@ -10,7 +10,11 @@
    Owner: Juan Felipe Puig
    Description: Analyzes when the user accesses and authenticates to the application, and if they do not make a reservation, then triggers an alert after one hour.
 
-BQ Jairo Fierro
+3. Which payment methods (credit card, PSE, digital wallets) have shown the lowest adoption among users in the past 3 months?
+   Owner: Jairo Fierro
+   Description: Compute and show the least-used payment methods (credit card, PSE, wallets, etc.) over the last 90 days.
+
+
 
 ### Flutter
 
