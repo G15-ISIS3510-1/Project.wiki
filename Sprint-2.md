@@ -6,7 +6,7 @@
    Owner: Marcos España  
    Description: Retrieves and displays the top-rated vehicles filtered by the user’s selected date range and area.
 
-2. How much time remains before the user’s active booking starts, and has it reached the threshold (of 1 hour) to trigger a reminder notification?
+2. Has one hour elapsed since the user’s successful sign-in without initiating a booking, and should the app now send a one-time reminder that deep-links into the booking flow?
    Owner: Juan Felipe Puig
    Description: Analyzes when the user accesses and authenticates to the application, and if they do not make a reservation, then triggers an alert after one hour.
 
