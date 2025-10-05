@@ -14,6 +14,9 @@
 Owner: Jairo Fierro
 Description: Compute and show the least-used payment methods (credit card, PSE, wallets, etc.) over the last 90 days.
 
+<img width="402" height="894" alt="image" src="https://github.com/user-attachments/assets/5ee6d91b-ec1f-4eca-9798-bdf1a359824e" />
+
+
 
 
 ### Flutter
@@ -116,11 +119,11 @@ PaymentAnalyticsViewModel: Coordinates execution and manages UI state
 
 Benefits achieved:
 
-Separation of Concerns: Each layer has a single responsibility
-Dependency Inversion: ViewModel depends on abstractions, not implementations
-Single Responsibility: Use Case executes only one business operation
-Testability: Decoupled layers allow unit testing with mocks
-Reusability: The same Use Case can be used in multiple contexts without duplicating code
+- Separation of Concerns: Each layer has a single responsibility
+- Dependency Inversion: ViewModel depends on abstractions, not implementations
+- Single Responsibility: Use Case executes only one business operation
+- Testability: Decoupled layers allow unit testing with mocks
+- Reusability: The same Use Case can be used in multiple contexts without duplicating code
 
 
 
