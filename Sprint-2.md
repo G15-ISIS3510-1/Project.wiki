@@ -63,22 +63,27 @@ The factory pattern is used on the frontend for creating data models from the JS
 
 
 - Camera for uploading pictures of vehicles: When creating a vehicle the user can use the android physical camera for taking a picture of it.
+
 <img width="397" height="717" alt="image" src="https://github.com/user-attachments/assets/a7da479a-3d4f-4cfc-97e2-0ab731ea12c0" />
 
 - Google Map for Looking at Previous Destinations: When the user checks his previous destinations, google map will open for him to look at them.
 This is what the user sees in his visited places screen:
+
 <img width="341" height="711" alt="image" src="https://github.com/user-attachments/assets/0154570a-826c-4c82-8153-05dceb14b61b" />
 
 And when he clicks in one of the previous destinations:
+
 <img width="600" alt="previousDestination" src="https://github.com/user-attachments/assets/99abd759-376a-4c6d-ab22-445efa4e745c" />
 
 The app automatically opens Google Maps for looking at the previous destination.
 
 - Booking Notificator: When the user looks at his bookings he will see the information related to it.
 If the user does not have any booking this is the screen:
+
 <img width="353" height="709" alt="image" src="https://github.com/user-attachments/assets/749fba5a-39a8-4a1f-9307-7c336a695b93" />
 
 However if he has confirmed bookings:
+
 <img width="394" height="715" alt="image" src="https://github.com/user-attachments/assets/d249e190-2da1-41fb-9654-3ccfdd22961f" />
 
 ### Documentation of Kotlin Team
