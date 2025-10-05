@@ -16,8 +16,8 @@ BQ Jairo Fierro
 
 1. How much time remains before the user’s active booking starts, and has it reached the threshold (of 1 hour) to trigger a reminder notification?
 
-Owner: Juan Esteban Diaz C
-Description: Focuses on determining how much time does a user has before his booking starts, when the time is below 1 hour it sends a notification.
+   Owner: Juan Esteban Diaz C  
+   Description: Focuses on determining how much time does a user has before his booking starts, when the time is below 1 hour it sends a    notification.
 
 
 ## Analytics Pipeline
@@ -45,7 +45,7 @@ The following diagram represents the pipeline procedure:
 
 #### Patterns:
 
-- *Factory* - Implemented by: Juan Esteban Diaz C
+- *Factory* - Implemented by: Juan Esteban Diaz C  
 The factory pattern is used on the frontend for creating data models from the JSON responses from the back. Inside the models for booking there is a presence of factory constructors for being able to map the response JSON obtained from the back (Analytic Pipeline Services). This makes it easy that on the frontend the JSON answer can be interpreted as an instance of bookings model.
 
 #### Features implemented:
