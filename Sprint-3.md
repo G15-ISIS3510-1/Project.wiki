@@ -36,3 +36,4 @@
 ### Flutter
 
 ## Ethics Video
+[Video](https://drive.google.com/file/d/1tdlhrjG494MR9jOB2V7SuL7Fpx6EnHdX/view?usp=sharing)
