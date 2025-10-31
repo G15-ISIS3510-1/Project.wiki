@@ -37,10 +37,7 @@
 *(Describe Kotlin eventual connectivity strategies here…)*
 
 ### Flutter
-The app gracefully handles intermittent network connections:
-- **Offline-first lists and details:** Lists of vehicles, availability windows, pricing histories, bookings, conversations and messages read from a local SQLite database first.  This provides instant feedback even when offline.  In the background, the app refreshes from the server and updates the database.
-- **Background connectivity monitoring:** The app listens to network changes and, when connectivity is restored, automatically retries failed requests and re-syncs data.
-- **Draft caching:** Chat drafts, reminders, and other transient data are saved in key–value storage, so if the user goes offline mid‑session nothing is lost.
+#TODO @JUANES DIAZ
 
 ## Local Storage Strategies
 ### Kotlin
