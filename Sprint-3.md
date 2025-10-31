@@ -30,11 +30,7 @@
 *(Describe your Kotlin business questions here…)*
 
 ### Flutter
-- How much time remains before the user’s active booking starts, and does it meet the 1‑hour notification threshold?
-- What is the average loading time of the chats page on Android and iOS, and does it meet the 3‑second goal?
-- What is the average loading time of the vehicle search screen on Android and iOS, and does it meet the 2‑second goal?
-- Which vehicles are top‑rated for the user’s selected dates and location? *(Implemented on the backend.)*
-- What are the least‑used payment methods in the past 90 days? *(Calculated on the backend.)*
+#TODO @JUANES DIAZ
 
 ## Eventual Connectivity Strategies (ECn)
 ### Kotlin
