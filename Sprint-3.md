@@ -27,6 +27,8 @@
 
 ## Business Questions
 ### Kotlin
+#### Which app funcionalities are reported more often for being incomplete, and what do the app users report they want to see in these functionalities? - Type 3 - Juan Felipe Puig
+This functionality allows users to report incomplete or missing features directly from the app. When the user fills out the feedback form (feature name and comment) and submits it, the information is first stored locally using Room Database, ensuring data persistence even without Internet connection. Then, through an Eventual Connectivity Strategy implemented with WorkManager, the app automatically detects when a network connection is available and uploads the pending feedback entries to a Google Form, which stores them in a linked Google Sheet for later analysis. This approach combines offline storage and background synchronization to guarantee reliable feedback collection, prevent data loss, and provide developers with centralized insights into which functionalities users want improved.
 *(Describe your Kotlin business questions here…)*
 
 ### Flutter
