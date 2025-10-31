@@ -49,7 +49,17 @@ It also shows information about the month and shows the owners income.
 #### In which geographical zones and time slots does vehicle rental demand peak, information that could be valuable for insurance companies and mobility partners? - Type 4 - Juan Esteban Diaz C
 For this question we wanted to focus on not just the places, we wanted to focus mainly on the type of vehicles that are rented, for that we take out the information for the rented vehicles, included their maker/brand, model year, transmission type, amount of trips/rentals, fuel type and more metrics which helps to understand possible patterns inside the customers.
 
+So the first part shows the most frequently used vehicles, their characteristics and their amount of trips.
 
+<img width="458" height="715" alt="image" src="https://github.com/user-attachments/assets/e78869c1-5c5c-48f4-8131-8a806a05ae4f" />
+
+The next part consists on all the graphs required for understanding the trends in the customers, it is important to note that the bar graphs contain the percentages and the amount of trips, this for understanding the frequency of an attribute inside the vehicles.
+
+<img width="452" height="722" alt="image" src="https://github.com/user-attachments/assets/62c42075-cfab-465f-9ddf-f71d73a09bc8" />
+
+<img width="470" height="740" alt="image" src="https://github.com/user-attachments/assets/2181b2f5-3dd9-4dc1-8e7f-f8905efb439b" />
+
+<img width="462" height="722" alt="image" src="https://github.com/user-attachments/assets/634cff67-4ebd-4c02-9fa5-ac074670c828" />
 
 ## Eventual Connectivity Strategies (ECn)
 ### Kotlin
