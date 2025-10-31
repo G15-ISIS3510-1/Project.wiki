@@ -24,6 +24,9 @@
 - Vehicle listing creation with suggested prices.
 - Multi-threaded parsing and real-time chat updates (see **Multi-Threading Strategies**).
 - LRU caches for vehicle details and paginated lists (see **Caching Strategies**).
+- Analytics For User Income
+- Analytics For Car Demand
+- Analytics For User Trends
 
 ## Business Questions
 ### Kotlin
