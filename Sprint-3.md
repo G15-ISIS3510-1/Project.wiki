@@ -113,4 +113,4 @@ These layers combine to form a robust caching strategy that covers lists, detail
 ## Ethics Video
 We recorded a short reflection video on the ethical considerations of our work.  Each team member discusses the importance of privacy, data security, environmental impact, and how our features (like offline mode and efficient caching) contribute to a responsible and user‑friendly product.
 
-[Video](https://drive.google.com/file/d/1tdlhrjG494MR9jOB2V7SuL7Fpx6EnHdX/view?usp=sharing)
+[Video](https://drive.google.com/file/d/1LmLia6CfGtzBA13fHp3LNPxuCwYOg8Ei/view?usp=sharing)
