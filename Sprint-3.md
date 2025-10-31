@@ -71,7 +71,19 @@ The main strategy used is the Cache (Permanent) on Network response. This is bec
 
 ## Local Storage Strategies
 ### Kotlin
-*(Describe Kotlin local storage strategies here…)*
+### Relational Local Database – Room  
+The app uses **Room**, an abstraction layer over SQLite, as the main local persistence solution for structured data.  
+In the **Feedback Form**, this implementation supports the **Eventual Connectivity Strategy**, ensuring that user feedback can still be submitted when the device is offline.
+
+**How it works:**
+- When the user submits feedback offline, the entry is stored in the local Room database with a `synced = false` flag.  
+- Each record includes fields such as `feature`, `comment`, `timestamp`, and `isSynced`.  
+- A background coroutine (or Worker) periodically checks for network availability.  
+- Once reconnected, unsynced records are sent to the backend and marked as synchronized.  
+- Tables are cleared upon logout to maintain privacy and avoid data leakage.  
+
+This guarantees **eventual consistency** between local and remote data, providing a seamless user experience even with unstable connections.
+
 
 ### Flutter
 #### Relational Local Database – SQLite with Drift
@@ -96,7 +108,21 @@ Images and downloads are stored as files, not in the database.
 
 ## Multi-Threading Strategies
 ### Kotlin
-*(Document Kotlin concurrency strategies here…)*
+### WorkManager + CoroutineWorker  
+The **Notification for Booking** feature uses **WorkManager** with a `CoroutineWorker` to apply a **Multithreading and Concurrency Strategy**.  
+This ensures that notifications are sent asynchronously without freezing the main UI thread.
+
+**How it works:**
+- When a user logs in, the app schedules a `OneTimeWorkRequest` using WorkManager.  
+- The Worker runs in the background (on `Dispatchers.IO`), waiting 60 minutes before execution.  
+- If the user hasn’t made a booking, it creates and shows a notification.  
+- The task runs even if the app is closed or the device restarts.  
+- On logout or re-login, the task is canceled to prevent duplication.  
+
+This design provides **reliable background execution**, **thread isolation**, and **performance optimization** through Kotlin coroutines.
+
+
+
 
 ### Flutter
 Sprint 3 required at least one asynchronous or multi‑threaded strategy in the Flutter client.  Our app now uses **three** concurrency techniques, which improve performance and satisfy the rubric:
@@ -121,7 +147,18 @@ These techniques collectively demonstrate Futures with handlers, streams, and is
 
 ## Caching Strategies
 ### Kotlin
-*(Describe Kotlin caching strategies here…)*
+### Persistent Cache – Jetpack DataStore  
+**Currency Suggestion** feature implements a **Caching Strategy** using **Jetpack DataStore**.  
+This allows the app to reuse the last suggested currency instead of recalculating it each time.
+
+**How it works:**
+- When the screen loads, it first checks the cached value in DataStore.  
+- If the cached data is less than 24 hours old, it’s reused immediately.  
+- If expired or missing, a new suggestion is generated using detection strategies (location, SIM, locale).  
+- The new suggestion and timestamp are saved back to DataStore.  
+
+This reduces redundant computations, saves battery, and improves app responsiveness.
+
 
 ### Flutter
 The app implements several caching layers to avoid redundant requests and keep data fresh:
