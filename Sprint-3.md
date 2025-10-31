@@ -42,7 +42,7 @@ For this question we considered important to have the information for the owners
 
 <img width="496" height="721" alt="image" src="https://github.com/user-attachments/assets/11baa3e3-420b-482f-b24c-faf91bb5739b" />
 
-It also shows information about the month and shows the owners ordered from most to least income.
+It also shows information about the month and shows the owners income.
 
 <img width="502" height="724" alt="image" src="https://github.com/user-attachments/assets/d696b185-2622-4b55-aa91-e6e592e4234c" />
 
