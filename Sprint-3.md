@@ -1,10 +1,14 @@
 ## Features Implemented
 ### Kotlin
 #### Sprint 2
-- (List the Kotlin features implemented in Sprint 2 here…)
+- Authentication (login, registration).
+- Dark/light theme support.
+- Top 5 vehicles rated
+
 
 #### Sprint 3
-- (List the Kotlin features implemented in Sprint 3 here…)
+- Basic chat list and conversation view connected with the backend.
+- Analytics of metrics of usage.
 
 ### Flutter
 #### Sprint 2
@@ -32,7 +36,10 @@
 ### Kotlin
 #### Which app funcionalities are reported more often for being incomplete, and what do the app users report they want to see in these functionalities? - Type 3 - Juan Felipe Puig
 This functionality allows users to report incomplete or missing features directly from the app. When the user fills out the feedback form (feature name and comment) and submits it, the information is first stored locally using Room Database, ensuring data persistence even without Internet connection. Then, through an Eventual Connectivity Strategy implemented with WorkManager, the app automatically detects when a network connection is available and uploads the pending feedback entries to a Google Form, which stores them in a linked Google Sheet for later analysis. This approach combines offline storage and background synchronization to guarantee reliable feedback collection, prevent data loss, and provide developers with centralized insights into which functionalities users want improved.
-*(Describe your Kotlin business questions here…)*
+
+#### Which app functionalities (e.g., search filters, chat with owner, damage report) are used on average fewer than 2 times per week per user? - Type 3 - Marcos España
+Every time a user interacts with a feature (e.g., searching vehicles, booking, sending messages), the backend automatically logs it using a decorator. Each log stores the user ID, feature name, and timestamp in the `feature_usage_log` table. Analytics queries then calculate the **average weekly usage per user**. Features used less than the threshold (e.g., twice per week) are flagged as low usage. On the admin side, when the Metrics screen opens, the app makes two parallel API calls: one for low-usage features and another for general stats. The ViewModel updates the UI reactively using `StateFlow`, and Compose displays the results in cards — allowing admins to quickly identify which features are underused.
+
 
 ### Flutter
 #### Which areas of the city generate the highest rental demand? - Type 2 - Juan Camilo Lopez
