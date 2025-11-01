@@ -6,12 +6,22 @@
 - Top 5 vehicles rated
 - Notifications feature
 - Smart feature (recommend the currency)
+- Google Maps to view vehicle locations( external service)
+- Camera to upload vehicle photos ( sensor)
 
 
 #### Sprint 3
 - Basic chat list and conversation view connected with the backend.
 - Analytics of metrics of usage.
 - Forms of improvements
+- Price per kilometer analysis
+- Coroutine with dispatcher
+- Multiple nested coroutines with I/O 
+- Vehicle Memory Cache (LRU Memory Cache)
+- Database of rooms for local vehicle storage
+- Occasional connectivity: Complete offline synchronization system
+
+
 
 ### Flutter
 #### Sprint 2
