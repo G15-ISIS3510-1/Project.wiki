@@ -146,7 +146,16 @@ The *Messages* feature implements a **three-layer local storage architecture*
 - Once reconnected, unsynced records are sent to the backend and marked as synchronized.  
 - Tables are cleared upon logout to maintain privacy and avoid data leakage.  
 
-
+### Jairo Fierro 
+- **Room Database:**  
+  - `VehicleLocationDao` caches vehicle and coordinate data.  
+  - `PendingVehicleEntity` works as an **outbox** for pending offline operations.  
+  - Keeps minimal historical data for faster startup.  
+- **App-specific files:**  
+  - Temporary **image storage** (`savePhotoLocally()`) before uploads.  
+- **Key-Value store (planned addition):**  
+  - `LocationKVStore` stores the user’s **last known location**.  
+  - **Next step:** integrate **DataStore / SharedPreferences** for UI flags, last-sync timestamps, and user preferences (e.g., *auto-refresh map*).
 
 ### Flutter
 #### Relational Local Database – SQLite with Drift
