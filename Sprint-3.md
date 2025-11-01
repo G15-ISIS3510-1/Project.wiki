@@ -265,7 +265,7 @@ This reduces redundant computations, saves battery, and improves app responsiven
 
 ### Jairo Fierro
 
-**Three-layer caching model:** **Memory → Room → Network**, with clear invalidation rules.
+**Three-layer caching model:** **Memory → Room → Network**.
 
 - **In-memory cache:** `VehicleMemoryCache` (LRU) handles frequent queries; exposes `get/put` and `getCacheStatistics()`.  
 - **Persistent cache (Room):** fallback when network or memory cache is unavailable; enables instant UI rendering.  
