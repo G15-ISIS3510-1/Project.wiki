@@ -42,6 +42,7 @@ This functionality allows users to report incomplete or missing features directl
 
 #### Which app functionalities (e.g., search filters, chat with owner, damage report) are used on average fewer than 2 times per week per user? - Type 3 - Marcos España
 Every time a user interacts with a feature (e.g., searching vehicles, booking, sending messages), the backend automatically logs it using a decorator. Each log stores the user ID, feature name, and timestamp in the `feature_usage_log` table. Analytics queries then calculate the **average weekly usage per user**. Features used less than the threshold (e.g., twice per week) are flagged as low usage. On the admin side, when the Metrics screen opens, the app makes two parallel API calls: one for low-usage features and another for general stats. The ViewModel updates the UI reactively using `StateFlow`, and Compose displays the results in cards — allowing admins to quickly identify which features are underused.
+
 <img width="420" height="630" alt="Screenshot 2025-10-31 at 9 19 50 PM" src="https://github.com/user-attachments/assets/b9d48c56-a23f-49c6-b7bd-428ce70bca04" />
 
 
@@ -176,9 +177,21 @@ These techniques collectively demonstrate Futures with handlers, streams, and is
 
 ## Caching Strategies
 ### Kotlin
-### Persistent Cache – Jetpack DataStore  
+### Persistent Cache – Jetpack DataStore  (Juan Puig)
 **Currency Suggestion** feature implements a **Caching Strategy** using **Jetpack DataStore**.  
 This allows the app to reuse the last suggested currency instead of recalculating it each time.
+
+### Cache-Aside with TTL (Time-To-Live) (Marcos España)
+The *Top Rated Vehicles* feature implements a **Cache-Aside strategy** with dual-layer caching (in-memory + disk) to optimize performance and reduce redundant API calls.
+
+**How it works:**
+
+- When a user searches for top-rated vehicles, the app first checks the cache using the search parameters as the key.
+- Cache Hit: If data exists and is still valid (within the 15-minute TTL), it’s returned immediately from memory or disk.
+- Cache Miss: If no valid entry exists, the app fetches fresh data from the API, stores it in cache, and returns it to the user.
+- Fallback: If the API request fails, the last cached version is returned (if available), ensuring continuity in degraded network conditions.
+- The cache automatically expires entries after **15 minutes**, maintaining both performance and freshness of data.
+
 
 **How it works:**
 - When the screen loads, it first checks the cached value in DataStore.  
