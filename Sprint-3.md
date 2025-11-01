@@ -42,7 +42,7 @@ This functionality allows users to report incomplete or missing features directl
 
 #### Which app functionalities (e.g., search filters, chat with owner, damage report) are used on average fewer than 2 times per week per user? - Type 3 - Marcos España
 Every time a user interacts with a feature (e.g., searching vehicles, booking, sending messages), the backend automatically logs it using a decorator. Each log stores the user ID, feature name, and timestamp in the `feature_usage_log` table. Analytics queries then calculate the **average weekly usage per user**. Features used less than the threshold (e.g., twice per week) are flagged as low usage. On the admin side, when the Metrics screen opens, the app makes two parallel API calls: one for low-usage features and another for general stats. The ViewModel updates the UI reactively using `StateFlow`, and Compose displays the results in cards — allowing admins to quickly identify which features are underused.
-<img width="503" height="724" alt="Screenshot 2025-10-31 at 9 19 50 PM" src="https://github.com/user-attachments/assets/b9d48c56-a23f-49c6-b7bd-428ce70bca04" />
+<img width="420" height="630" alt="Screenshot 2025-10-31 at 9 19 50 PM" src="https://github.com/user-attachments/assets/b9d48c56-a23f-49c6-b7bd-428ce70bca04" />
 
 
 
