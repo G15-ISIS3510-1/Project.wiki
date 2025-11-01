@@ -205,6 +205,17 @@ This ensures that messages are synchronized automatically in the background when
 - WorkManager ensures the task only runs under proper conditions (network available, battery not low) and even after restarts.
 - On logout, all pending sync jobs are canceled.
 
+Jairo Fierro
+
+**Coroutines** with **structured concurrency**.
+
+- **UI safety:** all UI-related operations run in `viewModelScope.launch` on the Main thread (non-blocking).  
+- **I/O dispatch:** network and database tasks run inside `withContext(Dispatchers.IO)` to avoid ANRs.  
+- **Parallelism:** uses `async/await` to execute concurrent jobs (e.g., current vs historical pricing) and combine results on the main thread.  
+- **Background work:** `WorkManager` handles retries and scheduled tasks with defined conditions (network, battery).  
+- **Lifecycle awareness:** coroutine scopes are tied to ViewModel/Fragment lifecycle to prevent leaks.  
+- **Monitoring:** logs measure task durations and retry counts. 
+
 ### Flutter
 Sprint 3 required at least one asynchronous or multi‑threaded strategy in the Flutter client.  Our app now uses **three** concurrency techniques, which improve performance and satisfy the rubric:
 
