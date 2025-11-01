@@ -42,6 +42,8 @@ This functionality allows users to report incomplete or missing features directl
 
 #### Which app functionalities (e.g., search filters, chat with owner, damage report) are used on average fewer than 2 times per week per user? - Type 3 - Marcos España
 Every time a user interacts with a feature (e.g., searching vehicles, booking, sending messages), the backend automatically logs it using a decorator. Each log stores the user ID, feature name, and timestamp in the `feature_usage_log` table. Analytics queries then calculate the **average weekly usage per user**. Features used less than the threshold (e.g., twice per week) are flagged as low usage. On the admin side, when the Metrics screen opens, the app makes two parallel API calls: one for low-usage features and another for general stats. The ViewModel updates the UI reactively using `StateFlow`, and Compose displays the results in cards — allowing admins to quickly identify which features are underused.
+<img width="503" height="724" alt="image" src="https://github.com/user-attachments/assets/222c6545-ed44-4188-aa9f-06a0f50d30fe" />
+
 
 
 ### Flutter
@@ -90,6 +92,9 @@ The main strategy used is the Cache (Permanent) on Network response. This is bec
 The app uses **Room**, an abstraction layer over SQLite, as the main local persistence solution for structured data.  
 In the **Feedback Form**, this implementation supports the **Eventual Connectivity Strategy**, ensuring that user feedback can still be submitted when the device is offline.
 
+
+
+
 **How it works:**
 - When the user submits feedback offline, the entry is stored in the local Room database with a `synced = false` flag.  
 - Each record includes fields such as `feature`, `comment`, `timestamp`, and `isSynced`.  
@@ -123,7 +128,7 @@ Images and downloads are stored as files, not in the database.
 
 ## Multi-Threading Strategies
 ### Kotlin
-### WorkManager + CoroutineWorker  
+### WorkManager + CoroutineWorker (Juan Felipe Puig) 
 The **Notification for Booking** feature uses **WorkManager** with a `CoroutineWorker` to apply a **Multithreading and Concurrency Strategy**.  
 This ensures that notifications are sent asynchronously without freezing the main UI thread.
 
@@ -136,8 +141,17 @@ This ensures that notifications are sent asynchronously without freezing the mai
 
 This design provides **reliable background execution**, **thread isolation**, and **performance optimization** through Kotlin coroutines.
 
+### WorkManager + CoroutineWorker + NetworkMonitor (Marcos España)
+The **Automatic Message Synchronization** feature uses **WorkManager with CoroutineWorker** combined with **NetworkMonitor** to apply a Multithreading and Concurrency Strategy.
 
+This ensures that messages are synchronized automatically in the background when internet connectivity is available, without freezing the main UI thread.
 
+**How it works:**
+- On login, MessagesSyncScheduler starts monitoring connectivity and schedules a sync every 15 minutes.
+- When the network becomes available, it triggers an immediate sync.
+- The MessagesSyncWorker runs on Dispatchers.IO, performing two concurrent tasks: uploading offline messages and downloading new ones.
+- WorkManager ensures the task only runs under proper conditions (network available, battery not low) and even after restarts.
+- On logout, all pending sync jobs are canceled.
 
 ### Flutter
 Sprint 3 required at least one asynchronous or multi‑threaded strategy in the Flutter client.  Our app now uses **three** concurrency techniques, which improve performance and satisfy the rubric:
