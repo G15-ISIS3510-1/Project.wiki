@@ -82,11 +82,11 @@ The next part consists on all the graphs required for understanding the trends i
 ## Eventual Connectivity Strategies (ECn)
 ### Kotlin
 
-<img width="699" height="546" alt="Screenshot 2025-10-31 at 9 45 06 PM" src="https://github.com/user-attachments/assets/635cb9c9-e0ad-4123-ac3e-e30a2dcda527" />
+<img width="699" height="546" alt="Screenshot 2025-10-31 at 9 45 06 PM" src="https://github.com/user-attachments/assets/635cb9c9-e0ad-4123-ac3e-e30a2dcda527" /> (Marcos España)
 
-<img width="686" height="322" alt="Screenshot 2025-10-31 at 9 45 16 PM" src="https://github.com/user-attachments/assets/bb4ea06d-3bd0-4d36-8ccb-1f9745cf700c" />
+<img width="686" height="322" alt="Screenshot 2025-10-31 at 9 45 16 PM" src="https://github.com/user-attachments/assets/bb4ea06d-3bd0-4d36-8ccb-1f9745cf700c" /> (Marcos España)
 
-<img width="687" height="539" alt="Screenshot 2025-10-31 at 9 45 27 PM" src="https://github.com/user-attachments/assets/68326ec5-7f29-48d4-81cf-b3074d0e83fd" />
+<img width="687" height="539" alt="Screenshot 2025-10-31 at 9 45 27 PM" src="https://github.com/user-attachments/assets/68326ec5-7f29-48d4-81cf-b3074d0e83fd" /> (Marcos España)
 
 
 ### Flutter
