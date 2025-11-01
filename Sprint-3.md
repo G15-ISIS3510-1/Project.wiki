@@ -56,7 +56,9 @@ Every time a user interacts with a feature (e.g., searching vehicles, booking, s
 <img width="420" height="630" alt="Screenshot 2025-10-31 at 9 19 50 PM" src="https://github.com/user-attachments/assets/b9d48c56-a23f-49c6-b7bd-428ce70bca04" />
 
 #### What is the current average rental price and price range of available vehicles within a configurable radius of the user's location?
-Type 2 - Jairo fierro 
+
+# Type 2 - Jairo fierro 
+
 This feature provides users with real-time information on vehicle rental prices in their geographic area. Upon accessing the Price Analysis screen, the application obtains the user's current location using GPS coordinates and allows them to set a search radius via an interactive slider (from 1 to 20 kilometers). The system then queries all available vehicles within that radius through the server API, which returns vehicle data, including coordinates and daily rental rates. The application performs local aggregation calculations to determine the average price, minimum and maximum price range, and the total number of vehicles in the selected area. This analysis is displayed on a visually organized card that automatically updates as the user adjusts the search radius. The implementation leverages geolocation filtering, real-time data processing, and Jetpack Compose's reactive user interface to deliver actionable pricing information. This helps users make informed rental decisions by understanding market rates in their immediate environment, while supporting the Eventual Connectivity architecture by caching the last known location and price data locally using Room Database, ensuring the feature remains partially functional even without an internet connection with the results cached.
 
 <img width="420" height="630" alt="image" src="https://github.com/user-attachments/assets/8dd33c5f-1492-4599-8646-271c4ec90a58" />
