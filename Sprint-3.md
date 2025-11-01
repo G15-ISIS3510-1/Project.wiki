@@ -98,6 +98,7 @@ The main strategy used is the Cache (Permanent) on Network response. This is bec
 ### Relational Local Database – Room  (Juan Felipe Puig)
 The app uses **Room**, an abstraction layer over SQLite, as the main local persistence solution for structured data.  
 In the **Feedback Form**, this implementation supports the **Eventual Connectivity Strategy**, ensuring that user feedback can still be submitted when the device is offline.
+
 ### Room Database (SQLite) + DataStore (Marcos España)
 The *Messages* feature implements a **three-layer local storage architecture** to support offline messaging, synchronization, and user preferences.
 
@@ -109,8 +110,6 @@ The *Messages* feature implements a **three-layer local storage architecture*
 - A background worker later detects connectivity and uploads unsynced messages, updating them with the server ID and marking them as synced.
 - **DataStore** keeps sync metadata and user settings (e.g., last sync timestamp, message retention days).
 
-
-
 **How it works:**
 - When the user submits feedback offline, the entry is stored in the local Room database with a `synced = false` flag.  
 - Each record includes fields such as `feature`, `comment`, `timestamp`, and `isSynced`.  
@@ -118,7 +117,6 @@ The *Messages* feature implements a **three-layer local storage architecture*
 - Once reconnected, unsynced records are sent to the backend and marked as synchronized.  
 - Tables are cleared upon logout to maintain privacy and avoid data leakage.  
 
-This guarantees **eventual consistency** between local and remote data, providing a seamless user experience even with unstable connections.
 
 
 ### Flutter
