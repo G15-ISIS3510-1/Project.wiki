@@ -92,6 +92,20 @@ The next part consists on all the graphs required for understanding the trends i
 
 <img width="687" height="539" alt="Screenshot 2025-10-31 at 9 45 27 PM" src="https://github.com/user-attachments/assets/68326ec5-7f29-48d4-81cf-b3074d0e83fd" /> (Marcos España)
 
+Jairo Fierro - Add vehicle functionality
+<img width="687" height="539" alt="image" src="https://github.com/user-attachments/assets/732b4158-ff35-44b8-a731-943a80486e3b" />
+
+<img width="687" height="539" alt="image" src="https://github.com/user-attachments/assets/a4fe8bb0-7a4b-42f4-957d-3888dc353bb7" />
+
+<img width="687" height="539" alt="image" src="https://github.com/user-attachments/assets/76995b61-6c4d-4b9d-9d52-6a94190ad6dd" />
+
+Jairo Fierro - vehicles on the map
+
+<img width="687" height="539" alt="image" src="https://github.com/user-attachments/assets/8faa02b5-9adf-44a2-9e35-3404995e1d3a" />
+
+
+
+
 
 ### Flutter
 
