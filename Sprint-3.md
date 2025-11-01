@@ -205,7 +205,7 @@ This ensures that messages are synchronized automatically in the background when
 - WorkManager ensures the task only runs under proper conditions (network available, battery not low) and even after restarts.
 - On logout, all pending sync jobs are canceled.
 
-Jairo Fierro
+### Jairo Fierro
 
 **Coroutines** with **structured concurrency**.
 
@@ -262,6 +262,17 @@ The *Top Rated Vehicles* feature implements a **Cache-Aside strategy** with 
 - The new suggestion and timestamp are saved back to DataStore.  
 
 This reduces redundant computations, saves battery, and improves app responsiveness.
+
+### Jairo Fierro
+
+**Three-layer caching model:** **Memory → Room → Network**, with clear invalidation rules.
+
+- **In-memory cache:** `VehicleMemoryCache` (LRU) handles frequent queries; exposes `get/put` and `getCacheStatistics()`.  
+- **Persistent cache (Room):** fallback when network or memory cache is unavailable; enables instant UI rendering.  
+- **Network layer:** single source of truth, fetched only when required or cache expired.  
+- **Pattern:** *Cache-then-network* — shows cached data first, then refreshes in background and updates both cache + UI.  
+- **Invalidation:** short TTL (2–5 min) for map data; cleans stale entries and temporary files after uploads.  
+- **Optimization:** deterministic cache keys and *ETag/lastUpdated* comparison when backend supports it.  
 
 
 ### Flutter
