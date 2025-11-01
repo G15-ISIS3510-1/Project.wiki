@@ -4,11 +4,14 @@
 - Authentication (login, registration).
 - Dark/light theme support.
 - Top 5 vehicles rated
+- Notifications feature
+- Smart feature (recommend the currency)
 
 
 #### Sprint 3
 - Basic chat list and conversation view connected with the backend.
 - Analytics of metrics of usage.
+- Forms of improvements
 
 ### Flutter
 #### Sprint 2
