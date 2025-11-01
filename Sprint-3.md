@@ -89,10 +89,19 @@ The main strategy used is the Cache (Permanent) on Network response. This is bec
 
 ## Local Storage Strategies
 ### Kotlin
-### Relational Local Database – Room  
+### Relational Local Database – Room  (Juan Felipe Puig)
 The app uses **Room**, an abstraction layer over SQLite, as the main local persistence solution for structured data.  
 In the **Feedback Form**, this implementation supports the **Eventual Connectivity Strategy**, ensuring that user feedback can still be submitted when the device is offline.
+### Room Database (SQLite) + DataStore (Marcos España)
+The *Messages* feature implements a **three-layer local storage architecture** to support offline messaging, synchronization, and user preferences.
 
+**How it works:**
+
+- Messages and conversations are stored in a local **Room Database**, which maintains two entities: `ConversationEntity`and `MessageEntity`.
+- Each message includes fields such as `needsSync`, `syncedAt`, and `isDeleted` to manage offline states, synchronization, and soft deletes.
+- When the user sends a message offline, it’s saved locally with `needsSync = true`.
+- A background worker later detects connectivity and uploads unsynced messages, updating them with the server ID and marking them as synced.
+- **DataStore** keeps sync metadata and user settings (e.g., last sync timestamp, message retention days).
 
 
 
