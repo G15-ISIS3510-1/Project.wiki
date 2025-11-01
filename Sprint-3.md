@@ -111,7 +111,8 @@ Jairo Fierro - Add vehicle functionality
 
 Jairo Fierro - vehicles on the map
 
-<img width="687" height="539" alt="image" src="https://github.com/user-attachments/assets/8faa02b5-9adf-44a2-9e35-3404995e1d3a" />
+<img width="687" height="539" alt="image" src="https://github.com/user-attachments/assets/6c1fb3f9-a516-4d88-9b5c-5db66385713b" />
+
 
 
 
