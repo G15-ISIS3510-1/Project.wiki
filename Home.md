@@ -15,3 +15,5 @@ Here you will find the link to each MS deliverables for each week
 [Sprint 2](https://github.com/G15-ISIS3510-1/Project/wiki/Sprint-2)
 
 [Sprint 3](https://github.com/G15-ISIS3510-1/Project/wiki/Sprint-3)
+
+[Sprint 4](https://github.com/G15-ISIS3510-1/Project/wiki/Sprint-4)
