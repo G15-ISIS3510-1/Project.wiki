@@ -31,8 +31,18 @@
 
 ## BQ
 ### Kotlin
+* How long does the user spend on the chat section before switching to another section inside the app? - Type 2
+
+* How many times does the user passes page from one to another while looking up for vehicles? - Type 3
+
+* What is the avaerage daily cost of all active insurance plans? - Type 4
 
 ### Flutter
+* What is the average daily price for vehicles who have had their price updated in the previous week? - Type 2
+
+* What is the average amount of money collected from fees and taxes across all bookings? - Type 4
+
+* How is the user spending time inside the app, and how does this time can help to decide about the ad placement decisions? - Type *
 
 ## List of Functionalities
 ### Kotlin
