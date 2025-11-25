@@ -1,4 +1,8 @@
 ## Value Proposition
+### Main
+With our app we give car owners the possibility to put their car on rent so that people that can not afford a car and need one have the opportunity to use one. We focus on giving our users the best experience as they can find huge variety of cars and have direct contact with the owner of the car, in case they need anything. For our car owners, we give him the security that their vehicle is in safe hands and in case something happens, the renter should answer in case the insurance does not cover the damage. We aim to give both our costumers the satisfaction and tranquility that their are taking part in an exchange in which both sides are benefitted.
+
+### Secondary
 1. Smart pricing & matching – algorithms recommend fair rental prices and match users with cars that fit their needs, maximizing trust and convenience.
 2. Fraud & risk reduction – smart features detect anomalies (unusual booking patterns) to protect owners and renters.
 3. Context-Aware Adaptation – the app uses CAS to adjust availability based on environment (location, time, weather, traffic) so offers are always relevant.
