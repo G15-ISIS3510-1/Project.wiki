@@ -11,12 +11,38 @@ With our app we give car owners the possibility to put their car on rent so that
 
 ### How our App Justify the Value Proposition?
 #### Implemented Features
+* LLM Price Suggestion: When a host is listing a car, the LLm takes the details and features and suggests a competitive rental price.
+* Authentication: Each user has a different and personalized app depending on his interactions inside the app.
+* External Services: Use of google maps for giving the user an easier way to locate vehicles.
+* Context Aware: The app adjust according to the context of the user, this gives it a more personal touch and makes it that even the app is the same each user can have a different UI and thus make it more personal and different from the rest.
+* Metrics Analytics: This helps us as we can understand the patterns that our users are shaping towards to and by that we can either create or update features and screens that can be of the user interest.
+* Use of Local Device Storage: This makes the app safer as the user private files are stored locally and the app does not move that data to avoid possible data leaks.
+* Use of Ecn Strategies: This makes that the user can use the app even though he has no connection, this can be crucial when the user wants to consult about a specific data or historic data and he has no connectivity.
+* Use of MultiThreading and Feature Optimization: This makes the app faster and more dynamic to use, so that the user is not stuck on eternal loading pages, but that time instead he can spend it on another functionality, this means that there is no app dead time.
 
 #### BQ
+* Type1: These questions helps us to clarify doubts about app behaviour in general. Our aim is to make that behavior as simple and friendly as possible so that the user wants to interact with our app.
+* Type2: These questions help us to identify all the users patterns and tendencies, so that we can shape our app to improve their experience. Some of the tendencies we aim to identify are the most common characteristics on rented vehicles, as well as the highest rental areas on a city.
+* Type3: These questions help us to understand how to improve the User Experience by understanding possible setbacks that need to be fixed so that the user can have a more suitable User Interaction with our app. Inside these questions we aim to identify loading times and blockages that difficult the user app usage.
+* Type4: These questions help us to comprehend how we can monetize our app, we can identify which data is of interest to outside companies and by that we can be able to obtain that data, shape it and showcase it to interested companies such as insurance companies.
+* Type*: These questions cover all of the above, yet the main objective is to be able to understand the user experience and improve it as this proves to be a cycle. Bad App → Bad User Experience → No Users → No Data to Showcase 
 
 #### Revenue Model
+* Ad based revenue model - The ads are placed depending on the most viewed screens
+* Collected Data Analysis - These analysis can include the common characteristics on the rented vehicles
+
+It is important to understand what the users are spending most of their time, in order to display ads on those screens and improve the functionalities they spent less time on. By improving this functionalities we can give the user an app that is more satisfactory to use. Additionally, it is important that the collected data analysis is shared to external providers and companies as an analysis and not the raw data, by that we avoid exposing our users confidentiality.
 
 #### Collected Data
+* Location Data - GPS or Map Vehicles Coordinates
+* Historic Prices - LLM Feature and Daily Pricing Historial
+* Vehicle Data - Pricing and Vehicle Availability, many options to chose
+* User Data - Credentials and User Driving Status
+* Booking Data - Host Income Data
+* Functionalities Usage - Analysis for BQ, most and least frequently used features
+* Messaging Data - User interactions and Connectivity Check
+
+In general, the collected data helps to personalize the app for every user as we can understand all of the patterns and behaviours our users are taking inside our app and by that we can know what the user will expect from us, improving over the competence.
 
 ## Micro-Optimization Strategies
 ### Kotlin
