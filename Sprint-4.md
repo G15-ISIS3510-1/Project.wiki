@@ -86,7 +86,8 @@ In general, the collected data helps to personalize the app for every user as we
 
 ## List of Functionalities
 ### Kotlin
-#### Insurance selector and recomendation: 
+#### Insurance selector and recomendation (Juan Felipe Puig)
+
 <img width="187" height="418" alt="image" src="https://github.com/user-attachments/assets/edceb93c-35be-4a4d-8a64-2776c08fccfa" />
 The new Insurance Selection feature was implemented within the Payments section of the car rental app.
 It allows users to explore and choose among three types of insurance coverage, receive a smart recommendation based on their rental duration, and persist their choice across sessions — even without internet connectivity.
