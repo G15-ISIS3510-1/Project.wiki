@@ -53,11 +53,18 @@ In general, the collected data helps to personalize the app for every user as we
 ### Kotlin
 
 ### Flutter
+* Add Credit Cards
+* Time Analytics
 
 ## New Views
 ### Kotlin
 
 ### Flutter
+#### About Us View
+<img width="468" height="720" alt="About Us View" src="https://github.com/user-attachments/assets/841c0538-3ee2-42ad-bd5e-b80a5ac39217" />
+
+#### Payments View
+<img width="460" height="729" alt="Payment View" src="https://github.com/user-attachments/assets/8a512b29-3a20-4108-a6bb-9a35851c2d02" />
 
 ## BQ
 ### Kotlin
@@ -73,6 +80,9 @@ In general, the collected data helps to personalize the app for every user as we
 * What is the average amount of money collected from fees and taxes across all bookings? - Type 4
 
 * How is the user spending time inside the app, and how does this time can help to decide about the ad placement decisions? - Type *
+<img width="463" height="720" alt="BQ View #1" src="https://github.com/user-attachments/assets/9998d57f-f2d5-42bd-8cb1-cb7fc5adae7e" />
+<img width="463" height="719" alt="BQ View #2" src="https://github.com/user-attachments/assets/ae9e1216-1c86-4274-81ad-915c5ee30fb1" />
+
 
 ## List of Functionalities
 ### Kotlin
