@@ -92,10 +92,48 @@ It allows users to explore and choose among three types of insurance coverage, r
 
 With this view the user can have a record of the time he has spend on Qovo and focusing on the most and least viewed screens. With this it is possible to identify the screens the users are consuming more and decide where to put ads.
 
-## List of Functionalities - Do not Touch Juan Diaz Edits it Later
-### Kotlin
+## List of Functionalities & Design Details - Do not Touch Juan Diaz Edits it Later
+### Features List
+#### Kotlin
+##### Sprint 2
+##### Sprint 3
+##### Sprint 4
 
-### Flutter
+#### Flutter
+##### Sprint 2
+##### Sprint 3
+##### Sprint 4
+
+### Business Questions (BQ)
+#### Kotlin
+##### Sprint 2
+##### Sprint 3
+##### Sprint 4
+
+#### Flutter
+##### Sprint 2
+##### Sprint 3
+##### Sprint 4
+
+### Eventual Connectivity Strategies (Ecn)
+#### Kotlin
+
+#### Flutter
+
+### Local Storage Strategies
+#### Kotlin
+
+#### Flutter
+
+### Multi-threading Strategies
+#### Kotlin
+
+#### Flutter
+
+### Caching Strategies
+#### Kotlin
+
+#### Flutter
 
 ## APK
 ### Kotlin
