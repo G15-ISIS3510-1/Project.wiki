@@ -45,17 +45,41 @@ It is important to understand what the users are spending most of their time, in
 In general, the collected data helps to personalize the app for every user as we can understand all of the patterns and behaviours our users are taking inside our app and by that we can know what the user will expect from us, improving over the competence.
 
 ## Micro-Optimization Strategies
-### Kotlin
+## Kotlin
 
-#### Feedback Form View before 
+### Feedback Form View before 
 <img width="1280" height="740" alt="image" src="https://github.com/user-attachments/assets/7047d07a-9e51-4ea8-8e53-a22716d80d74" />
 <img width="1280" height="352" alt="image" src="https://github.com/user-attachments/assets/f6a0eb1b-fa2a-4eb4-a693-429135408a55" />
 <img width="1280" height="351" alt="image" src="https://github.com/user-attachments/assets/c67f88a8-8605-4c6f-bdfc-43bcc83cf41b" />
 
-#### Feedback Form View after
+### Feedback Form View after
 <img width="1280" height="503" alt="image" src="https://github.com/user-attachments/assets/63aa6773-e778-4e46-8377-d7954d1d5ef9" />
 <img width="1280" height="570" alt="image" src="https://github.com/user-attachments/assets/ca1b50de-ef79-46c5-ba47-f8b1c5954184" />
 <img width="1280" height="650" alt="image" src="https://github.com/user-attachments/assets/f8fd96c0-16ba-4c5f-80bd-b4e79147e5f1" />
+
+### **Strategies Applied**
+
+#### Threading & Concurrency Optimization
+- All Room database operations were moved to `Dispatchers.IO` using `withContext()` to avoid blocking the main UI thread.  
+- The combination of `viewModelScope.launch` and `IO` context ensures responsive execution and smoother UI updates.
+
+#### Lazy Initialization
+- The DAO, Repository, and ViewModel are initialized using Kotlin’s `by lazy` delegate.  
+- This avoids unnecessary memory allocation and improves fragment load time.
+
+#### Error Handling & Async Callbacks
+- Added structured callbacks (`onSuccess`, `onError`) in `FeedbackViewModel` for robust asynchronous control.  
+- UI feedback is provided instantly through `Snackbar` instead of blocking `Toast` messages.  
+- The submit button is disabled while saving, preventing duplicate entries.
+
+#### WorkManager Optimization
+- Implemented `enqueueUniqueWork("FeedbackSync", ExistingWorkPolicy.KEEP)` to prevent duplicate background sync jobs.  
+- Reduces redundant API calls, battery usage, and thread contention.
+
+#### UI Responsiveness
+- Improved UX flow with real-time status messages and better visual feedback.  
+- Safe state clearing ensures no memory leaks or redundant object references.
+
 
 #### Currency View before
 <img width="1280" height="572" alt="image" src="https://github.com/user-attachments/assets/1aac881c-097c-4e15-b4ba-6d76461e4214" />
@@ -67,6 +91,27 @@ In general, the collected data helps to personalize the app for every user as we
 <img width="1280" height="470" alt="image" src="https://github.com/user-attachments/assets/f9146310-92bf-4d6b-a514-8179bd7b3721" />
 <img width="1280" height="478" alt="image" src="https://github.com/user-attachments/assets/a46ba91d-bd58-409b-adc3-043f3f82baa2" />
 <img width="1280" height="756" alt="image" src="https://github.com/user-attachments/assets/b77f5013-b5bb-4bd2-82b3-c746f02e49c5" />
+
+### **Strategies Applied**
+
+#### Persistent + Time-Based Caching Strategy
+- Implemented caching via `DataStore` to save the last currency suggestion and avoid redundant lookups.  
+- Added time validation (24-hour TTL) to refresh suggestions only when the cache expires.
+
+#### Multi-Threading / Coroutine Optimization
+- Heavy I/O operations (geocoder, SIM, and locale lookups) now run on `Dispatchers.IO` or `Dispatchers.Default`.  
+- Prevents main-thread blocking and ensures smooth UI animations during background computation.
+
+#### Strategy Pattern Refactor
+- Refactored logic into modular strategies:
+  - `GeoCurrencyStrategy`  
+  - `SimCardCurrencyStrategy`  
+  - `LocaleCurrencyStrategy`
+- Allows sequential fallback and easier future extensions (e.g., IP-based or manual override).
+
+#### UI Rendering Efficiency
+- Improved highlighting performance using density-based stroke width and dynamic color selection.  
+- Reuses cached preferences to instantly update the selected currency on launch.
 
 
 ### Flutter
