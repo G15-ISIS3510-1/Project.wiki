@@ -169,24 +169,112 @@ With this view the user can have a record of the time he has spend on Qovo and f
 ### Features List
 #### Kotlin
 ##### Sprint 2
+- Authentication (login, registration).
+- Dark/light theme support.
+- Top 5 vehicles rated
+- Notifications feature
+- Smart feature (recommend the currency)
+- Google Maps to view vehicle locations( external service)
+- Camera to upload vehicle photos ( sensor)
+
 ##### Sprint 3
+- Basic chat list and conversation view connected with the backend.
+- Analytics of metrics of usage.
+- Forms of improvements
+- Price per kilometer analysis
+- Coroutine with dispatcher
+- Multiple nested coroutines with I/O 
+- Vehicle Memory Cache (LRU Memory Cache)
+- Database of rooms for local vehicle storage
+- Occasional connectivity: Complete offline synchronization system
+
 ##### Sprint 4
+
 
 #### Flutter
 ##### Sprint 2
+- Authentication (login, registration).
+- View vehicles (search and category filter).
+- Create bookings.
+- Google Maps integration for previous destinations.
+- Camera usage for uploading vehicle photos.
+- Basic chat list and conversation view.
+- Dark/light theme support.
+
 ##### Sprint 3
+- Booking reminder notifications and countdown timer.
+- Local pricing suggestion with LLM integration.
+- Visited places history view.
+- Enhanced chat with unread badge counts.
+- Vehicle listing creation with suggested prices.
+- Multi-threaded parsing and real-time chat updates (see **Multi-Threading Strategies**).
+- LRU caches for vehicle details and paginated lists (see **Caching Strategies**).
+- Analytics For User Income
+- Analytics For Car Demand
+- Analytics For User Trends
+
 ##### Sprint 4
 
 ### Business Questions (BQ)
 #### Kotlin
 ##### Sprint 2
+###### Which are the top three highest-rated vehicles available for the user’s selected dates and location?
+- Type 2 
+- Marcos España 
+- Description: Retrieves and displays the top-rated vehicles filtered by the user’s selected date range and area.
+
+###### Has one hour elapsed since the user’s successful sign-in without initiating a booking, and should the app now send a one-time reminder that deep-links into the booking flow? 
+- Type 2 
+- Juan Felipe Puig 
+- Description: Analyzes when the user accesses and authenticates to the application, and if they do not make a reservation, then triggers an alert after one hour.
+
+###### Which payment methods (credit card, PSE, digital wallets) have shown the lowest adoption among users in the past 3 months? 
+- Type 3 
+- Jairo Fierro 
+- Description: Compute and show the least-used payment methods (credit card, PSE, wallets, etc.) over the last 90 days.
+
 ##### Sprint 3
+###### Which app funcionalities are reported more often for being incomplete, and what do the app users report they want to see in these functionalities?
+- Type 3 
+- Juan Felipe Puig 
+- Description: This functionality allows users to report incomplete or missing features directly from the app. When the user fills out the feedback form (feature name and comment) and submits it, the information is first stored locally using Room Database, ensuring data persistence even without Internet connection. Then, through an Eventual Connectivity Strategy implemented with WorkManager, the app automatically detects when a network connection is available and uploads the pending feedback entries to a Google Form, which stores them in a linked Google Sheet for later analysis. This approach combines offline storage and background synchronization to guarantee reliable feedback collection, prevent data loss, and provide developers with centralized insights into which functionalities users want improved.
+
+
+###### Which app functionalities (e.g., search filters, chat with owner, damage report) are used on average fewer than 2 times per week per user? 
+- Type 3 
+- Marcos España
+- Description: Every time a user interacts with a feature (e.g., searching vehicles, booking, sending messages), the backend automatically logs it using a decorator. Each log stores the user ID, feature name, and timestamp in the `feature_usage_log` table. Analytics queries then calculate the **average weekly usage per user**. Features used less than the threshold (e.g., twice per week) are flagged as low usage. On the admin side, when the Metrics screen opens, the app makes two parallel API calls: one for low-usage features and another for general stats. The ViewModel updates the UI reactively using `StateFlow`, and Compose displays the results in cards — allowing admins to quickly identify which features are underused.
+
+###### What is the current average rental price and price range of available vehicles within a configurable radius of the user's location? 
+- Type 2 
+- Jairo fierro 
+- Description: This feature provides users with real-time information on vehicle rental prices in their geographic area. Upon accessing the Price Analysis screen, the application obtains the user's current location using GPS coordinates and allows them to set a search radius via an interactive slider (from 1 to 20 kilometers). The system then queries all available vehicles within that radius through the server API, which returns vehicle data, including coordinates and daily rental rates. The application performs local aggregation calculations to determine the average price, minimum and maximum price range, and the total number of vehicles in the selected area. This analysis is displayed on a visually organized card that automatically updates as the user adjusts the search radius. The implementation leverages geolocation filtering, real-time data processing, and Jetpack Compose's reactive user interface to deliver actionable pricing information. This helps users make informed rental decisions by understanding market rates in their immediate environment, while supporting the Eventual Connectivity architecture by caching the last known location and price data locally using Room Database, ensuring the feature remains partially functional even without an internet connection with the results cached.
+
 ##### Sprint 4
+
 
 #### Flutter
 ##### Sprint 2
+###### How much time remains before the user’s active booking starts, and has it reached the threshold (of 1 hour) to trigger a reminder notification? 
+- Type 2 
+- Juan Esteban Diaz C 
+- Description: Focuses on determining how much time a user has before their booking starts; when the time is below 1 hour it sends a notification.
+
+###### What is the average loading time of the chats page on Android and iOS, and does it meet the 3-second performance goal? 
+- Type 1 
+- Juan Camilo Lopez 
+- Description: Measures the mean loading time of the conversations screen across both platforms and validates whether the performance target of three seconds is achieved.
+
+###### What is the average loading time of the vehicle search screen on Android and iOS, and does it meet the 2-second goal defined by the development team? 
+- Type 1 
+- Juan Pablo Baron 
+- Description: Calculates the average time taken to load the vehicle search screen on both mobile platforms and checks if it satisfies the two-second benchmark agreed by the team.
+
 ##### Sprint 3
+
+
 ##### Sprint 4
+
 
 ### Eventual Connectivity Strategies (Ecn)
 #### Kotlin
