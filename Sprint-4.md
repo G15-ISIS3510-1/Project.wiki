@@ -47,6 +47,10 @@ In general, the collected data helps to personalize the app for every user as we
 ## Micro-Optimization Strategies
 ### Kotlin
 
+#### Feedback Form view before 
+![PHOTO-2025-11-26-16-12-31](https://github.com/user-attachments/assets/65496b60-7d2d-4a6e-9f37-4ef9dc10265e)
+
+
 ### Flutter
 
 ## New Features
