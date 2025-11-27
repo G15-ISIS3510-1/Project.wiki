@@ -60,7 +60,7 @@ In general, the collected data helps to personalize the app for every user as we
 ## New Views
 ### Kotlin
 #### Insurance View
-<img width="187" height="418" alt="image" src="https://github.com/user-attachments/assets/edceb93c-35be-4a4d-8a64-2776c08fccfa" />
+<img width="463" height="720" alt="image" src="https://github.com/user-attachments/assets/edceb93c-35be-4a4d-8a64-2776c08fccfa" />
 
 ### Flutter
 #### About Us View
@@ -76,7 +76,7 @@ In general, the collected data helps to personalize the app for every user as we
 * How many times does the user passes page from one to another while looking up for vehicles? - Type 3
 
 * What is the average daily cost of all active insurance plans? - Type 4 - Juan F Puig
-<img width="187" height="418" alt="image" src="https://github.com/user-attachments/assets/edceb93c-35be-4a4d-8a64-2776c08fccfa" />
+<img width="463" height="720" alt="image" src="https://github.com/user-attachments/assets/edceb93c-35be-4a4d-8a64-2776c08fccfa" />
 
 The new Insurance Selection feature was implemented within the Payments section of the car rental app.
 It allows users to explore and choose among three types of insurance coverage, receive a smart recommendation based on their rental duration, and persist their choice across sessions — even without internet connectivity.
