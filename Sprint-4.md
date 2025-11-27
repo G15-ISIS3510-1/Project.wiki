@@ -296,18 +296,158 @@ With this view the user can have a record of the time he has spend on Qovo and f
 
 ### Local Storage Strategies
 #### Kotlin
+##### Relational Local Database – Room
+The app uses **Room**, an abstraction layer over SQLite, as the main local persistence solution for structured data.  
+In the **Feedback Form**, this implementation supports the **Eventual Connectivity Strategy**, ensuring that user feedback can still be submitted when the device is offline.
+
+##### Room Database (SQLite) + DataStore
+The *Messages* feature implements a **three-layer local storage architecture** to support offline messaging, synchronization, and user preferences.
+
+**How it works:**
+
+- Messages and conversations are stored in a local **Room Database**, which maintains two entities: `ConversationEntity`and `MessageEntity`.
+- Each message includes fields such as `needsSync`, `syncedAt`, and `isDeleted` to manage offline states, synchronization, and soft deletes.
+- When the user sends a message offline, it’s saved locally with `needsSync = true`.
+- A background worker later detects connectivity and uploads unsynced messages, updating them with the server ID and marking them as synced.
+- **DataStore** keeps sync metadata and user settings (e.g., last sync timestamp, message retention days).
+
+**How it works:**
+- When the user submits feedback offline, the entry is stored in the local Room database with a `synced = false` flag.  
+- Each record includes fields such as `feature`, `comment`, `timestamp`, and `isSynced`.  
+- A background coroutine (or Worker) periodically checks for network availability.  
+- Once reconnected, unsynced records are sent to the backend and marked as synchronized.  
+- Tables are cleared upon logout to maintain privacy and avoid data leakage.  
+
+##### Room Database 
+- **Room Database:**  
+  - `VehicleLocationDao` caches vehicle and coordinate data.  
+  - `PendingVehicleEntity` works as an **outbox** for pending offline operations.  
+  - Keeps minimal historical data for faster startup.  
+- **App-specific files:**  
+  - Temporary **image storage** (`savePhotoLocally()`) before uploads.  
+- **Key-Value store (planned addition):**  
+  - `LocationKVStore` stores the user’s **last known location**.  
+  - **Next step:** integrate **DataStore / SharedPreferences** for UI flags, last-sync timestamps, and user preferences (e.g., *auto-refresh map*).
 
 #### Flutter
+##### Relational Local Database – SQLite with Drift
+The app uses a local SQLite database for structured data.  It keeps an offline copy of essential information—vehicles, availability windows, pricing suggestions/history, bookings, conversations, and messages.  
+- **How it works:** Screens read from the local database first to display cached data instantly.  A silent refresh then pulls updated data from the server and updates the tables.  Paging is supported; as the user scrolls, pages are loaded from local storage and subsequently refreshed.
+- **Sync metadata:** The app stores “last fetch” timestamps or next page cursors to know which pages need updating.
+- **Logout:** The local tables are cleared on logout to prevent data leakage between users.
+
+##### Key–Value Storage
+Key–value storage (e.g. shared preferences or secure storage) handles small items without creating tables.
+- **Use cases:** Chat drafts, short‑lived caches (such as price suggestions with expiration), flags for reminders, and theme preferences.
+- **Logout:** Keys are wiped on logout so data doesn’t leak across sessions.
+
+##### Local Files (images and downloads)
+Images and downloads are stored as files, not in the database.
+- **How it works:** Downloaded images are cached so they aren’t fetched repeatedly.  When listing a car, the selected photo is temporarily stored on device before uploading.
+- **Logout:** File caches are cleared on logout to save space and maintain privacy.
+
+##### Preferences & Secure Storage
+- **Preferences:** For non‑sensitive settings like the last-read time in each chat or theme/nigh‑mode preferences.
+- **Secure Storage:** For sensitive information like the auth token.  The token is stored using the device’s keystore/keychain and is deleted on logout.
 
 ### Multi-threading Strategies
 #### Kotlin
+##### WorkManager + CoroutineWorker
+The **Notification for Booking** feature uses **WorkManager** with a `CoroutineWorker` to apply a **Multithreading and Concurrency Strategy**.  
+This ensures that notifications are sent asynchronously without freezing the main UI thread.
+
+**How it works:**
+- When a user logs in, the app schedules a `OneTimeWorkRequest` using WorkManager.  
+- The Worker runs in the background (on `Dispatchers.IO`), waiting 60 minutes before execution.  
+- If the user hasn’t made a booking, it creates and shows a notification.  
+- The task runs even if the app is closed or the device restarts.  
+- On logout or re-login, the task is canceled to prevent duplication.  
+
+This design provides **reliable background execution**, **thread isolation**, and **performance optimization** through Kotlin coroutines.
+
+##### WorkManager + CoroutineWorker + NetworkMonitor
+The **Automatic Message Synchronization** feature uses **WorkManager with CoroutineWorker** combined with **NetworkMonitor** to apply a Multithreading and Concurrency Strategy.
+
+This ensures that messages are synchronized automatically in the background when internet connectivity is available, without freezing the main UI thread.
+
+**How it works:**
+- On login, MessagesSyncScheduler starts monitoring connectivity and schedules a sync every 15 minutes.
+- When the network becomes available, it triggers an immediate sync.
+- The MessagesSyncWorker runs on Dispatchers.IO, performing two concurrent tasks: uploading offline messages and downloading new ones.
+- WorkManager ensures the task only runs under proper conditions (network available, battery not low) and even after restarts.
+- On logout, all pending sync jobs are canceled.
+
+##### **Coroutines** with **structured concurrency**.
+- **UI safety:** all UI-related operations run in `viewModelScope.launch` on the Main thread (non-blocking).  
+- **I/O dispatch:** network and database tasks run inside `withContext(Dispatchers.IO)` to avoid ANRs.  
+- **Parallelism:** uses `async/await` to execute concurrent jobs (e.g., current vs historical pricing) and combine results on the main thread.  
+- **Background work:** `WorkManager` handles retries and scheduled tasks with defined conditions (network, battery).  
+- **Lifecycle awareness:** coroutine scopes are tied to ViewModel/Fragment lifecycle to prevent leaks.  
+- **Monitoring:** logs measure task durations and retry counts. 
 
 #### Flutter
+##### **Future with handler**  
+   - Some functions that return a `Future` are handled using `.then()` callbacks instead of being awaited at the call site.  
+   - *Example:* In the `uploadVehiclePhoto` method, the code chains the asynchronous steps—creating a multipart request, sending it, converting the stream to a response, and decoding JSON—without marking the method `async`.  Each step is in a `.then()` handler.  This demonstrates explicit control of the future pipeline while keeping the UI thread free.
+
+##### **Future with handler + async/await**  
+   - For slightly more complex flows, a `.then()` handler is combined with `async/await` inside the callback.  
+   - *Example:* When creating a vehicle, the repository sends the POST request with `.then()`.  Inside the `.then()` handler, the JSON is decoded and the result is awaited if necessary (e.g. pre-warming the cache).  This hybrid pattern shows how to sequence network calls and further asynchronous work.
+
+##### **Streams for real‑time updates**  
+   - Chat messages update in real time.  `ChatRepositoryImpl` exposes a `watchThread()` method that returns a broadcast `Stream<List<MessageModel>>`.  Internally, it polls the backend at intervals and pushes the latest message list to all subscribers.  
+   - `MessagesViewModel` subscribes to this stream only when the user opens a conversation, then updates the preview and unread count as messages arrive.  This continuous stream avoids manual refresh calls and meets the concurrency requirement by keeping an active listener outside the main UI thread.
+
+##### **Isolate (compute) for heavy JSON parsing**  
+   - Parsing large JSON payloads can block the UI isolate.  We moved this work off the main thread using Flutter’s `compute()` helper.  
+   - *Example:* When listing vehicles, the repository calls `compute(_parseVehiclePage, res.body)` where `_parseVehiclePage` is a top‑level function that decodes the JSON and maps it to a `Paginated<Vehicle>` object.  This isolates CPU‑heavy parsing and keeps the UI responsive.  Similar parsing functions can be isolated for bookings and messages.
 
 ### Caching Strategies
 #### Kotlin
+##### Persistent Cache – Jetpack DataStore
+**Currency Suggestion** feature implements a **Caching Strategy** using **Jetpack DataStore**.  
+This allows the app to reuse the last suggested currency instead of recalculating it each time.
+
+##### Cache-Aside with TTL (Time-To-Live)
+The *Top Rated Vehicles* feature implements a **Cache-Aside strategy** with dual-layer caching (in-memory + disk) to optimize performance and reduce redundant API calls.
+
+**How it works:**
+
+- When a user searches for top-rated vehicles, the app first checks the cache using the search parameters as the key.
+- Cache Hit: If data exists and is still valid (within the 15-minute TTL), it’s returned immediately from memory or disk.
+- Cache Miss: If no valid entry exists, the app fetches fresh data from the API, stores it in cache, and returns it to the user.
+- Fallback: If the API request fails, the last cached version is returned (if available), ensuring continuity in degraded network conditions.
+- The cache automatically expires entries after **15 minutes**, maintaining both performance and freshness of data.
+
+
+**How it works:**
+- When the screen loads, it first checks the cached value in DataStore.  
+- If the cached data is less than 24 hours old, it’s reused immediately.  
+- If expired or missing, a new suggestion is generated using detection strategies (location, SIM, locale).  
+- The new suggestion and timestamp are saved back to DataStore.  
+
+This reduces redundant computations, saves battery, and improves app responsiveness.
+
+##### **Three-layer caching model:** **Memory → Room → Network**.
+- **In-memory cache:** `VehicleMemoryCache` (LRU) handles frequent queries; exposes `get/put` and `getCacheStatistics()`.  
+- **Persistent cache (Room):** fallback when network or memory cache is unavailable; enables instant UI rendering.  
+- **Network layer:** single source of truth, fetched only when required or cache expired.  
+- **Pattern:** *Cache-then-network* — shows cached data first, then refreshes in background and updates both cache + UI.  
+- **Invalidation:** short TTL (2–5 min) for map data; cleans stale entries and temporary files after uploads.  
+- **Optimization:** deterministic cache keys and *ETag/lastUpdated* comparison when backend supports it.
 
 #### Flutter
+##### **LRU cache for paginated vehicle lists:**  
+  The `VehicleRepositoryImpl` maintains an LRU (least‑recently‑used) cache keyed by the page’s `skip` parameter.  When the user requests a page of vehicles (100 entries), the repository first checks the LRU cache.  If the page is cached, it is returned immediately; otherwise it fetches from the API, stores the page in the LRU, and returns it.  This reduces network calls when users navigate back and forth through pages.
+
+##### **LRU cache for vehicle details:**  
+  Another LRU cache stores specific vehicle detail objects keyed by `vehicle_id`.  When a detail screen is opened, the repository checks this cache before making a network call.  The cache holds the last ~20 vehicles viewed, ensuring quick display when users revisit the same car.  New vehicles evict the least recently viewed ones.
+
+##### **Image caching and file cache:**  
+  Images downloaded from the network are cached in a file cache.  This ensures that photos (e.g., car pictures) are not re-downloaded unnecessarily.  The cache is cleared on logout to free space and protect privacy.
+
+##### **Drift/SQLite database as offline cache:**  
+  As described in **Local Storage**, the SQLite database acts as a durable cache for lists (vehicles, pricing, bookings, chats).  It stores pages locally and refreshes them asynchronously, offering a fast, offline-first experience.
 
 ## APK
 ### Kotlin
