@@ -57,6 +57,16 @@ In general, the collected data helps to personalize the app for every user as we
 <img width="1280" height="570" alt="image" src="https://github.com/user-attachments/assets/ca1b50de-ef79-46c5-ba47-f8b1c5954184" />
 <img width="1280" height="650" alt="image" src="https://github.com/user-attachments/assets/f8fd96c0-16ba-4c5f-80bd-b4e79147e5f1" />
 
+#### Currency View before
+<img width="1280" height="572" alt="image" src="https://github.com/user-attachments/assets/1aac881c-097c-4e15-b4ba-6d76461e4214" />
+<img width="1280" height="330" alt="image" src="https://github.com/user-attachments/assets/3173cd48-6cae-47e3-91e8-369b66a4bbbf" />
+<img width="1280" height="336" alt="image" src="https://github.com/user-attachments/assets/b6659994-07ce-424d-84fc-fd1ef0ec0858" />
+
+
+#### Currency View after
+<img width="1280" height="470" alt="image" src="https://github.com/user-attachments/assets/f9146310-92bf-4d6b-a514-8179bd7b3721" />
+<img width="1280" height="478" alt="image" src="https://github.com/user-attachments/assets/a46ba91d-bd58-409b-adc3-043f3f82baa2" />
+<img width="1280" height="756" alt="image" src="https://github.com/user-attachments/assets/b77f5013-b5bb-4bd2-82b3-c746f02e49c5" />
 
 
 ### Flutter
