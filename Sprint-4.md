@@ -47,8 +47,16 @@ In general, the collected data helps to personalize the app for every user as we
 ## Micro-Optimization Strategies
 ### Kotlin
 
-#### Feedback Form view before 
-![PHOTO-2025-11-26-16-12-31](https://github.com/user-attachments/assets/65496b60-7d2d-4a6e-9f37-4ef9dc10265e)
+#### Feedback Form View before 
+<img width="1280" height="740" alt="image" src="https://github.com/user-attachments/assets/7047d07a-9e51-4ea8-8e53-a22716d80d74" />
+<img width="1280" height="352" alt="image" src="https://github.com/user-attachments/assets/f6a0eb1b-fa2a-4eb4-a693-429135408a55" />
+<img width="1280" height="351" alt="image" src="https://github.com/user-attachments/assets/c67f88a8-8605-4c6f-bdfc-43bcc83cf41b" />
+
+#### Feedback Form View after
+<img width="1280" height="503" alt="image" src="https://github.com/user-attachments/assets/63aa6773-e778-4e46-8377-d7954d1d5ef9" />
+<img width="1280" height="570" alt="image" src="https://github.com/user-attachments/assets/ca1b50de-ef79-46c5-ba47-f8b1c5954184" />
+<img width="1280" height="650" alt="image" src="https://github.com/user-attachments/assets/f8fd96c0-16ba-4c5f-80bd-b4e79147e5f1" />
+
 
 
 ### Flutter
