@@ -69,6 +69,9 @@ In general, the collected data helps to personalize the app for every user as we
 #### Payments View
 <img width="460" height="729" alt="Payment View" src="https://github.com/user-attachments/assets/8a512b29-3a20-4108-a6bb-9a35851c2d02" />
 
+#### Fees and Taxes View
+<img width="463" height="719" alt="BQ View 1" src="https://github.com/user-attachments/assets/d47daea8-86ab-462a-b921-4e51c3a791d0" />
+
 ## BQ
 ### Kotlin
 * How long does the user spend on the chat section before switching to another section inside the app? - Type 2
@@ -85,6 +88,9 @@ It allows users to explore and choose among three types of insurance coverage, r
 * What is the average daily price for vehicles who have had their price updated in the previous week? - Type 2
 
 * What is the average amount of money collected from fees and taxes across all bookings? - Type 4
+<img width="463" height="719" alt="BQ View 1" src="https://github.com/user-attachments/assets/d47daea8-86ab-462a-b921-4e51c3a791d0" />
+
+This view lets you see the the average fees and taxes collected across all bookings.
 
 * How is the user spending time inside the app, and how does this time can help to decide about the ad placement decisions? - Type * - Juan E Diaz
 <img width="463" height="720" alt="BQ View #1" src="https://github.com/user-attachments/assets/9998d57f-f2d5-42bd-8cb1-cb7fc5adae7e" />
