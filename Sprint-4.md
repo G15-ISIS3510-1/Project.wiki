@@ -293,6 +293,7 @@ With this view the user can have a record of the time he has spend on Qovo and f
 #### Kotlin
 
 #### Flutter
+The main strategy used is the Cache (Permanent) on Network response. This is because it was important to access the data from the external DB and as soon as the system responds store it on the Device Cache so in case it is disconnected the data can still be load locally. Also, we decided to implement an advice message for the user to know the data is not real time, it is instead the Cached data obtained from the previous call of the endpoints. This was considered as the main strategy because we realized that the data that needs to be loaded should be all the data that comes from the GET services, because post services are hard to store all the data. So the focus was to implement the Cache strategy for the get data, but with an advice of the version.
 
 ### Local Storage Strategies
 #### Kotlin
