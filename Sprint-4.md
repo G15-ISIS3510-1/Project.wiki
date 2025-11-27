@@ -73,7 +73,7 @@ In general, the collected data helps to personalize the app for every user as we
 ### Kotlin
 * How long does the user spend on the chat section before switching to another section inside the app? - Type 2
 
-* How many times does the user passes page from one to another while looking up for vehicles? - Type 3
+* How many times does the user passes page from one to another while looking up for vehicles? - Type 3 - Jairo Fierro
 
 * What is the average daily cost of all active insurance plans? - Type 4 - Juan F Puig
 <img width="463" height="720" alt="image" src="https://github.com/user-attachments/assets/edceb93c-35be-4a4d-8a64-2776c08fccfa" />
