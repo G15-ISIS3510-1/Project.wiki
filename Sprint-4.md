@@ -51,6 +51,7 @@ In general, the collected data helps to personalize the app for every user as we
 
 ## New Features
 ### Kotlin
+* Insurance selector and recomendation
 
 ### Flutter
 * Add Credit Cards
@@ -58,6 +59,8 @@ In general, the collected data helps to personalize the app for every user as we
 
 ## New Views
 ### Kotlin
+#### Insurance View
+<img width="187" height="418" alt="image" src="https://github.com/user-attachments/assets/edceb93c-35be-4a4d-8a64-2776c08fccfa" />
 
 ### Flutter
 #### About Us View
@@ -72,25 +75,25 @@ In general, the collected data helps to personalize the app for every user as we
 
 * How many times does the user passes page from one to another while looking up for vehicles? - Type 3
 
-* What is the avaerage daily cost of all active insurance plans? - Type 4
+* What is the average daily cost of all active insurance plans? - Type 4 - Juan F Puig
+<img width="187" height="418" alt="image" src="https://github.com/user-attachments/assets/edceb93c-35be-4a4d-8a64-2776c08fccfa" />
+
+The new Insurance Selection feature was implemented within the Payments section of the car rental app.
+It allows users to explore and choose among three types of insurance coverage, receive a smart recommendation based on their rental duration, and persist their choice across sessions — even without internet connectivity.
 
 ### Flutter
 * What is the average daily price for vehicles who have had their price updated in the previous week? - Type 2
 
 * What is the average amount of money collected from fees and taxes across all bookings? - Type 4
 
-* How is the user spending time inside the app, and how does this time can help to decide about the ad placement decisions? - Type *
+* How is the user spending time inside the app, and how does this time can help to decide about the ad placement decisions? - Type * - Juan E Diaz
 <img width="463" height="720" alt="BQ View #1" src="https://github.com/user-attachments/assets/9998d57f-f2d5-42bd-8cb1-cb7fc5adae7e" />
 <img width="463" height="719" alt="BQ View #2" src="https://github.com/user-attachments/assets/ae9e1216-1c86-4274-81ad-915c5ee30fb1" />
 
+With this view the user can have a record of the time he has spend on Qovo and focusing on the most and least viewed screens. With this it is possible to identify the screens the users are consuming more and decide where to put ads.
 
-## List of Functionalities
+## List of Functionalities - Do not Touch Juan Diaz Edits it Later
 ### Kotlin
-#### Insurance selector and recomendation (Juan Felipe Puig)
-
-<img width="187" height="418" alt="image" src="https://github.com/user-attachments/assets/edceb93c-35be-4a4d-8a64-2776c08fccfa" />
-The new Insurance Selection feature was implemented within the Payments section of the car rental app.
-It allows users to explore and choose among three types of insurance coverage, receive a smart recommendation based on their rental duration, and persist their choice across sessions — even without internet connectivity.
 
 ### Flutter
 
