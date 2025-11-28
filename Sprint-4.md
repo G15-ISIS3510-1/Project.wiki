@@ -141,7 +141,7 @@ In general, the collected data helps to personalize the app for every user as we
 
 ## BQ
 ### Kotlin
-* How long does the user spend on the chat section before switching to another section inside the app? - Type 2
+* How long does the user spend on the chat section before switching to another section inside the app? - Type 2 - Marcos España
 
 * How many times does the user passes page from one to another while looking up for vehicles? - Type 3 - Jairo Fierro
 
@@ -150,6 +150,13 @@ In general, the collected data helps to personalize the app for every user as we
 
 The new Insurance Selection feature was implemented within the Payments section of the car rental app.
 It allows users to explore and choose among three types of insurance coverage, receive a smart recommendation based on their rental duration, and persist their choice across sessions — even without internet connectivity.
+
+<img width="463" height="720" alt="Screenshot 2025-11-27 at 9 44 54 PM" src="https://github.com/user-attachments/assets/fe5b2f6b-ebb1-4992-a3dd-3ed7d60b561e" />
+
+The time spent in chat was implemented in the usage Metricas of the car rental app.
+It allows users to know how much time they spent in the messages section of the app, also the median with the total sessions 
+
+
 
 ### Flutter
 * What is the average daily price for vehicles who have had their price updated in the previous week? - Type 2
