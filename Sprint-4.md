@@ -160,6 +160,13 @@ Marcos ACA VAN LAS IMAGENES
 ### Flutter
 * Add Credit Cards
 * Time Analytics
+* Referral Program With Copy Code
+* Referral Program With Share Code Via WhatsApp
+* Price Analytics
+* Fees & Taxes Analytics
+* Rate Us Form
+* Contact Form
+
 
 ## New Views
 ### Kotlin
@@ -179,6 +186,30 @@ Marcos ACA VAN LAS IMAGENES
 
 #### Fees and Taxes View
 <img width="463" height="719" alt="BQ View 1" src="https://github.com/user-attachments/assets/d47daea8-86ab-462a-b921-4e51c3a791d0" />
+
+#### Recent Price Updates View
+<img width="458" height="723" alt="image" src="https://github.com/user-attachments/assets/29e536ad-1632-48b4-bacf-6bd7100069f1" />
+
+#### Help & Support View
+<img width="450" height="728" alt="image" src="https://github.com/user-attachments/assets/c75a11ad-de88-4ab4-b340-e1222b1d559c" />
+
+
+#### Contact Us View
+<img width="467" height="726" alt="image" src="https://github.com/user-attachments/assets/21d473de-2541-41b9-b139-13aae4142362" />
+<img width="456" height="727" alt="image" src="https://github.com/user-attachments/assets/b9893ec4-72e9-480c-b88c-7b69c3158f44" />
+<img width="452" height="728" alt="image" src="https://github.com/user-attachments/assets/292594ba-3fd1-49a2-b68f-d9a888981ad7" />
+
+
+#### Referral Program View
+<img width="454" height="722" alt="image" src="https://github.com/user-attachments/assets/76667631-df89-416d-9795-49c179028765" />
+<img width="398" height="138" alt="image" src="https://github.com/user-attachments/assets/2019087e-7d38-4580-a87d-6cba18985394" />
+
+Copied Code: "QOVO-676906"
+
+#### Rate Us View
+<img width="451" height="731" alt="image" src="https://github.com/user-attachments/assets/d8fb13d0-62b2-496b-a6b8-cf104c87cc6c" />
+<img width="465" height="736" alt="image" src="https://github.com/user-attachments/assets/9516b240-9ec6-4581-b010-abbc7495da19" />
+
 
 ## BQ
 ### Kotlin
@@ -201,6 +232,9 @@ It allows users to know how much time they spent in the messages section of the 
 
 ### Flutter
 * What is the average daily price for vehicles who have had their price updated in the previous week? - Type 2
+<img width="458" height="723" alt="image" src="https://github.com/user-attachments/assets/29e536ad-1632-48b4-bacf-6bd7100069f1" />
+
+This view helps us to see the average daily price of cars in the time span of 1 week.
 
 * What is the average amount of money collected from fees and taxes across all bookings? - Type 4
 <img width="463" height="719" alt="BQ View 1" src="https://github.com/user-attachments/assets/d47daea8-86ab-462a-b921-4e51c3a791d0" />
