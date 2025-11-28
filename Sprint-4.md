@@ -46,7 +46,7 @@ In general, the collected data helps to personalize the app for every user as we
 
 ## Micro-Optimization Strategies
 ## Kotlin
-
+Jairo Fierro
 ### View cars on Map
 
 Before
@@ -56,6 +56,15 @@ After
 <img width="921" height="343" alt="image" src="https://github.com/user-attachments/assets/e822f7a2-d7a1-4667-8d1a-4544f424edeb" />
 
 Significant improvements were observed in the profiler after the optimizations were implemented. Before optimization, memory usage peaked at 256 MB when loading the map view, while after optimization, this value was reduced to 192 MB, representing a decrease of 64 MB. This improvement is primarily due to the implementation of viewport filtering and marker grouping, which allow only the vehicles visible in the user's geographic area to be loaded instead of keeping all vehicles in memory simultaneously. Regarding the number of threads, a reduction from 132 to 126 threads was achieved, resulting from the efficient use of `withContext(Dispatchers.Default)` for CPU-intensive operations, thus avoiding the unnecessary creation of additional threads. The most noticeable change was in CPU usage before optimization; the graph showed continuous spikes with prolonged peaks throughout the interaction with the view, indicating high consumption even after the initial load due to the main thread being blocked during filtering operations. After optimization, CPU peaking is concentrated only during view opening, exhibiting a brief and controlled spike that quickly disappears, demonstrating that heavy operations are now executed in background threads without impacting UI fluidity.
+
+### View Price Analytics
+Before
+<img width="921" height="288" alt="image" src="https://github.com/user-attachments/assets/6d5e5e51-e843-4828-adb5-7a830fa7d4d5" />
+
+After 
+<img width="921" height="348" alt="image" src="https://github.com/user-attachments/assets/8e88c94c-3660-465d-b193-a4f789a7a6cb" />
+
+
 
 
 ### Feedback Form View before 
