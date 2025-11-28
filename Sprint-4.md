@@ -537,6 +537,8 @@ This reduces redundant computations, saves battery, and improves app responsiven
 
 ### Flutter
 
+[Invitation](https://appdistribution.firebase.dev/i/b1341c902fcc201a)
+
 ## Ethics Video
 
 [Video](https://drive.google.com/file/d/1YiEaAflH7OBgHZWxKt8106vtHzSCrfPz/view?usp=sharing)
