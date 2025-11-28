@@ -254,6 +254,9 @@ Copied Code: "QOVO-676906"
 
 * How many times does the user passes page from one to another while looking up for vehicles? - Type 3 - Jairo Fierro
 
+<img width="463" height="720" alt="image" src="https://github.com/user-attachments/assets/6d38af93-56df-4d5c-8fb1-3eff8f1423c3" />
+
+
 * What is the average daily cost of all active insurance plans? - Type 4 - Juan F Puig
 <img width="463" height="720" alt="image" src="https://github.com/user-attachments/assets/edceb93c-35be-4a4d-8a64-2776c08fccfa" />
 
