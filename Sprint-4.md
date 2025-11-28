@@ -184,6 +184,11 @@ Marcos ACA VAN LAS IMAGENES
 
 * Aggregated Batch Ratings: enables analysis of multiple vehicles at once by fetching ratings in parallel batches (50 IDs per chunk), computing a weighted average, aggregating the 1–5 star distribution, and displaying three sections: an overall summary card, a star-distribution bar chart, and per-vehicle statistics. All processing is handled in the ViewModel, and the UI updates automatically once the data is ready.
 
+* Owner Availability Manager is a comprehensive system that allows vehicle owners to manage the availability calendar of their vehicles. Owners can block dates when their vehicles are unavailable (maintenance, personal use, etc.) or mark them as available for rental, providing real-time control over their fleet's booking calendar.
+<img width="898" height="1999" alt="image" src="https://github.com/user-attachments/assets/65d10062-3aa0-4f32-b4d2-b819a91c27a3" />
+<img width="898" height="1999" alt="image" src="https://github.com/user-attachments/assets/0eac329f-ec31-4bce-b83f-3ca3db6c185b" />
+
+
 
 ### Flutter
 * Add Credit Cards
