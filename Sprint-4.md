@@ -534,10 +534,14 @@ This reduces redundant computations, saves battery, and improves app responsiven
 
 ## APK
 ### Kotlin
+[Invitation](https://appdistribution.firebase.dev/i/73046f6ea84f5e84)
+
+[Download]()
 
 ### Flutter
-
 [Invitation](https://appdistribution.firebase.dev/i/b1341c902fcc201a)
+
+[Download]()
 
 ## Ethics Video
 
