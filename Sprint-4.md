@@ -120,7 +120,8 @@ In general, the collected data helps to personalize the app for every user as we
 ### Kotlin
 * Insurance selector and recomendation
 
-* 
+* Aggregated Batch Ratings: enables analysis of multiple vehicles at once by fetching ratings in parallel batches (50 IDs per chunk), computing a weighted average, aggregating the 1–5 star distribution, and displaying three sections: an overall summary card, a star-distribution bar chart, and per-vehicle statistics. All processing is handled in the ViewModel, and the UI updates automatically once the data is ready.
+
 
 ### Flutter
 * Add Credit Cards
@@ -130,6 +131,10 @@ In general, the collected data helps to personalize the app for every user as we
 ### Kotlin
 #### Insurance View
 <img width="463" height="720" alt="image" src="https://github.com/user-attachments/assets/edceb93c-35be-4a4d-8a64-2776c08fccfa" />
+
+### Agregated Batch ratings:
+
+<img width="463" height="720" alt="Screenshot 2025-11-27 at 9 42 24 PM" src="https://github.com/user-attachments/assets/d11fad62-dee6-4f9a-a11e-152c2921356b" />
 
 ### Flutter
 #### About Us View
