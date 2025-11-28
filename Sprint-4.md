@@ -130,8 +130,6 @@ Marcos ACA VAN LAS IMAGENES
 - Prevents excessive recomputation and improves responsiveness during fast text input.  
 - Results in smoother search interactions and reduced CPU usage.
 
----
-
 ### TopRatedVehiclesScreen
 
 #### Memoization of Filters and Formatters
