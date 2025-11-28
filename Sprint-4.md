@@ -113,6 +113,42 @@ In general, the collected data helps to personalize the app for every user as we
 - Improved highlighting performance using density-based stroke width and dynamic color selection.  
 - Reuses cached preferences to instantly update the selected currency on launch.
 
+Marcos ACA VAN LAS IMAGENES
+### MessagesFragment 
+#### ViewHolder Pattern Migration (RecyclerView Refactor)
+- Replaced legacy list rendering with a RecyclerView-powered ViewHolder architecture.  
+- Reduces repeated view inflation and minimizes layout passes.  
+- Improves scroll smoothness and lowers memory pressure by recycling UI components efficiently.
+
+#### DiffUtil for Incremental UI Updates
+- Integrated `DiffUtil.Callback` to compute minimal differences between old and new message lists.  
+- Avoids full list refreshes, performing only granular updates (insert, remove, move, change).  
+- Significantly improves rendering speed when new messages arrive or filters change.
+
+#### Debounced Message Search
+- Implemented input debounce to delay search queries until the user stops typing (e.g., 300–400 ms).  
+- Prevents excessive recomputation and improves responsiveness during fast text input.  
+- Results in smoother search interactions and reduced CPU usage.
+
+---
+
+### TopRatedVehiclesScreen
+
+#### Memoization of Filters and Formatters
+- Cached filter computations and text formatters to avoid repeated recalculation on each recomposition.  
+- Reduces overhead during user interactions (sorting, filtering, scrolling).  
+- Ensures predictable performance even with large data sets.
+
+#### Optimized Lazy Loading of Vehicle Cards
+- Used `LazyColumn` with item-level composition isolation to minimize recomposition cost.  
+- Ensures that only visible cards are composed while off-screen elements remain lightweight.  
+- Improves memory efficiency and keeps scrolling fluid on mid-range devices.
+
+#### Memoized Formatting & Aggregation Logic
+- Stored results of expensive formatting operations (ratings, prices, summaries) using `remember` or custom caches.  
+- Avoids repeated heavy processing when the UI recomposes or data is partially updated.  
+- Leads to consistently fast render times and smoother user experience.
+
 
 ### Flutter
 
