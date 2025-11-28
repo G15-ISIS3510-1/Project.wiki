@@ -64,11 +64,11 @@ Before
 After 
 <img width="921" height="348" alt="image" src="https://github.com/user-attachments/assets/8e88c94c-3660-465d-b193-a4f789a7a6cb" />
 
-## Problems Identified
+Problems Identified
 
 Three main performance problems were identified on the price analysis screen. The first problem involved unnecessary recompositions. The entire component was recomposed every time the user moved the search radius slider, including static elements that didn't require updating, such as the title, buttons, and initial states. This resulted in approximately 50 to 70 recompositions when adjusting the slider from 1km to 20km, when in reality only one component needed updating, generating unnecessary rendering and additional memory consumption. The second problem identified was duplicate calculations to display the price range (minimum and maximum). The vehicle list was iterated over twice consecutively, once with minOf and once with maxOf, and these calculations were repeated with each recomposition of the results component without any memory allocation.
 
-##Soluciones Implementadas
+Soluciones Implementadas
 
 Para resolver estos problemas se implementaron cinco optimizaciones específicas. La Optimización 1 consistió en envolver toda la lógica de filtrado y cálculo de distancias dentro de withContext(Dispatchers.Default), moviendo el trabajo intensivo en CPU fuera del main thread, de manera que los cálculos de distancia Haversine ahora se ejecutan en un thread pool optimizado mientras el main thread solo recibe el resultado final, manteniendo la UI completamente responsive durante el análisis, logrando una reducción en el bloqueo del main thread y cumpliendo el objetivo de frame rendering time menor a 16ms. La Optimización 2 separó componentes en funciones @Composable independientes con scope limitado permitiendo que solo se recompongan las partes afectadas por cambios de estado, reduciendo las recomposiciones innecesarias ya que únicamente RadiusControl se recompone al mover la slider mientras el resto de las componentes permanecen estables. La Optimización 3 deshabilitó el botón "Analizar" durante el estado de carga para prevenir múltiples requests simultáneos, evitando race conditions y múltiples llamadas API mientras proporciona mejor feedback visual al usuario. Finalmente, la Optimización 4 creó el componente reutilizable ResultRow para eliminar código duplicado, resultando en código más limpio y mantenible.
 
