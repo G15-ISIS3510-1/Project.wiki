@@ -638,12 +638,12 @@ This reduces redundant computations, saves battery, and improves app responsiven
 ### Kotlin
 [Invitation](https://appdistribution.firebase.dev/i/73046f6ea84f5e84)
 
-[Download]()
+[Download](https://drive.google.com/file/d/1YpsaLyukZdHtEDRm00OmelhkmkFt-vfX/view?usp=sharing)
 
 ### Flutter
 [Invitation](https://appdistribution.firebase.dev/i/b1341c902fcc201a)
 
-[Download]()
+[Download](https://drive.google.com/file/d/1rz6kXwoNLikZm47GNNwbcDMGU7e8uVSN/view?usp=sharing)
 
 ## Ethics Video
 
