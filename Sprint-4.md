@@ -641,7 +641,7 @@ This reduces redundant computations, saves battery, and improves app responsiven
 [Download](https://drive.google.com/file/d/1YpsaLyukZdHtEDRm00OmelhkmkFt-vfX/view?usp=sharing)
 
 ### Flutter
-[Invitation](https://appdistribution.firebase.dev/i/b1341c902fcc201a)
+[Invitation](https://appdistribution.firebase.dev/i/91b147eb3dabfeae)
 
 [Download](https://drive.google.com/file/d/1rz6kXwoNLikZm47GNNwbcDMGU7e8uVSN/view?usp=sharing)
 
