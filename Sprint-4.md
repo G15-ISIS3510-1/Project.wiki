@@ -141,7 +141,7 @@ Optimization 4:
 - Safe state clearing ensures no memory leaks or redundant object references.
 
 
-#### Currency View before
+#### Currency View before - Juan Felipe Puig
 <img width="1280" height="572" alt="image" src="https://github.com/user-attachments/assets/1aac881c-097c-4e15-b4ba-6d76461e4214" />
 <img width="1280" height="330" alt="image" src="https://github.com/user-attachments/assets/3173cd48-6cae-47e3-91e8-369b66a4bbbf" />
 <img width="1280" height="336" alt="image" src="https://github.com/user-attachments/assets/b6659994-07ce-424d-84fc-fd1ef0ec0858" />
@@ -175,6 +175,15 @@ Optimization 4:
 
 Marcos España
 ### MessagesFragment 
+
+#### Messages view before
+![WhatsApp Image 2025-11-28 at 10 03 51](https://github.com/user-attachments/assets/38eda660-dd34-45b4-a2df-0483f97e88d3)
+
+#### Messages view after
+
+![WhatsApp Image 2025-11-28 at 12 06 34](https://github.com/user-attachments/assets/61333ec0-d5f3-4cfa-bdc0-c203523ea889)
+
+
 #### ViewHolder Pattern Migration (RecyclerView Refactor)
 - Replaced legacy list rendering with a RecyclerView-powered ViewHolder architecture.  
 - Reduces repeated view inflation and minimizes layout passes.  
@@ -189,6 +198,8 @@ Marcos España
 - Implemented input debounce to delay search queries until the user stops typing (e.g., 300–400 ms).  
 - Prevents excessive recomputation and improves responsiveness during fast text input.  
 - Results in smoother search interactions and reduced CPU usage.
+
+
 
 ### TopRatedVehiclesScreen
 
@@ -207,14 +218,9 @@ Marcos España
 - Avoids repeated heavy processing when the UI recomposes or data is partially updated.  
 - Leads to consistently fast render times and smoother user experience.
 
-#### Messages view before
-![WhatsApp Image 2025-11-28 at 10 03 51](https://github.com/user-attachments/assets/38eda660-dd34-45b4-a2df-0483f97e88d3)
+
 #### TopRatedVehiclesScreen view before
 ![WhatsApp Image 2025-11-28 at 10 06 00](https://github.com/user-attachments/assets/5f83eceb-06e6-43f4-b8ab-ad063ea6fb8f)
-
-#### Messages view after
-
-![WhatsApp Image 2025-11-28 at 12 06 34](https://github.com/user-attachments/assets/61333ec0-d5f3-4cfa-bdc0-c203523ea889)
 
 #### TopRatedVehiclesScreen view after
 
