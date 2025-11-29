@@ -141,7 +141,6 @@ To address these issues, five specific optimizations were implemented. Optimizat
 - Improved highlighting performance using density-based stroke width and dynamic color selection.  
 - Reuses cached preferences to instantly update the selected currency on launch.
 
-Marcos ACA VAN LAS IMAGENES
 ### MessagesFragment 
 #### ViewHolder Pattern Migration (RecyclerView Refactor)
 - Replaced legacy list rendering with a RecyclerView-powered ViewHolder architecture.  
@@ -174,6 +173,14 @@ Marcos ACA VAN LAS IMAGENES
 - Stored results of expensive formatting operations (ratings, prices, summaries) using `remember` or custom caches.  
 - Avoids repeated heavy processing when the UI recomposes or data is partially updated.  
 - Leads to consistently fast render times and smoother user experience.
+
+#### Messages view before
+(![WhatsApp Image 2025-11-28 at 10 03 51](https://github.com/user-attachments/assets/38eda660-dd34-45b4-a2df-0483f97e88d3))
+#### TopRatedVehiclesScreen view before
+
+#### Messages view after
+#### TopRatedVehiclesScreen view after
+
 
 
 ### Flutter
