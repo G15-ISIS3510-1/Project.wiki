@@ -173,8 +173,8 @@ Optimization 4:
 - Improved highlighting performance using density-based stroke width and dynamic color selection.  
 - Reuses cached preferences to instantly update the selected currency on launch.
 
-Marcos España
-### MessagesFragment 
+
+### MessagesFragment - Marcos España
 
 #### Messages view before
 ![WhatsApp Image 2025-11-28 at 10 03 51](https://github.com/user-attachments/assets/38eda660-dd34-45b4-a2df-0483f97e88d3)
@@ -199,9 +199,20 @@ Marcos España
 - Prevents excessive recomputation and improves responsiveness during fast text input.  
 - Results in smoother search interactions and reduced CPU usage.
 
+1. Layout con RecyclerView (ViewHolder pattern)
+![Imagen de WhatsApp 2025-11-28 a las 19 52 15_ed1c4154](https://github.com/user-attachments/assets/6a342140-7fe2-4546-a540-7d76af81e1a8)
+
+2. Adapter con ViewHolder + DiffUtil
+![Imagen de WhatsApp 2025-11-28 a las 19 52 35_7be7568e](https://github.com/user-attachments/assets/3554cf71-d6e5-47ed-b775-020462b021a7)
+
+3. Uso del adapter + DiffUtil en MessagesFragment
+![Imagen de WhatsApp 2025-11-28 a las 19 52 47_48f1d8d2](https://github.com/user-attachments/assets/7a948ae3-f3fb-4a55-8321-6dd25e7b71ea)
+
+![Imagen de WhatsApp 2025-11-28 a las 19 52 58_609b29c2](https://github.com/user-attachments/assets/d74c820d-2635-45ee-8710-dc1bbf00b409)
 
 
-### TopRatedVehiclesScreen
+
+### TopRatedVehiclesScreen - Marcos España
 
 #### Memoization of Filters and Formatters
 - Cached filter computations and text formatters to avoid repeated recalculation on each recomposition.  
