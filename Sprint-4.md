@@ -760,7 +760,7 @@ This reduces redundant computations, saves battery, and improves app responsiven
 
 [Download](https://drive.google.com/file/d/1rz6kXwoNLikZm47GNNwbcDMGU7e8uVSN/view?usp=sharing)
 
-<img width="948" height="288" alt="image" src="https://github.com/user-attachments/assets/170aad35-ee22-4650-8311-27030f16be33" />
+<img width="2489" height="1268" alt="image" src="https://github.com/user-attachments/assets/f0d81fb6-2616-47d1-b3d9-d9be6c523693" />
 
 ## Ethics Video
 
