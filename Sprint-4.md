@@ -333,12 +333,12 @@ Copied Code: "QOVO-676906"
 
 
 ### Flutter
-* What is the average daily price for vehicles who have had their price updated in the previous week? - Type 2
+* What is the average daily price for vehicles who have had their price updated in the previous week? - Type 2 - Juan Pablo Baron
 <img width="458" height="723" alt="image" src="https://github.com/user-attachments/assets/29e536ad-1632-48b4-bacf-6bd7100069f1" />
 
 This view helps us to see the average daily price of cars in the time span of 1 week.
 
-* What is the average amount of money collected from fees and taxes across all bookings? - Type 4
+* What is the average amount of money collected from fees and taxes across all bookings? - Type 4 - Juan Camilo Lopez
 <img width="463" height="719" alt="BQ View 1" src="https://github.com/user-attachments/assets/d47daea8-86ab-462a-b921-4e51c3a791d0" />
 
 This view lets you see the the average fees and taxes collected across all bookings.
