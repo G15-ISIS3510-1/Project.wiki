@@ -373,7 +373,9 @@ With this view the user can have a record of the time he has spend on Qovo and f
 - Occasional connectivity: Complete offline synchronization system
 
 ##### Sprint 4
-
+* Insurance selector and recomendation
+* Aggregated Batch Ratings
+* Owner Availability Manager
 
 #### Flutter
 ##### Sprint 2
@@ -398,6 +400,14 @@ With this view the user can have a record of the time he has spend on Qovo and f
 - Analytics For User Trends
 
 ##### Sprint 4
+- Add Credit Cards
+- Time Analytics
+- Referral Program With Copy Code
+- Referral Program With Share Code Via WhatsApp
+- Price Analytics
+- Fees & Taxes Analytics
+- Rate Us Form
+- Contact Form
 
 ### Business Questions (BQ)
 #### Kotlin
