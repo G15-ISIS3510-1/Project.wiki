@@ -141,6 +141,7 @@ To address these issues, five specific optimizations were implemented. Optimizat
 - Improved highlighting performance using density-based stroke width and dynamic color selection.  
 - Reuses cached preferences to instantly update the selected currency on launch.
 
+Marcos España
 ### MessagesFragment 
 #### ViewHolder Pattern Migration (RecyclerView Refactor)
 - Replaced legacy list rendering with a RecyclerView-powered ViewHolder architecture.  
