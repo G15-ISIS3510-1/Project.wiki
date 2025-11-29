@@ -189,23 +189,21 @@ Optimization 4:
 - Reduces repeated view inflation and minimizes layout passes.  
 - Improves scroll smoothness and lowers memory pressure by recycling UI components efficiently.
 
+![Imagen de WhatsApp 2025-11-28 a las 19 52 15_ed1c4154](https://github.com/user-attachments/assets/6a342140-7fe2-4546-a540-7d76af81e1a8)
+
 #### DiffUtil for Incremental UI Updates
 - Integrated `DiffUtil.Callback` to compute minimal differences between old and new message lists.  
 - Avoids full list refreshes, performing only granular updates (insert, remove, move, change).  
 - Significantly improves rendering speed when new messages arrive or filters change.
+
+![Imagen de WhatsApp 2025-11-28 a las 19 52 35_7be7568e](https://github.com/user-attachments/assets/3554cf71-d6e5-47ed-b775-020462b021a7)
 
 #### Debounced Message Search
 - Implemented input debounce to delay search queries until the user stops typing (e.g., 300–400 ms).  
 - Prevents excessive recomputation and improves responsiveness during fast text input.  
 - Results in smoother search interactions and reduced CPU usage.
 
-1. Layout con RecyclerView (ViewHolder pattern)
-![Imagen de WhatsApp 2025-11-28 a las 19 52 15_ed1c4154](https://github.com/user-attachments/assets/6a342140-7fe2-4546-a540-7d76af81e1a8)
 
-2. Adapter con ViewHolder + DiffUtil
-![Imagen de WhatsApp 2025-11-28 a las 19 52 35_7be7568e](https://github.com/user-attachments/assets/3554cf71-d6e5-47ed-b775-020462b021a7)
-
-3. Uso del adapter + DiffUtil en MessagesFragment
 ![Imagen de WhatsApp 2025-11-28 a las 19 52 47_48f1d8d2](https://github.com/user-attachments/assets/7a948ae3-f3fb-4a55-8321-6dd25e7b71ea)
 
 ![Imagen de WhatsApp 2025-11-28 a las 19 52 58_609b29c2](https://github.com/user-attachments/assets/d74c820d-2635-45ee-8710-dc1bbf00b409)
@@ -214,28 +212,35 @@ Optimization 4:
 
 ### TopRatedVehiclesScreen - Marcos España
 
-#### Memoization of Filters and Formatters
-- Cached filter computations and text formatters to avoid repeated recalculation on each recomposition.  
-- Reduces overhead during user interactions (sorting, filtering, scrolling).  
-- Ensures predictable performance even with large data sets.
-
-#### Optimized Lazy Loading of Vehicle Cards
-- Used `LazyColumn` with item-level composition isolation to minimize recomposition cost.  
-- Ensures that only visible cards are composed while off-screen elements remain lightweight.  
-- Improves memory efficiency and keeps scrolling fluid on mid-range devices.
-
-#### Memoized Formatting & Aggregation Logic
-- Stored results of expensive formatting operations (ratings, prices, summaries) using `remember` or custom caches.  
-- Avoids repeated heavy processing when the UI recomposes or data is partially updated.  
-- Leads to consistently fast render times and smoother user experience.
-
-
 #### TopRatedVehiclesScreen view before
 ![WhatsApp Image 2025-11-28 at 10 06 00](https://github.com/user-attachments/assets/5f83eceb-06e6-43f4-b8ab-ad063ea6fb8f)
 
 #### TopRatedVehiclesScreen view after
 
 ![WhatsApp Image 2025-11-28 at 12 07 15](https://github.com/user-attachments/assets/a427dff1-4336-44c7-9b86-55b65b7742f0)
+
+#### Memoization of Filters and Formatters
+- Cached filter computations and text formatters to avoid repeated recalculation on each recomposition.  
+- Reduces overhead during user interactions (sorting, filtering, scrolling).  
+- Ensures predictable performance even with large data sets.
+
+![Imagen de WhatsApp 2025-11-28 a las 19 49 57_c82bce9b](https://github.com/user-attachments/assets/d68f0641-1b3a-49bd-a587-9cfce767e9c3)
+
+
+#### Optimized Lazy Loading of Vehicle Cards
+- Used `LazyColumn` with item-level composition isolation to minimize recomposition cost.  
+- Ensures that only visible cards are composed while off-screen elements remain lightweight.  
+- Improves memory efficiency and keeps scrolling fluid on mid-range devices.
+
+![Imagen de WhatsApp 2025-11-28 a las 19 50 08_1971c5af](https://github.com/user-attachments/assets/2ce91ebb-852f-43d8-9f0a-bbce2fd32a50)
+
+
+#### Memoized Formatting & Aggregation Logic
+- Stored results of expensive formatting operations (ratings, prices, summaries) using `remember` or custom caches.  
+- Avoids repeated heavy processing when the UI recomposes or data is partially updated.  
+- Leads to consistently fast render times and smoother user experience.
+
+![Imagen de WhatsApp 2025-11-28 a las 19 50 38_748ca334](https://github.com/user-attachments/assets/8a87f322-43af-4033-9197-c35f7bf2be2f)
 
 
 
