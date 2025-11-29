@@ -46,8 +46,8 @@ In general, the collected data helps to personalize the app for every user as we
 
 ## Micro-Optimization Strategies
 ## Kotlin
-Jairo Fierro
-### View cars on Map
+
+### View cars on Map - Jairo Fierro
 
 Before
 <img width="921" height="476" alt="image" src="https://github.com/user-attachments/assets/a68b837b-bfe3-4413-862a-792a9b10a54d" />
@@ -57,7 +57,17 @@ After
 
 Significant improvements were observed in the profiler after the optimizations were implemented. Before optimization, memory usage peaked at 256 MB when loading the map view, while after optimization, this value was reduced to 192 MB, representing a decrease of 64 MB. This improvement is primarily due to the implementation of viewport filtering and marker grouping, which allow only the vehicles visible in the user's geographic area to be loaded instead of keeping all vehicles in memory simultaneously. Regarding the number of threads, a reduction from 132 to 126 threads was achieved, resulting from the efficient use of `withContext(Dispatchers.Default)` for CPU-intensive operations, thus avoiding the unnecessary creation of additional threads. The most noticeable change was in CPU usage before optimization; the graph showed continuous spikes with prolonged peaks throughout the interaction with the view, indicating high consumption even after the initial load due to the main thread being blocked during filtering operations. After optimization, CPU peaking is concentrated only during view opening, exhibiting a brief and controlled spike that quickly disappears, demonstrating that heavy operations are now executed in background threads without impacting UI fluidity.
 
-### View Price Analytics
+Code snippet before: Renderiza todos los markers sin importar si están visibles
+<img width="1046" height="252" alt="image" src="https://github.com/user-attachments/assets/617bba9d-15b9-4005-945a-f3b4320ebae3" />
+
+Code snippet after
+<img width="921" height="343" alt="image" src="https://github.com/user-attachments/assets/79524a46-4f43-451f-8dce-2024c457c3ab" />
+
+<img width="921" height="343" alt="image" src="https://github.com/user-attachments/assets/1402d0d7-e1b8-42ce-9065-7fcb92e5404d" />
+
+
+
+### View Price Analytics - Jairo Fierro
 Before
 <img width="921" height="288" alt="image" src="https://github.com/user-attachments/assets/6d5e5e51-e843-4828-adb5-7a830fa7d4d5" />
 
@@ -75,12 +85,12 @@ To address these issues, five specific optimizations were implemented. Optimizat
 
 
 
-### Feedback Form View before 
+### Feedback Form View before - Juan Felipe Puig
 <img width="1280" height="740" alt="image" src="https://github.com/user-attachments/assets/7047d07a-9e51-4ea8-8e53-a22716d80d74" />
 <img width="1280" height="352" alt="image" src="https://github.com/user-attachments/assets/f6a0eb1b-fa2a-4eb4-a693-429135408a55" />
 <img width="1280" height="351" alt="image" src="https://github.com/user-attachments/assets/c67f88a8-8605-4c6f-bdfc-43bcc83cf41b" />
 
-### Feedback Form View after
+### Feedback Form View after - Juan Felipe Puig
 <img width="1280" height="503" alt="image" src="https://github.com/user-attachments/assets/63aa6773-e778-4e46-8377-d7954d1d5ef9" />
 <img width="1280" height="570" alt="image" src="https://github.com/user-attachments/assets/ca1b50de-ef79-46c5-ba47-f8b1c5954184" />
 <img width="1280" height="650" alt="image" src="https://github.com/user-attachments/assets/f8fd96c0-16ba-4c5f-80bd-b4e79147e5f1" />
