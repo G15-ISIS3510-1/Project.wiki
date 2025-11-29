@@ -175,11 +175,17 @@ To address these issues, five specific optimizations were implemented. Optimizat
 - Leads to consistently fast render times and smoother user experience.
 
 #### Messages view before
-(![WhatsApp Image 2025-11-28 at 10 03 51](https://github.com/user-attachments/assets/38eda660-dd34-45b4-a2df-0483f97e88d3))
+![WhatsApp Image 2025-11-28 at 10 03 51](https://github.com/user-attachments/assets/38eda660-dd34-45b4-a2df-0483f97e88d3)
 #### TopRatedVehiclesScreen view before
+![WhatsApp Image 2025-11-28 at 10 06 00](https://github.com/user-attachments/assets/5f83eceb-06e6-43f4-b8ab-ad063ea6fb8f)
 
 #### Messages view after
+
+![WhatsApp Image 2025-11-28 at 12 06 34](https://github.com/user-attachments/assets/61333ec0-d5f3-4cfa-bdc0-c203523ea889)
+
 #### TopRatedVehiclesScreen view after
+
+![WhatsApp Image 2025-11-28 at 12 07 15](https://github.com/user-attachments/assets/a427dff1-4336-44c7-9b86-55b65b7742f0)
 
 
 
