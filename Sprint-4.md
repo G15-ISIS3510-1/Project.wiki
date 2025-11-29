@@ -636,7 +636,7 @@ This reduces redundant computations, saves battery, and improves app responsiven
 
 ## APK
 ### Kotlin
-[Invitation](https://appdistribution.firebase.dev/i/73046f6ea84f5e84)
+[Invitation](https://appdistribution.firebase.dev/i/8ca7450c126eeb6a)
 
 [Download](https://drive.google.com/file/d/1YpsaLyukZdHtEDRm00OmelhkmkFt-vfX/view?usp=sharing)
 
@@ -644,6 +644,8 @@ This reduces redundant computations, saves battery, and improves app responsiven
 [Invitation](https://appdistribution.firebase.dev/i/91b147eb3dabfeae)
 
 [Download](https://drive.google.com/file/d/1rz6kXwoNLikZm47GNNwbcDMGU7e8uVSN/view?usp=sharing)
+
+<img width="948" height="288" alt="image" src="https://github.com/user-attachments/assets/170aad35-ee22-4650-8311-27030f16be33" />
 
 ## Ethics Video
 
