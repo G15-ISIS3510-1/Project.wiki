@@ -93,7 +93,18 @@ Implemented Solutions
 
 To address these issues, five specific optimizations were implemented. Optimization 1 involved wrapping all filtering and distance calculation logic within `withContext(Dispatchers.Default)`, moving CPU-intensive work off the main thread. Haversine distance calculations now run in an optimized thread pool, while the main thread only receives the final result. This maintains a fully responsive UI during analysis, reduces main thread blocking, and achieves a frame rendering time of less than 16ms. Optimization 2 separated components into independent `@Composable` functions with limited scope, allowing only the parts affected by state changes to be recomposed. This reduces unnecessary recompositions, as only `RadiusControl` is recomposed when the slider is moved, while the rest of the components remain stable. Optimization 3 disabled the "Analyze" button during the loading state to prevent multiple simultaneous requests, avoiding race conditions and multiple API calls, while providing better visual feedback to the user. Finally, Optimization 4 created the reusable ResultRow component to eliminate duplicate code, resulting in cleaner, more maintainable code.
 
+Optimization 1
 
+<img width="921" height="558" alt="image" src="https://github.com/user-attachments/assets/bc77f5ed-fb4b-4177-b29b-290d0617d575" />
+
+Optimization 2:
+<img width="921" height="257" alt="image" src="https://github.com/user-attachments/assets/33a853d6-6f6c-489d-8a09-e027228d0ff8" />
+
+Optimization 3:
+<img width="921" height="713" alt="image" src="https://github.com/user-attachments/assets/5cc81f59-6f9a-49a8-a37d-a311471d798d" />
+
+Optimization 4:
+<img width="921" height="512" alt="image" src="https://github.com/user-attachments/assets/cfb4bc9d-7a4f-44ef-b250-4a0d231d3d11" />
 
 
 ### Feedback Form View before - Juan Felipe Puig
