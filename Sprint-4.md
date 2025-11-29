@@ -68,9 +68,10 @@ Code snippet after
 PROBLEMA: Sin límite de vehículos
 <img width="921" height="343" alt="image" src="https://github.com/user-attachments/assets/bd0184ac-ad77-48d4-bdbb-bd3a0d2ae54b" />
 
-<img width="921" height="343" alt="image" src="https://github.com/user-attachments/assets/15a58878-1043-4448-af64-f7525279638f" />
+Optimización
+<img width="921" height="353" alt="image" src="https://github.com/user-attachments/assets/15a58878-1043-4448-af64-f7525279638f" />
 
-<img width="921" height="343" alt="image" src="https://github.com/user-attachments/assets/e927e708-ddfd-42a9-845d-4ad59cc741f0" />
+<img width="921" height="353" alt="image" src="https://github.com/user-attachments/assets/e927e708-ddfd-42a9-845d-4ad59cc741f0" />
 
 
 
