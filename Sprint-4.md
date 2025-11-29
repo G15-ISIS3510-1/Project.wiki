@@ -445,7 +445,20 @@ With this view the user can have a record of the time he has spend on Qovo and f
 - Description: This feature provides users with real-time information on vehicle rental prices in their geographic area. Upon accessing the Price Analysis screen, the application obtains the user's current location using GPS coordinates and allows them to set a search radius via an interactive slider (from 1 to 20 kilometers). The system then queries all available vehicles within that radius through the server API, which returns vehicle data, including coordinates and daily rental rates. The application performs local aggregation calculations to determine the average price, minimum and maximum price range, and the total number of vehicles in the selected area. This analysis is displayed on a visually organized card that automatically updates as the user adjusts the search radius. The implementation leverages geolocation filtering, real-time data processing, and Jetpack Compose's reactive user interface to deliver actionable pricing information. This helps users make informed rental decisions by understanding market rates in their immediate environment, while supporting the Eventual Connectivity architecture by caching the last known location and price data locally using Room Database, ensuring the feature remains partially functional even without an internet connection with the results cached.
 
 ##### Sprint 4
+###### How many times does the user passes page from one to another while looking up for vehicles? 
+- Type 3 
+- Jairo Fierro
+- Description: This view allows the user to check how many times does he swap pages while looking for renting a car.
 
+###### What is the average daily cost of all active insurance plans? 
+- Type 4 
+- Juan F Puig
+- Description: This view allows the user to check on the average daily cost of all insurance plans
+
+###### How long does the user spend on the chat section before switching to another section inside the app? 
+- Type 2 
+- Marcos España
+- Description: This view allows the user to check how much time does he spend on the chat page before swapping
 
 #### Flutter
 ##### Sprint 2
@@ -481,7 +494,20 @@ With this view the user can have a record of the time he has spend on Qovo and f
 - Description: For this question we wanted to focus on not just the places, we wanted to focus mainly on the type of vehicles that are rented, for that we take out the information for the rented vehicles, included their maker/brand, model year, transmission type, amount of trips/rentals, fuel type and more metrics which helps to understand possible patterns inside the customers.
 
 ##### Sprint 4
+###### What is the average daily price for vehicles who have had their price updated in the previous week? 
+- Type 2
+- Juan Pablo Baron
+- Description: This view helps us to see the average daily price of cars in the time span of 1 week
 
+###### What is the average amount of money collected from fees and taxes across all bookings?
+- Type 4
+- Juan Camilo Lopez
+- Description: This view lets you see the the average fees and taxes collected across all bookings.
+
+###### How is the user spending time inside the app, and how does this time can help to decide about the ad placement decisions? 
+- Type * 
+- Juan E Diaz
+- Description: With this view the user can have a record of the time he has spend on Qovo and focusing on the most and least viewed screens. With this it is possible to identify the screens the users are consuming more and decide where to put ads.
 
 ### Eventual Connectivity Strategies (Ecn)
 #### Kotlin
