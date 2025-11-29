@@ -265,8 +265,9 @@ Before:
 <img width="975" height="554" alt="image" src="https://github.com/user-attachments/assets/55c17744-8fd9-48ee-83b0-86b221519474" />
 <img width="975" height="301" alt="image" src="https://github.com/user-attachments/assets/95e07f1f-db20-476f-bc12-1a87afe175fe" />
 
-
 After:
+<img width="1238" height="395" alt="image" src="https://github.com/user-attachments/assets/90b34a9e-0163-4e45-89cd-a86838d69e49" />
+<img width="2475" height="415" alt="image" src="https://github.com/user-attachments/assets/c854c8a2-55dd-4c52-87ae-c90914b19122" />
 
 2. BookingRemindersView
 - Assignation of heavy calculations to the viewmodel
@@ -282,8 +283,10 @@ Before:
 <img width="975" height="115" alt="image" src="https://github.com/user-attachments/assets/c0ba17da-2178-474a-81ab-7ef32ff0b860" />
 <img width="975" height="181" alt="image" src="https://github.com/user-attachments/assets/bf959923-5cde-4a3d-8c18-602a7ffd7853" />
 
-
 After:
+<img width="1235" height="380" alt="image" src="https://github.com/user-attachments/assets/eaa067f8-6cab-4f89-9364-cb770e8efe6d" />
+<img width="1471" height="341" alt="image" src="https://github.com/user-attachments/assets/11ab46a5-112d-42f9-b9bf-9c248db2781a" />
+
 
 3. Vehicles View 
 - Removal of cobntext watch for a context read
@@ -302,6 +305,9 @@ Before:
 
 
 After:
+<img width="1234" height="66" alt="image" src="https://github.com/user-attachments/assets/5120198e-5510-4a83-8115-2fa2bd974815" />
+<img width="2476" height="445" alt="image" src="https://github.com/user-attachments/assets/79727951-f53a-4d68-9c8a-81d70041450c" />
+
 
 ## New Features
 ### Kotlin
