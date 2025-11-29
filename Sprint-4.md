@@ -242,9 +242,66 @@ Optimization 4:
 
 ![Imagen de WhatsApp 2025-11-28 a las 19 50 38_748ca334](https://github.com/user-attachments/assets/8a87f322-43af-4033-9197-c35f7bf2be2f)
 
-
-
 ### Flutter
+
+Profilling document:
+[Images](https://docs.google.com/document/d/1VmSzab6BDxflAKhlDPEX01kh4TR12U2M/edit?usp=sharing&ouid=103237350227392076446&rtpof=true&sd=true)
+
+Optimized Views:
+
+1. VisitedPlacesView
+- Replacemente of consumer for watch and select for reducing renders
+- Removal of static widgets for reducing the number of rebuilds
+- Calculations were moved to viewmodel
+- Reduced visual overhead for graphical components
+
+Before:
+
+<img width="975" height="36" alt="image" src="https://github.com/user-attachments/assets/81cbfbd0-b689-4900-b976-fedfe9dcb60b" />
+<img width="975" height="144" alt="image" src="https://github.com/user-attachments/assets/5967636d-4ce5-4860-b25f-6b7d5b760db4" />
+<img width="975" height="151" alt="image" src="https://github.com/user-attachments/assets/dac2ec4d-2153-4c46-b7e8-5179ef8502f4" />
+<img width="975" height="96" alt="image" src="https://github.com/user-attachments/assets/2351624f-c4aa-4255-b392-4a9a5d24cd9e" />
+<img width="975" height="122" alt="image" src="https://github.com/user-attachments/assets/ea08371e-e25d-4532-b90a-05959a368ada" />
+<img width="975" height="554" alt="image" src="https://github.com/user-attachments/assets/55c17744-8fd9-48ee-83b0-86b221519474" />
+<img width="975" height="301" alt="image" src="https://github.com/user-attachments/assets/95e07f1f-db20-476f-bc12-1a87afe175fe" />
+
+
+After:
+
+2. BookingRemindersView
+- Assignation of heavy calculations to the viewmodel
+- Independent comnponents for separating rebuilds from the rest of the app
+- Removal of repeated data types inside the view
+- Reduced painting cost by using simplied designs
+
+Before:
+<img width="975" height="34" alt="image" src="https://github.com/user-attachments/assets/561a5f9c-1416-4f9a-9a9f-09cd25090ce0" />
+<img width="975" height="148" alt="image" src="https://github.com/user-attachments/assets/e28f088e-a79e-4edb-92b0-ff7ca8c78dc1" />
+<img width="975" height="146" alt="image" src="https://github.com/user-attachments/assets/7c1ce725-fce4-4afc-9464-8a8f59362d49" />
+<img width="975" height="100" alt="image" src="https://github.com/user-attachments/assets/f33dc2bd-9f56-4ff7-aadf-7aa6178fc68d" />
+<img width="975" height="115" alt="image" src="https://github.com/user-attachments/assets/c0ba17da-2178-474a-81ab-7ef32ff0b860" />
+<img width="975" height="181" alt="image" src="https://github.com/user-attachments/assets/bf959923-5cde-4a3d-8c18-602a7ffd7853" />
+
+
+After:
+
+3. Vehicles View 
+- Removal of cobntext watch for a context read
+- Removal of unecesarry reconstructions
+- Avoid the use of simultaneous calls to the endpoint
+- Reduced widgets constructions
+- Simplification of viewmodel work
+
+Before:
+<img width="975" height="32" alt="image" src="https://github.com/user-attachments/assets/5f818af9-613d-42cd-a3f6-a73502b2d1dd" />
+<img width="975" height="143" alt="image" src="https://github.com/user-attachments/assets/d990174d-da35-4c20-a755-cbf85d39455b" />
+<img width="975" height="145" alt="image" src="https://github.com/user-attachments/assets/ca4bed79-557b-4a6a-9c7d-31857a4f66e1" />
+<img width="975" height="94" alt="image" src="https://github.com/user-attachments/assets/3a7d7d5e-2ee0-4b32-93aa-286e6f50ef53" />
+<img width="975" height="169" alt="image" src="https://github.com/user-attachments/assets/b94121f0-a688-4b96-8ce5-29eeaa4e8704" />
+<img width="975" height="537" alt="image" src="https://github.com/user-attachments/assets/99af8a4f-1635-4d5e-bccf-6afb7bf7418f" />
+
+
+After:
 
 ## New Features
 ### Kotlin
